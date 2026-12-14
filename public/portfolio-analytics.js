@@ -171,10 +171,6 @@
     sendEvent("portfolio_entry_attributed", parameters);
   };
 
-  window.addEventListener('portfolio-recording',event=>{
-    const d=event.detail;if(!d||!['play','pause','25','50','75','complete'].includes(d.name))return;
-    sendEvent('portfolio_recording_'+d.name,{current_route:currentRoute,media_id:safeValue(d.media_id,80),filename:String(d.filename||'').slice(0,160)});
-  });
   const mediaId = (video) => {
     const source = video.currentSrc || video.querySelector("source")?.src || "video";
     const filename = source.split("/").pop()?.split("?")[0] || "video";
