@@ -2,7 +2,6 @@ import type {CSSProperties} from "react";
 import type {PersonalProject} from "./personal-media";
 
 export const PERSONAL_GUTTER=20;
-export const TRACKS_ASPECT=415/1042;
 // Owner chose hand-set gallery frames. Tweak each gallery here; slide framing
 // still preserves padded media and the ratio stays fixed while swiping.
 export const PERSONAL_GALLERY_ASPECTS:Record<string,number>={
@@ -24,8 +23,8 @@ export function personalAspect(project:PersonalProject){
   if(project.link)return project.cover.width/project.cover.height;
   return PERSONAL_GALLERY_ASPECTS[project.id]??project.cover.width/project.cover.height;
 }
-type Item={id:string;aspect:number;caption:number;player?:boolean};
-type Cell={column:number;media:number;pixels:number;player?:boolean};
+type Item={id:string;aspect:number;caption:number};
+type Cell={column:number;media:number;pixels:number};
 export function masonry(items:Item[]){
   const cells=new Map<string,CSSProperties>();const shell:Record<string,string|number>={};
   for(const count of [2,3]){
@@ -34,11 +33,10 @@ export function masonry(items:Item[]){
     for(const item of items){
       const column=columns.reduce((best,c)=>c.media*400+c.pixels<best.media*400+best.pixels?c:best,columns[0]);
       const style=cells.get(item.id)??{};
-      Object.assign(style,{[`--m${count}-column`]:column.column,[`--m${count}-media`]:column.media,[`--m${count}-pixels`]:column.pixels,[`--m${count}-extra`]:column.player?1:0});cells.set(item.id,style);
+      Object.assign(style,{[`--m${count}-column`]:column.column,[`--m${count}-media`]:column.media,[`--m${count}-pixels`]:column.pixels});cells.set(item.id,style);
       column.media+=1/item.aspect;column.pixels+=item.caption+PERSONAL_GUTTER;
-      if(item.player){shell[`--m${count}-player`]=column.column;column.player=true;}
     }
-    for(const c of columns){shell[`--m${count}-h${c.column}-media`]=c.media;shell[`--m${count}-h${c.column}-pixels`]=c.pixels-PERSONAL_GUTTER;shell[`--m${count}-h${c.column}-extra`]=shell[`--m${count}-player`]===c.column?1:0;}
+    for(const c of columns){shell[`--m${count}-h${c.column}-media`]=c.media;shell[`--m${count}-h${c.column}-pixels`]=c.pixels-PERSONAL_GUTTER;}
   }
   return{cells,shell:shell as CSSProperties};
 }

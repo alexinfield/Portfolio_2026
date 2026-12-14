@@ -17,8 +17,7 @@ Personal has 16px titles and no descriptions (answer 25 overrides 17–24;
 description sizing and wrapping are moot). Every gallery has an authored,
 fixed ratio in `lib/personal-layout.ts`; padded media keeps its full image.
 The final partial row follows source order without sorting by height.
-Original Tracks follows Gravity Synth, starts at 50% volume, and keeps the
-approved names, clicker, queue behavior and accessible help. Gallery position
+Gallery position
 uses dots plus a visible “1 / n” count. These answers supersede conflicting
 historical layout notes below. Palettes remain Personal light, others dark.
 
@@ -133,11 +132,6 @@ fixed caption line metrics. CSS reserves media ratios and server-derived column
 positions before first paint. DOM order remains the collection order. The same
 CSS works without JavaScript; no experimental masonry grid or hydration-time
 reparenting. Even 20px gutters, top alignment, no layout change on swipes.
-
-Original Tracks is one inline, tall card. The original 415×692 device and its
-reflection footprint are reserved in CSS. Only near-view code/font/catalog load;
-no audio source until Play. Public asset paths and component identifiers use
-Original Tracks names. Hosted-only recordings and full MIT notices remain.
 
 Review plan: save the incumbent before captures at 393/1024/1440, render Draft 1
 in both engines and preferences, inspect against the original device and natural

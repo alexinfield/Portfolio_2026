@@ -11,7 +11,7 @@ export async function serveExport(directory){
  const root=resolve(directory),scratch=await mkdtemp(join(tmpdir(),'portfolio-checks-'));
  const key=join(scratch,'local.key'),cert=join(scratch,'local.crt');
  await run('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-keyout',key,'-out',cert,'-subj','/CN=localhost','-days','1']);await chmod(key,0o600);
- const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.txt':'text/plain; charset=utf-8','.xml':'application/xml','.webp':'image/webp','.avif':'image/avif','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.mp4':'video/mp4','.webm':'video/webm','.m4a':'audio/mp4','.ico':'image/x-icon'};
+ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.txt':'text/plain; charset=utf-8','.xml':'application/xml','.webp':'image/webp','.avif':'image/avif','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2','.mp4':'video/mp4','.webm':'video/webm','.ico':'image/x-icon'};
  const server=https.createServer({key:await readFile(key),cert:await readFile(cert)},async(req,res)=>{
   try{let path=decodeURIComponent(new URL(req.url,'https://localhost').pathname);let file=resolve(root,'.'+path);if(file!==root&&!file.startsWith(root+sep)){res.writeHead(403).end();return;}
    let info=await stat(file).catch(()=>null);if(info?.isDirectory()){if(!path.endsWith('/')){res.writeHead(301,{location:path+'/'}).end();return;}file=join(file,'index.html');info=await stat(file).catch(()=>null);}

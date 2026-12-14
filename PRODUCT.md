@@ -2,7 +2,7 @@
 
 An image-led industrial-design portfolio for visitors exploring Alex's work.
 Personal presents the owner-selected public collection, genuine case links,
-native/Compass galleries, films and the three Original Tracks recordings.
+native/Compass galleries and films.
 Professional material remains withheld. No commerce, accounts or uploads.
 
 Current product direction is supplied directly by Alex through the orchestrator
