@@ -1,0 +1,27 @@
+/* Account for the browser baseline after the fixed seam trim. */
+.nc-block.ping .nc-text {margin-top: 1px; -webkit-user-select: text; user-select: text;}
+.ping .ping-bullet {display: inline-block; width: calc(17.34 * var(--unit));}
+.ping .ping-rotated {display: contents;}
+.ping .ping-rotated > picture {transform: rotate(var(--angle));}
+.ping[data-slide="ping-06"] .nc-text {
+  text-shadow: 0 calc(2.25 * var(--unit)) calc(6 * var(--unit)) #00000088;
+}
+.ping[data-slide="ping-09"] figcaption {
+  text-shadow: calc(1.5 * var(--unit)) calc(2.25 * var(--unit)) calc(5 * var(--unit)) #ffffff22;
+}
+
+/* The existing player occupies the trimmed frame and bleeds 1px vertically.
+   Unlike stills, these panels lose exactly 3px at both top and bottom. */
+.ping[data-kind="film"] .nc-stage {margin-bottom: -3px;}
+.ping .ping-reveal {position: absolute; inset: 0;}
+.ping .ping-film {position: absolute; inset: 3px 2px;}
+.ping .ping-film video {
+  width: calc(100% + 4px);
+  max-width: none;
+  height: calc(100% + 2px);
+  margin: -1px -2px;
+  object-fit: cover;
+}
+.ping .ping-film :focus-visible {outline: 2px solid var(--focus); outline-offset: 2px;}
+/* The first film's original dark poster has no lettering until playback. */
+.ping[data-slide="ping-11"]:not(:has(source[src])) .nc-text {opacity: 0;}

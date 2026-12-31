@@ -1,0 +1,33 @@
+.luma-case .luma-icon, .luma-case .luma-tag, .luma-case .nc-block .luma-map {height: calc(var(--nh) * var(--unit));}
+.luma-case .luma-leaders {position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;}
+.luma-case .luma-tag {
+  --round: calc(12 * var(--unit));
+  background: #b2b2b2;
+  border-radius: var(--round);
+}
+.luma-case .luma-tag[data-icon="voice"] {background: #6daa6c; border-bottom-right-radius: 0;}
+.luma-case .luma-tag:is([data-icon="good"],[data-icon="bad"]) {background: #ccc; border-radius: calc(6 * var(--unit));}
+.luma-case .luma-tag:is([data-icon="camera"],[data-icon="lamp"]) {border-bottom-left-radius: 0;}
+.luma-case .luma-plan[data-slide="home-two"] > .nc-stage > figure > ul > li:first-child .luma-tag[data-icon="wifi"],
+.luma-case .luma-tag[data-icon="thermometer"] {border-bottom-right-radius: 0;}
+.luma-case .luma-plan[data-slide="home-one"] > .nc-stage > figure > ul > li:last-child .luma-tag[data-icon="voice"] {
+  border-radius: 0 var(--round) var(--round) var(--round);
+}
+.luma-case .nc-block[data-kind="overlay"] .nc-text {
+  text-shadow: 0 calc(3 * var(--unit)) calc(8 * var(--unit)) #0006;
+}
+.luma-case .nc-block[data-kind="overlay"] .nc-stage::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent 50%, #0000004d 96%);
+}
+.luma-case .nc-block[data-slide="swipe"] .nc-stage::after {
+  background: linear-gradient(to right, #00000057 0%, transparent 48.5%);
+}
+.luma-case .nc-block[data-kind="overlay"] .nc-text {z-index: 1;}
+.luma-case .nc-block[data-slide="question"] .nc-text {
+  text-shadow: 0 calc(2 * var(--unit)) calc(5 * var(--unit)) #0005;
+}
+.luma-case .nc-block .luma-map {width: calc(var(--nw) * var(--unit));}

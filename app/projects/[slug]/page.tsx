@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import SiteShell from "@/app/site-shell";
-import CaseNavigation from "@/app/case-navigation";
+import { CasePresentation, ProjectMedia, mediaRatio } from "@/app/case-presentation";
 import ResponsiveImage from "@/app/responsive-image";
 import CaseText, { casePanel } from "@/app/case-text";
 import DeferredVideo from "@/app/deferred-video";
-import { sequences } from "@/lib/sequences";
-import { withBasePath } from "@/lib/base-path";
 import { projectDescriptions, socialMetadata, projectShareImage } from "@/lib/social-metadata";
 import {
   getProject,
@@ -16,74 +13,6 @@ import {
 } from "@/lib/portfolio";
 
 type MediaItem = ReturnType<typeof getProjectMedia>[number];
-
-// Each case medium carries its intrinsic ratio; CSS uses it to trim the authored
-// assets' translucent or off-colour outer pixels so stacked panels meet seamlessly.
-const mediaRatio = (width: number, height: number) => ({"--media-ratio": String(height / width)}) as React.CSSProperties;
-
-function ProjectVideo({
-  item,
-  slug,
-  index,
-}: {
-  item: MediaItem;
-  slug: ProjectSlug;
-  index: number;
-}) {
-  return (
-    <DeferredVideo
-      className="case-video"
-      source={item.source}
-      poster={item.poster}
-      label={casePanel(item.source)?.alt ?? "Project video"}
-      loop={!(slug === "luma" && index === 0)}
-      width={item.width}
-      height={item.height}
-      mediaStyle={mediaRatio(item.width, item.height)}
-    />
-  );
-}
-
-function ProjectMedia({
-  item,
-  slug,
-  index,
-}: {
-  item: MediaItem;
-  slug: ProjectSlug;
-  index: number;
-}) {
-  if (item.kind === "video") {
-    return <ProjectVideo item={item} slug={slug} index={index} />;
-  }
-  if (item.kind === "sequence") return <CaseSequence name={item.sequence!} />;
-
-  // The third panel is the measured mobile LCP on these three case routes.
-  const mobileLcp = index === 2 && ["ping", "luma", "mode"].includes(slug);
-
-  return (
-    <ResponsiveImage
-      src={item.source}
-      alt={casePanel(item.source)?.alt ?? ""}
-      width={item.width}
-      height={item.height}
-      sizes="100vw"
-      className="case-media"
-      style={mediaRatio(item.width, item.height)}
-      loading={index < 2 || mobileLcp ? "eager" : "lazy"}
-      fetchPriority={index === 0 || mobileLcp ? "high" : "auto"}
-      decoding={index === 0 ? "sync" : "async"}
-    />
-  );
-}
-
-// Apple-style scroll-scrubbed frame sequence (public/assets/scroll-sequence). Edge to edge in the
-// case stack, no text over it; the first-frame poster is the first paint, and the module's
-// reduced-motion and no-JS still apply.
-function CaseSequence({ name }: { name: string }) {
-  const sequence = sequences[name];
-  return <div className="case-sequence" dangerouslySetInnerHTML={{ __html: sequence.html.replaceAll("{BASE}", withBasePath(sequence.base)) }} />;
-}
 
 function HyphaeComposite({ image, video }: {
   image: MediaItem;
@@ -247,6 +176,12 @@ export default async function ProjectPage({
   if (!project) notFound();
 
   const projectSlug = project.slug as ProjectSlug;
+  if (process.env.PORTFOLIO_NATIVE === "true") {
+    const { nativeCases } = await import("@/app/native");
+    const NativeCase = nativeCases[projectSlug];
+    if (NativeCase) return <NativeCase />;
+  }
+
   const media = getProjectMedia(projectSlug);
   const presentation = projectSlug === "hyphae" ? (
     <HyphaePresentation media={media} />
@@ -258,27 +193,5 @@ export default async function ProjectPage({
       </div>
     ))
   );
-  const sequenceIndex = media.findIndex(item => item.kind === "sequence");
-  const pinStart = Math.max(0, sequenceIndex - 4);
-  const pinEnd = sequenceIndex + 5;
-
-  return (
-    <SiteShell casePage>
-      <h1 className="sr-only">{project.title}</h1>
-      <div className="portfolio-case-stack">
-        {sequenceIndex >= 0 && Array.isArray(presentation) ? <>
-          {presentation.slice(0, pinStart)}
-          <div className="case-scroll-track"><div className="case-pin-strip">
-            {presentation.slice(pinStart, pinEnd)}
-          </div></div>
-          {presentation.slice(pinEnd)}
-        </> : presentation}
-      </div>
-      <CaseNavigation slug={projectSlug} />
-      {media.some(item => item.kind === "sequence") && <>
-        <link rel="stylesheet" href={withBasePath("/assets/scroll-sequence/scroll-sequence.css")} precedence="default" />
-        <script src={withBasePath("/assets/scroll-sequence/scroll-sequence.js")} defer />
-      </>}
-    </SiteShell>
-  );
+  return <CasePresentation slug={projectSlug} title={project.title} presentation={presentation} />;
 }

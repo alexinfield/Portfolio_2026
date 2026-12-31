@@ -1,0 +1,2170 @@
+[
+  {
+    "id": "mode-01",
+    "slide": "67a811522243c7806cfc6763_1.jpg",
+    "ground": "black",
+    "kind": "full picture",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3240
+    ],
+    "text": [],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          596.7078,
+          0.0,
+          843.2922,
+          810.0
+        ],
+        "crop": [
+          0,
+          705.917,
+          2712.043,
+          2604.253
+        ],
+        "bestSource": "pictures/mode/box-and-leg.jpg",
+        "original": "source-assets/figma/mode/001-dsc5534-edit1.jpg",
+        "sourceSize": [
+          2713,
+          4096
+        ],
+        "sha256": "deea81eb6b275a120a56f33dc09ce25e2f1863efed6969c6e1a30b118f18c64c",
+        "alsoIn": [],
+        "alt": "Close detail of the plywood leg and box against black.",
+        "note": "The black cutout is in the photograph. Extend the same black to the left edge.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/box-and-leg",
+          "widths": [
+            284,
+            471,
+            647,
+            940,
+            1233,
+            1525
+          ],
+          "sizes": "calc(58.56196vw + 2.3425px)",
+          "width": 1525,
+          "height": 1465
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Close-up photograph of the wooden table leg and open box shelf.",
+    "doubts": []
+  },
+  {
+    "id": "mode-02",
+    "slide": "67ab87e2cb8a883f8953d763_2.png",
+    "ground": "black",
+    "kind": "title",
+    "height": 369.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      1476
+    ],
+    "text": [
+      {
+        "role": "title",
+        "words": "Folio",
+        "x": 95.946,
+        "y": 66.46,
+        "w": 179.955,
+        "size": 84,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 95,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Folio",
+            "x": 95.946,
+            "baseline": 134.12,
+            "advance": 179.83,
+            "inkBox": [
+              102.75,
+              77.0,
+              169.75,
+              58.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Folio is a bedside table designed for the routines of\nmodern life. Three distinct layers allow for users to\nsegment needs based on frequency of use and\nvisibility.",
+        "x": 96.001,
+        "y": 185.8,
+        "w": 401.745,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Folio is a bedside table designed for the routines of",
+            "x": 96.042,
+            "baseline": 202.42,
+            "advance": 401.62,
+            "inkBox": [
+              97.5,
+              190.0,
+              400.0,
+              16.0
+            ]
+          },
+          {
+            "words": "modern life. Three distinct layers allow for users to",
+            "x": 95.848,
+            "baseline": 226.42,
+            "advance": 399.604,
+            "inkBox": [
+              97.0,
+              214.0,
+              397.75,
+              16.0
+            ]
+          },
+          {
+            "words": "segment needs based on frequency of use and",
+            "x": 95.96,
+            "baseline": 250.42,
+            "advance": 367.46,
+            "inkBox": [
+              96.5,
+              238.0,
+              365.75,
+              16.0
+            ]
+          },
+          {
+            "words": "visibility.",
+            "x": 96.124,
+            "baseline": 274.49,
+            "advance": 68.762,
+            "inkBox": [
+              96.25,
+              262.25,
+              67.25,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "TYPE",
+        "x": 1031.392,
+        "y": 189.92,
+        "w": 42.775,
+        "size": 18,
+        "weight": 500,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "TYPE",
+            "x": 1031.392,
+            "baseline": 206.24,
+            "advance": 42.65,
+            "inkBox": [
+              1031.5,
+              194.0,
+              41.75,
+              12.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "value",
+        "words": "Research\nMaking",
+        "x": 1031.292,
+        "y": 233.17,
+        "w": 74.109,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Research",
+            "x": 1031.292,
+            "baseline": 249.74,
+            "advance": 73.984,
+            "inkBox": [
+              1032.75,
+              237.5,
+              71.5,
+              12.5
+            ]
+          },
+          {
+            "words": "Making",
+            "x": 1031.292,
+            "baseline": 273.74,
+            "advance": 59.11,
+            "inkBox": [
+              1032.75,
+              261.5,
+              56.5,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "DATE",
+        "x": 1296.042,
+        "y": 190.67,
+        "w": 44.125,
+        "size": 18,
+        "weight": 500,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "DATE",
+            "x": 1296.042,
+            "baseline": 206.99,
+            "advance": 44.0,
+            "inkBox": [
+              1297.5,
+              194.75,
+              41.75,
+              12.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "value",
+        "words": "2023",
+        "x": 1295.976,
+        "y": 221.574,
+        "w": 39.583,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "2023",
+            "x": 1295.976,
+            "baseline": 238.344,
+            "advance": 39.458,
+            "inkBox": [
+              1296.75,
+              226.5,
+              38.0,
+              12.25
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Folio artwork title, summary, project type and date panel. Panel text: Folio Type: Research, Making Date: 2023 Folio is a bedside table designed for the routines of modern life. Three distinct layers allow for users to segment needs based on frequency of use and visibility.",
+    "doubts": []
+  },
+  {
+    "id": "mode-03",
+    "slide": "67a81174c77885a7ff22d94f_3.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 1449.75,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      5799
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Modern beds have evolved into multifunctional\nhubs where users spend extended hours engaging\nin activities beyond sleep.",
+        "x": 172.726,
+        "y": 342.0048,
+        "w": 621.219,
+        "size": 28.08,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 43.2,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Modern beds have evolved into multifunctional",
+            "x": 172.726,
+            "baseline": 370.375,
+            "advance": 577.7401,
+            "inkBox": [
+              175.0,
+              351.0,
+              573.5,
+              19.75
+            ]
+          },
+          {
+            "words": "hubs where users spend extended hours engaging",
+            "x": 172.703,
+            "baseline": 413.094,
+            "advance": 621.0942,
+            "inkBox": [
+              174.5,
+              394.0,
+              617.5,
+              24.5
+            ]
+          },
+          {
+            "words": "in activities beyond sleep.",
+            "x": 172.812,
+            "baseline": 456.594,
+            "advance": 317.8497,
+            "inkBox": [
+              174.75,
+              437.5,
+              313.75,
+              24.5
+            ]
+          }
+        ]
+      },
+      {
+        "role": "caption",
+        "words": "63% of American adults follow a\nbedtime routine, involving reading,\nmedication, or getting a glass of\nwater for the night.",
+        "x": 217.0995,
+        "y": 1200.1,
+        "w": 275.663,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "63% of American adults follow a",
+            "x": 227.564,
+            "baseline": 1216.67,
+            "advance": 254.55,
+            "inkBox": [
+              228.5,
+              1204.25,
+              252.75,
+              12.75
+            ]
+          },
+          {
+            "words": "bedtime routine, involving reading,",
+            "x": 217.098,
+            "baseline": 1240.49,
+            "advance": 275.538,
+            "inkBox": [
+              218.25,
+              1228.25,
+              273.0,
+              15.75
+            ]
+          },
+          {
+            "words": "medication, or getting a glass of",
+            "x": 227.848,
+            "baseline": 1264.67,
+            "advance": 254.314,
+            "inkBox": [
+              229.0,
+              1252.25,
+              253.0,
+              15.75
+            ]
+          },
+          {
+            "words": "water for the night.",
+            "x": 279.104,
+            "baseline": 1288.67,
+            "advance": 151.782,
+            "inkBox": [
+              279.5,
+              1276.25,
+              150.0,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "caption",
+        "words": "90% of Americans report using a\ndevice within an hour of sleeping.",
+        "x": 587.002,
+        "y": 1200.1,
+        "w": 265.445,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "90% of Americans report using a",
+            "x": 590.082,
+            "baseline": 1216.67,
+            "advance": 259.282,
+            "inkBox": [
+              591.0,
+              1204.25,
+              257.5,
+              15.75
+            ]
+          },
+          {
+            "words": "device within an hour of sleeping.",
+            "x": 587.066,
+            "baseline": 1240.67,
+            "advance": 265.32,
+            "inkBox": [
+              587.75,
+              1228.25,
+              263.25,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "caption",
+        "words": "People accumulate clutter—some\nitems are used often, while many\ndon’t need to be kept nearby.",
+        "x": 950.2295,
+        "y": 1200.1,
+        "w": 268.481,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "People accumulate clutter—some",
+            "x": 950.292,
+            "baseline": 1216.49,
+            "advance": 268.356,
+            "inkBox": [
+              951.75,
+              1204.25,
+              266.25,
+              15.75
+            ]
+          },
+          {
+            "words": "items are used often, while many",
+            "x": 954.008,
+            "baseline": 1240.67,
+            "advance": 260.868,
+            "inkBox": [
+              955.25,
+              1228.25,
+              259.5,
+              15.75
+            ]
+          },
+          {
+            "words": "don’t need to be kept nearby.",
+            "x": 969.566,
+            "baseline": 1264.67,
+            "advance": 229.82,
+            "inkBox": [
+              970.25,
+              1252.25,
+              227.75,
+              15.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          918.0,
+          160.5,
+          366.0,
+          488.25
+        ],
+        "crop": [
+          0.93,
+          0.226,
+          746.312,
+          996.052
+        ],
+        "bestSource": "pictures/mode/yellow-bedside-table.png",
+        "original": "source-assets/figma/mode/002-image62.png",
+        "sourceSize": [
+          748,
+          997
+        ],
+        "sha256": "e04443d5ad8068aaf9d72e84bf83f143b79a10b6b57950ee5b38321a004aa8c2",
+        "alsoIn": [],
+        "alt": "Yellow bedside cabinet with a lamp and flowers.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/yellow-bedside-table",
+          "widths": [
+            124,
+            205,
+            281,
+            408,
+            535,
+            662
+          ],
+          "sizes": "calc(25.41667vw + 1.0167px)",
+          "width": 662,
+          "height": 883
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          249.25,
+          964.75,
+          211.5,
+          211.5
+        ],
+        "crop": [
+          0.255,
+          0,
+          735.745,
+          736
+        ],
+        "bestSource": "pictures/mode/night-routine.png",
+        "original": "source-assets/figma/mode/003-image63.png",
+        "sourceSize": [
+          736,
+          736
+        ],
+        "sha256": "5a5db3441688ae52b86304b2364e1c5e8c0a5e3d12221a24601d5c26ffa386f6",
+        "alsoIn": [],
+        "alt": "Lamp on a wooden nightstand.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/night-routine",
+          "widths": [
+            72,
+            119,
+            163,
+            236,
+            310,
+            383
+          ],
+          "sizes": "calc(14.6875vw + 0.5875px)",
+          "width": 383,
+          "height": 383
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          614.0,
+          964.75,
+          211.5,
+          211.5
+        ],
+        "crop": [
+          59.279,
+          136.88,
+          356.54,
+          357.537
+        ],
+        "bestSource": "pictures/mode/bedtime-phone.png",
+        "original": "source-assets/figma/mode/004-image64.png",
+        "sourceSize": [
+          474,
+          632
+        ],
+        "sha256": "d4a5a2d851070e6bf80cfee9993cc18cf157187721b843001664b4c16261731d",
+        "alsoIn": [],
+        "alt": "Phone on the bedding.",
+        "note": "The phone is below center in the original. The square crop moves it to the center.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/bedtime-phone",
+          "widths": [
+            72,
+            119,
+            163,
+            236,
+            310,
+            356
+          ],
+          "sizes": "calc(14.6875vw + 0.5875px)",
+          "width": 356,
+          "height": 356
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          978.75,
+          965.0,
+          211.5,
+          211.25
+        ],
+        "crop": [
+          330.704,
+          0,
+          842.853,
+          842.583
+        ],
+        "bestSource": "pictures/mode/bedside-clutter.png",
+        "original": "source-assets/figma/mode/005-image65.png",
+        "sourceSize": [
+          1500,
+          844
+        ],
+        "sha256": "cb9c2bc16d2d8d6b77ccc5ee50cadca9181caa4b8fc7c112df9ca16b863da4d4",
+        "alsoIn": [],
+        "alt": "Small items on a dark bedside table.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/bedside-clutter",
+          "widths": [
+            72,
+            119,
+            163,
+            236,
+            310,
+            383
+          ],
+          "sizes": "calc(14.6875vw + 0.5875px)",
+          "width": 383,
+          "height": 383
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Bedside photographs and research captions about routines, devices and clutter. Panel text: Modern beds have evolved into multifunctional hubs where users spend extended hours engaging in activities beyond sleep. 63% of American adults follow a bedtime routine, involving reading, medication, or getting a glass of water for the night. 90% of Americans report using a device within an hour of sleeping. People accumulate clutter—some items are used often, while many don't need to be kept nearby.",
+    "doubts": []
+  },
+  {
+    "id": "mode-04",
+    "slide": "67a811927cb123b274e008e3_4.jpg",
+    "ground": "picture",
+    "kind": "question",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3240
+    ],
+    "text": [
+      {
+        "role": "question",
+        "words": "How might we create bedside tables that\nfocus on functional versatility to meet the\nvaried needs of modern users?",
+        "x": 373.3318,
+        "y": 337.125,
+        "w": 694.15,
+        "size": 37.5,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 45.75,
+        "tracking": 0.2535,
+        "stroke": 0.85,
+        "lines": [
+          {
+            "words": "How might we create bedside tables that",
+            "x": 377.137,
+            "baseline": 368.325,
+            "advance": 686.3125,
+            "inkBox": [
+              379.75,
+              343.25,
+              683.0,
+              32.25
+            ]
+          },
+          {
+            "words": "focus on functional versatility to meet the",
+            "x": 373.4,
+            "baseline": 413.95,
+            "advance": 694.025,
+            "inkBox": [
+              373.5,
+              388.5,
+              693.0,
+              32.75
+            ]
+          },
+          {
+            "words": "varied needs of modern users?",
+            "x": 463.413,
+            "baseline": 459.7,
+            "advance": 513.9875,
+            "inkBox": [
+              463.25,
+              434.25,
+              512.25,
+              26.25
+            ]
+          }
+        ],
+        "shadow": [
+          1.5,
+          2.25,
+          2.5,
+          "#00000050"
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          810.0
+        ],
+        "crop": [
+          221.3,
+          124.36,
+          2437.19,
+          1370.48
+        ],
+        "bestSource": "pictures/mode/lamp-and-bed.png",
+        "original": "source-assets/figma/mode/006-image.png",
+        "sourceSize": [
+          2880,
+          1620
+        ],
+        "sha256": "4ca96c757ac063569840f20a77ec748549f56603a4824d0181affb5ddf6512c4",
+        "alsoIn": [],
+        "alt": "Bed, lamp and bedside table.",
+        "note": "Enlarged about 18.2% from full bleed. Blur over black at left and right. Extend the photo vertically through the top and bottom edges before clipping.",
+        "blur": 10.19,
+        "slideOnly": false,
+        "horizontalBlurGround": "black",
+        "web": {
+          "base": "/assets/mode/native/lamp-and-bed",
+          "widths": [
+            484,
+            804,
+            1104,
+            1604,
+            2104,
+            2437
+          ],
+          "sizes": "calc(100.0vw + 4.0px)",
+          "width": 2437,
+          "height": 1493,
+          "bleedY": 36
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A blurred bedside table photograph behind the design question. Panel text: How might we create bedside tables that focus on functional versatility to meet the varied needs of modern users?",
+    "doubts": []
+  },
+  {
+    "id": "mode-05",
+    "slide": "67a81196c10a1362492b3a09_5.jpg",
+    "ground": "black",
+    "kind": "section title",
+    "height": 111.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      444
+    ],
+    "text": [
+      {
+        "role": "section",
+        "words": "Design Process",
+        "x": 496.5645,
+        "y": 17.47,
+        "w": 447.244,
+        "size": 63,
+        "weight": 500,
+        "color": "#999999",
+        "align": "center",
+        "lineHeight": 75,
+        "tracking": 0.3869,
+        "stroke": 1.0,
+        "lines": [
+          {
+            "words": "Design Process",
+            "x": 496.147,
+            "baseline": 70.09,
+            "advance": 447.119,
+            "inkBox": [
+              500.75,
+              27.75,
+              441.0,
+              54.5
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Black section divider labelled Design Process. Panel text: Design Process",
+    "doubts": []
+  },
+  {
+    "id": "mode-06",
+    "slide": "67a8119c6f5cfc91a5a03a82_6.jpg",
+    "ground": "black",
+    "kind": "columns",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3240
+    ],
+    "text": [
+      {
+        "role": "title",
+        "words": "Design Criteria",
+        "x": 172.763,
+        "y": 152.65,
+        "w": 173.458,
+        "size": 27,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 30,
+        "tracking": 0.2271,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Design Criteria",
+            "x": 172.763,
+            "baseline": 173.93,
+            "advance": 173.333,
+            "inkBox": [
+              174.75,
+              155.5,
+              170.25,
+              23.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Functional",
+        "x": 162.909,
+        "y": 564.266,
+        "w": 133.989,
+        "size": 28.9,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Functional",
+            "x": 162.909,
+            "baseline": 588.152,
+            "advance": 133.8639,
+            "inkBox": [
+              165.25,
+              568.5,
+              129.5,
+              20.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Provide practical and efficient methods to\nmeet user needs.",
+        "x": 162.8675,
+        "y": 618.0664,
+        "w": 318.206,
+        "size": 17.34,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Provide practical and efficient methods to",
+            "x": 162.845,
+            "baseline": 634.715,
+            "advance": 318.0808,
+            "inkBox": [
+              164.25,
+              622.75,
+              316.0,
+              15.25
+            ]
+          },
+          {
+            "words": "meet user needs.",
+            "x": 162.89,
+            "baseline": 660.041,
+            "advance": 131.6949,
+            "inkBox": [
+              164.0,
+              648.25,
+              129.25,
+              12.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Tasteful",
+        "x": 544.322,
+        "y": 563.888,
+        "w": 103.136,
+        "size": 29.75,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0.0467,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Tasteful",
+            "x": 544.322,
+            "baseline": 588.278,
+            "advance": 103.011,
+            "inkBox": [
+              544.5,
+              567.75,
+              100.75,
+              21.0
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Balance form and function to look good in\nany space.",
+        "x": 544.445,
+        "y": 617.6153,
+        "w": 326.325,
+        "size": 17.88,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Balance form and function to look good in",
+            "x": 544.552,
+            "baseline": 634.587,
+            "advance": 326.1996,
+            "inkBox": [
+              546.0,
+              622.25,
+              323.75,
+              16.0
+            ]
+          },
+          {
+            "words": "any space.",
+            "x": 544.338,
+            "baseline": 660.976,
+            "advance": 83.7883,
+            "inkBox": [
+              545.0,
+              652.0,
+              81.75,
+              12.5
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Intuitive",
+        "x": 926.139,
+        "y": 564.7086,
+        "w": 108.579,
+        "size": 30.36,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Intuitive",
+            "x": 926.139,
+            "baseline": 588.895,
+            "advance": 108.4539,
+            "inkBox": [
+              928.75,
+              568.25,
+              104.75,
+              21.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Design choices should guide the user to\ninteract with functionality effortlessly.",
+        "x": 926.0745,
+        "y": 618.0664,
+        "w": 302.206,
+        "size": 17.34,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Design choices should guide the user to",
+            "x": 926.095,
+            "baseline": 634.541,
+            "advance": 302.0808,
+            "inkBox": [
+              927.5,
+              622.75,
+              300.0,
+              15.25
+            ]
+          },
+          {
+            "words": "interact with functionality effortlessly.",
+            "x": 926.054,
+            "baseline": 660.215,
+            "advance": 289.0316,
+            "inkBox": [
+              927.25,
+              648.25,
+              286.5,
+              15.25
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          163.0,
+          195.25,
+          350.25,
+          350.5
+        ],
+        "crop": [
+          65.388,
+          65.574,
+          605.736,
+          604.483
+        ],
+        "bestSource": "pictures/mode/wall-shelf.png",
+        "original": "source-assets/figma/mode/008-image68.png",
+        "sourceSize": [
+          736,
+          736
+        ],
+        "sha256": "f6ea51a835b814767841c5b4517bd6d1430df3d64dade773e4926da0d92278a7",
+        "alsoIn": [],
+        "alt": "Wall-mounted shelf with a phone slot.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/wall-shelf",
+          "widths": [
+            118,
+            196,
+            269,
+            391,
+            512,
+            605
+          ],
+          "sizes": "calc(24.32292vw + 0.9729px)",
+          "width": 605,
+          "height": 605
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          544.5,
+          195.25,
+          350.25,
+          350.5
+        ],
+        "crop": [
+          76.257,
+          0.754,
+          581.335,
+          580.149
+        ],
+        "bestSource": "pictures/mode/wood-joint.png",
+        "original": "source-assets/figma/mode/010-image66.png",
+        "sourceSize": [
+          735,
+          582
+        ],
+        "sha256": "337f96cf04f68a96a6c63b254859aa4d307365dfd4cd1f33b3e5bba74d9857e9",
+        "alsoIn": [],
+        "alt": "Detail of a rounded wooden corner and drawer.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/wood-joint",
+          "widths": [
+            118,
+            196,
+            269,
+            391,
+            512,
+            581
+          ],
+          "sizes": "calc(24.32292vw + 0.9729px)",
+          "width": 581,
+          "height": 581
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          926.0,
+          195.25,
+          350.5,
+          350.5
+        ],
+        "crop": [
+          56.037,
+          1.06,
+          581.642,
+          580.425
+        ],
+        "bestSource": "pictures/mode/bent-plywood.png",
+        "original": "source-assets/figma/mode/012-image67.png",
+        "sourceSize": [
+          693,
+          1200
+        ],
+        "sha256": "428206db90380ddacc4ab92dd5d59334b7103303469f5a59ec5b74814f87ef0e",
+        "alsoIn": [],
+        "alt": "Bent plywood shelf beside a cushion.",
+        "note": "Only the upper scene of the vertical source is used.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/bent-plywood",
+          "widths": [
+            118,
+            196,
+            269,
+            391,
+            513,
+            581
+          ],
+          "sizes": "calc(24.34028vw + 0.9736px)",
+          "width": 581,
+          "height": 581
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Reference photographs illustrating the three table design criteria. Panel text: Design Criteria Functional Provide practical and efficient methods to meet user needs. Tasteful Balance form and function to look good in any space. Intuitive Design choices should guide the user to interact with functionality effortlessly.",
+    "doubts": []
+  },
+  {
+    "id": "mode-08",
+    "slide": "67a811a3ed7c682ff5a9b429_8.jpg",
+    "ground": "black",
+    "kind": "section title",
+    "height": 135.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      540
+    ],
+    "text": [
+      {
+        "role": "section",
+        "words": "Making",
+        "x": 614.5845,
+        "y": 41.47,
+        "w": 210.51,
+        "size": 63,
+        "weight": 500,
+        "color": "#999999",
+        "align": "center",
+        "lineHeight": 75,
+        "tracking": 0.6242,
+        "stroke": 1.0,
+        "lines": [
+          {
+            "words": "Making",
+            "x": 614.647,
+            "baseline": 94.09,
+            "advance": 210.385,
+            "inkBox": [
+              619.25,
+              51.75,
+              202.25,
+              54.5
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Black section divider labelled Making. Panel text: Making",
+    "doubts": []
+  },
+  {
+    "id": "mode-09",
+    "slide": "67a811a6cb99ecafb35c483f_9.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 759.75,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3039
+    ],
+    "text": [
+      {
+        "role": "caption",
+        "words": "The rectangular box was built first, as the backbone of the piece",
+        "x": 467.0795,
+        "y": 687.5,
+        "w": 505.881,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "The rectangular box was built first, as the backbone of the piece",
+            "x": 467.142,
+            "baseline": 704.17,
+            "advance": 505.756,
+            "inkBox": [
+              467.25,
+              691.75,
+              505.0,
+              16.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          489.0,
+          48.0,
+          462.0,
+          615.75
+        ],
+        "crop": [
+          465.798,
+          866.998,
+          2092.48,
+          2787.156
+        ],
+        "bestSource": "pictures/mode/glue-up.jpg",
+        "original": "source-assets/figma/mode/015-img67181.jpg",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "c9df81015452845e3e39f3cf8d6812fa7ec5de17f1ac18f639275184447ed964",
+        "alsoIn": [
+          "in/mode/originals/photography/250203 process/IMG_6718.jpeg"
+        ],
+        "alt": "Clamps holding the box together.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/glue-up",
+          "widths": [
+            156,
+            258,
+            355,
+            515,
+            676,
+            836
+          ],
+          "sizes": "calc(32.08333vw + 1.2833px)",
+          "width": 836,
+          "height": 1114
+        }
+      }
+    ],
+    "links": [],
+    "alt": "The rectangular wooden shelf box clamped during construction. Panel text: The rectangular box was built first, as the backbone of the piece",
+    "doubts": []
+  },
+  {
+    "id": "mode-10",
+    "slide": "67a811aa95a8c3687e827ffa_10.jpg",
+    "ground": "black",
+    "kind": "columns",
+    "height": 850.5,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3402
+    ],
+    "text": [
+      {
+        "role": "caption",
+        "words": "Laser cut templates were used as a guide for a router to repeatedly and accurately cut the legs out",
+        "x": 325.041,
+        "y": 778.35,
+        "w": 790,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Laser cut templates were used as a guide for a router to repeatedly and accurately cut the legs out",
+            "x": 339.292,
+            "baseline": 794.92,
+            "advance": 761.498,
+            "inkBox": [
+              340.75,
+              782.5,
+              759.5,
+              16.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          142.5,
+          48.5,
+          528.75,
+          705.5
+        ],
+        "crop": [
+          1.3024,
+          0.796,
+          2849.3348,
+          3802.204
+        ],
+        "bestSource": "pictures/mode/leg-template.jpg",
+        "original": "source-assets/figma/mode/016-img66791.jpg",
+        "sourceSize": [
+          2852,
+          3803
+        ],
+        "sha256": "7935f054b7f15f65da885ac5848e60baee4ea20a4fdbec068acde22b946cec9a",
+        "alsoIn": [
+          "in/mode/originals/photography/250203 process/IMG_6679.jpeg"
+        ],
+        "alt": "Legs and template on a workbench.",
+        "note": "Use the measured crop. No additional tint. Convert the embedded Apple Wide Color Sharing Profile profile to sRGB for the website.",
+        "slideOnly": false,
+        "convertToSRGB": true,
+        "sourceProfile": "Apple Wide Color Sharing Profile",
+        "web": {
+          "base": "/assets/mode/native/leg-template",
+          "widths": [
+            178,
+            296,
+            406,
+            589,
+            773,
+            957
+          ],
+          "sizes": "calc(36.71875vw + 1.4688px)",
+          "width": 957,
+          "height": 1277
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          767.25,
+          48.0,
+          530.25,
+          706.5
+        ],
+        "crop": [
+          0,
+          1.386,
+          3024,
+          4030.614
+        ],
+        "bestSource": "pictures/mode/routed-legs.jpg",
+        "original": "source-assets/figma/mode/017-img66991.jpg",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "eebcc6e0eb030bda18ad5414288112ed114b7f7ec2a45314dc4f33d6095b9d80",
+        "alsoIn": [
+          "in/mode/originals/photography/250203 process/IMG_6699.jpeg"
+        ],
+        "alt": "Joined wooden leg assembly on a workbench.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/routed-legs",
+          "widths": [
+            179,
+            297,
+            407,
+            591,
+            775,
+            959
+          ],
+          "sizes": "calc(36.82292vw + 1.4729px)",
+          "width": 959,
+          "height": 1278
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Wooden leg frames and router templates on a workshop bench. Panel text: Laser cut templates were used as a guide for a router to repeatedly and accurately cut the legs out",
+    "doubts": []
+  },
+  {
+    "id": "mode-11",
+    "slide": "67a811aec77885a7ff23000c_11.jpg",
+    "ground": "black",
+    "kind": "picture",
+    "height": 952.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3808
+    ],
+    "text": [],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          434.75,
+          48.0,
+          570.5,
+          856.0
+        ],
+        "crop": [
+          337.307,
+          251.808,
+          2351.871,
+          3527.874
+        ],
+        "bestSource": "pictures/mode/shop-assembly.jpg",
+        "original": "source-assets/figma/mode/019-img67261.jpg",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "58676e769e242b40ab0932301a39e0de06fafbfcb6c0bd3f559d63d55cb9242e",
+        "alsoIn": [
+          "in/mode/originals/photography/250203 process/IMG_6726.jpeg"
+        ],
+        "alt": "Assembled Folio table in the workshop.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/shop-assembly",
+          "widths": [
+            192,
+            319,
+            438,
+            636,
+            834,
+            1032
+          ],
+          "sizes": "calc(39.61806vw + 1.5847px)",
+          "width": 1032,
+          "height": 1548
+        }
+      }
+    ],
+    "links": [],
+    "alt": "The unfinished bedside table standing on a workshop bench.",
+    "doubts": []
+  },
+  {
+    "id": "mode-12",
+    "slide": "67a811b109b34f5402912864_12.jpg",
+    "ground": "black",
+    "kind": "section title",
+    "height": 120.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      481
+    ],
+    "text": [
+      {
+        "role": "section",
+        "words": "Design",
+        "x": 622.3345,
+        "y": 22.47,
+        "w": 194.756,
+        "size": 63,
+        "weight": 500,
+        "color": "#999999",
+        "align": "center",
+        "lineHeight": 75,
+        "tracking": 0.4765,
+        "stroke": 1.0,
+        "lines": [
+          {
+            "words": "Design",
+            "x": 622.397,
+            "baseline": 74.59,
+            "advance": 194.631,
+            "inkBox": [
+              627.0,
+              32.25,
+              187.0,
+              54.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Black section divider labelled Design. Panel text: Design",
+    "doubts": []
+  },
+  {
+    "id": "mode-13",
+    "slide": "67a811b5e13cab3fb512139e_13.jpg",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 960.0,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3840
+    ],
+    "text": [],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          960.0
+        ],
+        "crop": [
+          0,
+          182.617,
+          3082,
+          2053.489
+        ],
+        "bestSource": "pictures/mode/studio-low-angle.jpg",
+        "original": "source-assets/figma/mode/021-665-fb92-ad4-fed8-da46-bf0271-dsc55501.jpg",
+        "sourceSize": [
+          3082,
+          2276
+        ],
+        "sha256": "ad9b4957e3f2604e898175ebb3286c2323a200d7be1526c34bcce46e5ebed385",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/665fb92ad4fed8da46bf0271_DSC_5550.jpeg"
+        ],
+        "alt": "Folio photographed from below in the studio.",
+        "note": "The sweep and studio edges remain. Crop the vertical excess with the measured top offset. Convert the embedded Display P3 profile to sRGB for the website.",
+        "slideOnly": false,
+        "convertToSRGB": true,
+        "sourceProfile": "Display P3",
+        "web": {
+          "base": "/assets/mode/native/studio-low-angle",
+          "widths": [
+            484,
+            804,
+            1104,
+            1604,
+            2104,
+            2604
+          ],
+          "sizes": "calc(100.0vw + 4.0px)",
+          "width": 2604,
+          "height": 1736
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Front view of the finished wooden table with its lower box shelf.",
+    "doubts": []
+  },
+  {
+    "id": "mode-14",
+    "slide": "67ab87f9ddb8b343f26dd095_14.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3241
+    ],
+    "text": [
+      {
+        "role": "body",
+        "words": "Folio’s midcentury look fits into nearly any home.",
+        "x": 172.821,
+        "y": 393.3509,
+        "w": 378.162,
+        "size": 17.64,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Folio’s midcentury look fits into nearly any home.",
+            "x": 172.821,
+            "baseline": 409.672,
+            "advance": 378.0371,
+            "inkBox": [
+              174.25,
+              397.5,
+              375.25,
+              15.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          627.25,
+          86.5,
+          640.0,
+          638.25
+        ],
+        "crop": [
+          757.845,
+          260.022,
+          2489.189,
+          2484.848
+        ],
+        "bestSource": "pictures/mode/bedside.jpg",
+        "original": "source-assets/figma/mode/023-be21.jpg",
+        "sourceSize": [
+          4007,
+          3005
+        ],
+        "sha256": "95695f013e061856363d628c4bf68e4a7943003fe22c95a329858b792ffe1290",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/be-2.jpg"
+        ],
+        "alt": "Folio beside a bed with books and a charger.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/bedside",
+          "widths": [
+            216,
+            358,
+            491,
+            713,
+            936,
+            1158
+          ],
+          "sizes": "calc(44.44444vw + 1.7778px)",
+          "width": 1158,
+          "height": 1155
+        }
+      }
+    ],
+    "links": [],
+    "alt": "The wooden bedside table holding books and a charging phone. Panel text: Folio’s midcentury look fits into nearly any home.",
+    "doubts": []
+  },
+  {
+    "id": "mode-15",
+    "slide": "67a811bfb8d99a7caff72b30_15.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3241
+    ],
+    "text": [
+      {
+        "role": "body",
+        "words": "A large surface lets you keep\nwhatever you need ready to go.",
+        "x": 957.5495,
+        "y": 378.7419,
+        "w": 252.181,
+        "size": 18.24,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 26.625,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "A large surface lets you keep",
+            "x": 957.5,
+            "baseline": 396.586,
+            "advance": 230.7114,
+            "inkBox": [
+              957.5,
+              384.0,
+              230.0,
+              16.25
+            ]
+          },
+          {
+            "words": "whatever you need ready to go.",
+            "x": 957.599,
+            "baseline": 422.903,
+            "advance": 252.0558,
+            "inkBox": [
+              958.0,
+              410.5,
+              250.25,
+              16.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          102.75,
+          114.25,
+          777.75,
+          583.5
+        ],
+        "crop": [
+          175.94,
+          129.691,
+          3662.928,
+          2749.737
+        ],
+        "bestSource": "pictures/mode/tabletop.jpg",
+        "original": "source-assets/figma/mode/024-be31.jpg",
+        "sourceSize": [
+          4013,
+          3010
+        ],
+        "sha256": "a5074f44436260f882521616a31212778008e89f7798616b848b30f6d39da55b",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/be-3.jpg"
+        ],
+        "alt": "Books, keys and a tablet on the tabletop.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/tabletop",
+          "widths": [
+            262,
+            435,
+            597,
+            867,
+            1137,
+            1407
+          ],
+          "sizes": "calc(54.01042vw + 2.1604px)",
+          "width": 1407,
+          "height": 1056
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Overhead view of the tabletop with a book, keys, tray and phone. Panel text: A large surface lets you keep whatever you need ready to go.",
+    "doubts": []
+  },
+  {
+    "id": "mode-16",
+    "slide": "67a811c2c2547283e02eb121_16.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3241
+    ],
+    "text": [
+      {
+        "role": "body",
+        "words": "An open shelf organizes frequently used yet visually\ndistracting items, like cables, keeping them\naccessible while minimizing clutter.",
+        "x": 172.83,
+        "y": 276.5739,
+        "w": 400.498,
+        "size": 17.64,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "An open shelf organizes frequently used yet visually",
+            "x": 172.75,
+            "baseline": 292.922,
+            "advance": 400.3735,
+            "inkBox": [
+              172.75,
+              280.75,
+              400.25,
+              15.75
+            ]
+          },
+          {
+            "words": "distracting items, like cables, keeping them",
+            "x": 172.83,
+            "baseline": 319.245,
+            "advance": 334.9258,
+            "inkBox": [
+              173.5,
+              307.25,
+              333.25,
+              15.5
+            ]
+          },
+          {
+            "words": "accessible while minimizing clutter.",
+            "x": 172.847,
+            "baseline": 344.745,
+            "advance": 274.261,
+            "inkBox": [
+              173.5,
+              332.75,
+              272.25,
+              15.5
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "An enclosed shelf stores long-term, infrequently used\nitems out of sight, yet still within easy reach.",
+        "x": 172.7665,
+        "y": 483.9884,
+        "w": 415.022,
+        "size": 17.64,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "An enclosed shelf stores long-term, infrequently used",
+            "x": 172.75,
+            "baseline": 499.922,
+            "advance": 414.8966,
+            "inkBox": [
+              172.75,
+              487.75,
+              413.75,
+              15.75
+            ]
+          },
+          {
+            "words": "items out of sight, yet still within easy reach.",
+            "x": 172.783,
+            "baseline": 526.172,
+            "advance": 343.3254,
+            "inkBox": [
+              174.0,
+              514.0,
+              340.75,
+              15.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          627.25,
+          86.5,
+          718.5,
+          638.25
+        ],
+        "crop": [
+          417.788,
+          96.879,
+          3109.945,
+          2764.602
+        ],
+        "bestSource": "pictures/mode/shelves.jpg",
+        "original": "source-assets/figma/mode/025-be41.jpg",
+        "sourceSize": [
+          3945,
+          2959
+        ],
+        "sha256": "fdea76e4c718c3c075dde0a3f79d1c9511701013b8da33f40f839f2a7dd4a6e0",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/be-4.jpg"
+        ],
+        "alt": "Two shelves holding a charger and books.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/shelves",
+          "widths": [
+            242,
+            402,
+            551,
+            801,
+            1050,
+            1300
+          ],
+          "sizes": "calc(49.89583vw + 1.9958px)",
+          "width": 1300,
+          "height": 1155
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Close-up of the open shelf holding a charging phone and the lower shelf holding books. Panel text: An open shelf organizes frequently used yet visually distracting items, like cables, keeping them accessible while minimizing clutter. An enclosed shelf stores long-term, infrequently used items out of sight, yet still within easy reach.",
+    "doubts": []
+  },
+  {
+    "id": "mode-17",
+    "slide": "67a811c63ca2444ea9863dc8_17.jpg",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 952.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3809
+    ],
+    "text": [
+      {
+        "role": "body",
+        "words": "Always-open shelves reveal every item from afar,\nreminding users of clutter and inviting them to think\nof where clutter might permanently live.",
+        "x": 821.58,
+        "y": 438.2509,
+        "w": 399.88,
+        "size": 17.64,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Always-open shelves reveal every item from afar,",
+            "x": 821.5,
+            "baseline": 454.672,
+            "advance": 381.6083,
+            "inkBox": [
+              821.5,
+              442.5,
+              380.25,
+              15.75
+            ]
+          },
+          {
+            "words": "reminding users of clutter and inviting them to think",
+            "x": 821.621,
+            "baseline": 480.922,
+            "advance": 399.7555,
+            "inkBox": [
+              822.75,
+              468.75,
+              398.75,
+              15.75
+            ]
+          },
+          {
+            "words": "of where clutter might permanently live.",
+            "x": 821.58,
+            "baseline": 506.422,
+            "advance": 310.7786,
+            "inkBox": [
+              822.25,
+              494.25,
+              308.75,
+              15.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          203.0,
+          48.75,
+          570.5,
+          855.75
+        ],
+        "crop": [
+          144.549,
+          0,
+          2353.7921,
+          3528
+        ],
+        "bestSource": "pictures/mode/side-view.jpg",
+        "original": "source-assets/figma/mode/026-be51.jpg",
+        "sourceSize": [
+          2646,
+          3528
+        ],
+        "sha256": "7171401be6db1b80d4b9e98287ee150211faf42e379698235eb07cb7b00d5714",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/be-5.jpg"
+        ],
+        "alt": "Side view of the legs, shelves and box.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/side-view",
+          "widths": [
+            192,
+            319,
+            438,
+            636,
+            834,
+            1032
+          ],
+          "sizes": "calc(39.61806vw + 1.5847px)",
+          "width": 1032,
+          "height": 1548
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Side view of the wooden table and its shelves. Panel text: Always-open shelves reveal every item from afar, reminding users of clutter and inviting them to think of where clutter might permanently live.",
+    "doubts": []
+  },
+  {
+    "id": "mode-18",
+    "slide": "67a8115d3babe2958cf74e8a_18.jpg",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 960.25,
+    "width": 1440,
+    "sourceSize": [
+      5760,
+      3841
+    ],
+    "text": [],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          960.25
+        ],
+        "crop": [
+          0.012,
+          0.018,
+          2880.988,
+          1920.982
+        ],
+        "bestSource": "pictures/mode/studio-three-quarter.jpg",
+        "original": "source-assets/figma/mode/027-be61.jpg",
+        "sourceSize": [
+          2881,
+          1921
+        ],
+        "sha256": "fbca0f165e28ed905b825829ea03b9ca6932209d61254cf0992e900dd5517c25",
+        "alsoIn": [
+          "in/mode/originals/exports/250203/be-6.jpg"
+        ],
+        "alt": "Three-quarter studio view of Folio with the open shelves facing forward.",
+        "note": "Use the measured crop. No separate color or background change detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/mode/native/studio-three-quarter",
+          "widths": [
+            484,
+            804,
+            1104,
+            1604,
+            2104,
+            2604
+          ],
+          "sizes": "calc(100.0vw + 4.0px)",
+          "width": 2604,
+          "height": 1736
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Three-quarter front view of the finished wooden bedside table.",
+    "doubts": []
+  }
+]

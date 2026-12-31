@@ -1,0 +1,1645 @@
+[
+  {
+    "id": "cover",
+    "slide": "67ed8db7585905bd1c0b4230_21.png",
+    "ground": "black",
+    "kind": "full picture",
+    "height": 810.0,
+    "text": [],
+    "pictures": [
+      {
+        "name": "hand",
+        "box": [
+          483.5,
+          68,
+          467.5,
+          742.5
+        ],
+        "alt": "A hand holding the silver purifier upright.",
+        "crop": [
+          616,
+          0,
+          680,
+          1080
+        ],
+        "bestSource": "source-assets/figma/molekule-go/001-hand-v21.jpg",
+        "sourceSize": [
+          1920,
+          1080
+        ],
+        "sha256": "81b6154a1d8f4f23075ddb98e51bb0b53abceb525c75e9f24f9375a1b78ca441",
+        "alsoIn": [
+          "in/molekule-go/originals/photoshop/250219 exports/hand v2.jpg"
+        ],
+        "note": "The same photograph occurs twice with different scale and offset.",
+        "web": {
+          "base": "/assets/molekule-go/native/hand",
+          "widths": [
+            340,
+            520,
+            680
+          ],
+          "width": 680,
+          "height": 1080,
+          "sizes": "32.47vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A hand holding a tall silver Molekule Go purifier against a black background.",
+    "doubts": []
+  },
+  {
+    "id": "title",
+    "slide": "67b7c85067f9148b23da6a5a_2.png",
+    "ground": "black",
+    "kind": "title",
+    "height": 402.0,
+    "text": [
+      {
+        "role": "title",
+        "words": "Molekule Go",
+        "x": 96,
+        "y": 65.05,
+        "w": 640,
+        "size": 84,
+        "lineHeight": 100,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "summary",
+        "words": "A portable air purifier designed for the Molekule brand.\nMolekule Go provides the peace of mind of clean air\nwherever the user goes.",
+        "x": 96.25,
+        "y": 187.0,
+        "w": 467,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "disclaimer",
+        "words": "This is a student project and is not affiliated with\nMolekule.",
+        "x": 96,
+        "y": 282.6,
+        "w": 465,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "label",
+        "words": "DATE",
+        "x": 1206,
+        "y": 191.1,
+        "w": 100,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#999999",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "date",
+        "words": "2025",
+        "x": 1206,
+        "y": 223,
+        "w": 100,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Molekule Go title, summary, student-project disclaimer and date panel. Panel text: Molekule Go Date: 2025 A portable air purifier designed for the Molekule brand. Molekule Go provides the peace of mind of clean air wherever the user goes. This is a student project and is not affiliated with Molekule.",
+    "doubts": []
+  },
+  {
+    "id": "clean-air",
+    "slide": "67b7c865ccb047690e7fe47f_3.webp",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "text": [
+      {
+        "role": "statement",
+        "words": "Clean air is an essential factor for both physical\nhealth and mental well-being.",
+        "x": 137,
+        "y": 363.25,
+        "w": 630,
+        "size": 28.12,
+        "lineHeight": 43.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [
+      {
+        "name": "room",
+        "box": [
+          899,
+          102.3,
+          404,
+          605.25
+        ],
+        "alt": "Sunlit living room with a paper pendant light and a low sofa.",
+        "crop": [
+          0,
+          0,
+          736,
+          1104
+        ],
+        "bestSource": "source-assets/figma/molekule-go/002-image87.png",
+        "sourceSize": [
+          736,
+          1104
+        ],
+        "sha256": "ebab971d0376a947962a4ced136cb9661f73d9f8afafb73b5ff74f9ab347907b",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/room",
+          "widths": [
+            288,
+            464,
+            736
+          ],
+          "width": 736,
+          "height": 1103,
+          "sizes": "28.06vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A bright living room beside a statement about clean air. Panel text: Clean air is an essential factor for both physical health and mental well-being.",
+    "doubts": []
+  },
+  {
+    "id": "research",
+    "slide": "67b7c87763f52b56f9889ffe_4.webp",
+    "ground": "black",
+    "kind": "columns",
+    "height": 639.75,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Users want to feel confident in the air\nthey breathe.",
+        "x": 124.5,
+        "y": 366.5,
+        "w": 365,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "body",
+        "words": "On average, 70% of people feel that the threat\nof airborne illness was underestimated before\nthe pandemic.",
+        "x": 124.5,
+        "y": 465.3,
+        "w": 376,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "heading",
+        "words": "Air purifiers give users peace of mind.",
+        "x": 537.25,
+        "y": 364,
+        "w": 360,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "body",
+        "words": "Research shows that during COVID, air\npurifier sales increased by nearly 60% and\nhave since stabilized at a steady 25%\nincrease.",
+        "x": 537.5,
+        "y": 465.6,
+        "w": 372,
+        "size": 18,
+        "lineHeight": 23.8,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "heading",
+        "words": "Portable air purifiers offer users an\nextra layer of security, which they find\ninvaluable.",
+        "x": 950.0,
+        "y": 368.0,
+        "w": 372,
+        "size": 20.8,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "body",
+        "words": "Users of existing portable purifiers report that\ntheir lightweight, easy-to-carry design makes\nthem a valuable addition to a multi-layered\napproach to air quality.",
+        "x": 950.25,
+        "y": 460.5,
+        "w": 374,
+        "size": 18,
+        "lineHeight": 23.8,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [
+      {
+        "name": "mask",
+        "box": [
+          177,
+          81,
+          236.25,
+          259.5
+        ],
+        "alt": "A person in a knit hat and a face mask.",
+        "crop": [
+          71,
+          0,
+          665,
+          736
+        ],
+        "bestSource": "source-assets/figma/molekule-go/003-image.png",
+        "sourceSize": [
+          736,
+          736
+        ],
+        "sha256": "774b197012a52f69865f123dbd89e0d3acf736f59cd66cb0e9654a8fd8db0e5d",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/mask",
+          "widths": [
+            240,
+            460,
+            665
+          ],
+          "width": 665,
+          "height": 730,
+          "sizes": "16.41vw"
+        }
+      },
+      {
+        "name": "home",
+        "box": [
+          591,
+          81,
+          258,
+          258
+        ],
+        "alt": "A person reading next to an air purifier.",
+        "crop": [
+          0,
+          182,
+          736,
+          736
+        ],
+        "bestSource": "source-assets/figma/molekule-go/004-image85.png",
+        "sourceSize": [
+          736,
+          1104
+        ],
+        "sha256": "359f32a133b1fa3f9437c48d705c5069fcb240077cd0074afd39b1aaf14f7a0a",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/home",
+          "widths": [
+            260,
+            470,
+            736
+          ],
+          "width": 736,
+          "height": 736,
+          "sizes": "17.92vw"
+        }
+      },
+      {
+        "name": "portable",
+        "box": [
+          1033.5,
+          85.5,
+          197.25,
+          262.5
+        ],
+        "alt": "A dark portable purifier with a loop handle.",
+        "crop": [
+          0,
+          0,
+          1224,
+          1632
+        ],
+        "bestSource": "source-assets/figma/molekule-go/005-image86.png",
+        "sourceSize": [
+          1224,
+          1632
+        ],
+        "sha256": "07d049c30a5605eda07ecc10adc5a59679a0d0132236bb5355827c30a4c355dd",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/portable",
+          "widths": [
+            210,
+            420,
+            630
+          ],
+          "width": 630,
+          "height": 838,
+          "sizes": "13.7vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Research captions beside photographs of a masked pedestrian, a person at home and a portable purifier. Panel text: Users want to feel confident in the air they breathe. On average, 70% of people feel that the threat of airborne illness was underestimated before the pandemic. Air purifiers give users peace of mind. Research shows that during COVID, air purifier sales increased by nearly 60% and have since stabilized at a steady 25% increase. Portable air purifiers offer users an extra layer of security, which they find invaluable. Users of existing portable purifiers report that their lightweight, easy-to-carry design makes them a valuable addition to a multi-layered approach to air quality.",
+    "doubts": []
+  },
+  {
+    "id": "brand",
+    "slide": "67b7c882cc51ab8479795dba_5.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 888.75,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Meet Molekule—a product pioneer in air purification technology and research.",
+        "x": 156,
+        "y": 748.5,
+        "w": 1128,
+        "size": 28.06,
+        "lineHeight": 38,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [
+      {
+        "name": "purifiers",
+        "box": [
+          216,
+          100.5,
+          1008,
+          630
+        ],
+        "alt": "Two white Molekule purifiers on a wood table in a living room.",
+        "crop": [
+          0,
+          0,
+          2000,
+          1250
+        ],
+        "bestSource": "source-assets/figma/molekule-go/006-image88.png",
+        "sourceSize": [
+          2000,
+          1250
+        ],
+        "sha256": "935cf043a7ef4a18408e8229a7c2d9b4c33031a4ef86e7775938f0a41e6742ad",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/purifiers",
+          "widths": [
+            480,
+            800,
+            1100,
+            1600,
+            2000
+          ],
+          "width": 2000,
+          "height": 1250,
+          "sizes": "70vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Two Molekule purifiers on a wooden table in a living room. Panel text: Meet Molekule—a product pioneer in air purification technology and research.",
+    "doubts": []
+  },
+  {
+    "id": "qualities",
+    "slide": "67b7c88437a55c4b598d305e_6.png",
+    "ground": "black",
+    "kind": "icon list",
+    "height": 675.1875,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Who is Molekule?",
+        "x": 200.25,
+        "y": 294.7,
+        "w": 385,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "statement",
+        "words": "Innovative research, polished\ndesign.",
+        "x": 200.5,
+        "y": 326,
+        "w": 411,
+        "size": 27.47,
+        "lineHeight": 30,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.18
+      },
+      {
+        "role": "feature",
+        "words": "Advanced technology that\neliminates pollutants,\ninstead of only capturing.",
+        "x": 674.25,
+        "y": 247.15,
+        "w": 282,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "feature",
+        "words": "Elegant design, making\nclean air a stylistic decision.",
+        "x": 966.75,
+        "y": 253.0,
+        "w": 300,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "feature",
+        "words": "App connectivity, so users\ncan engage with and\nunderstand their air quality",
+        "x": 674.25,
+        "y": 454.0,
+        "w": 280,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      },
+      {
+        "role": "feature",
+        "words": "Scientifically rigorous\nresearch and testing behind\nproducts.",
+        "x": 966.75,
+        "y": 470.0,
+        "w": 305,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      }
+    ],
+    "pictures": [
+      {
+        "name": "technology",
+        "box": [
+          674.25,
+          140.25,
+          69.9,
+          68.98
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          93.201,
+          91.9688
+        ],
+        "bestSource": "source-assets/figma/molekule-go/033-frame.svg",
+        "sourceSize": [
+          93.201,
+          91.9688
+        ],
+        "sha256": "42b3ec0d13c6c038e7a6480bf059e1be404fb98f54c0b847079138c15521fb8c",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/technology.svg"
+      },
+      {
+        "name": "design",
+        "box": [
+          966.75,
+          140.25,
+          55.66,
+          74.41
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          74.2188,
+          99.2188
+        ],
+        "bestSource": "source-assets/figma/molekule-go/034-frame1.svg",
+        "sourceSize": [
+          74.2188,
+          99.2188
+        ],
+        "sha256": "31c0abf7adc3d64c57e6e0f116c246171f9c7819b55999d3e147e6506dc06ce2",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/design.svg"
+      },
+      {
+        "name": "connectivity",
+        "box": [
+          674.25,
+          359.25,
+          62.7,
+          55.81
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          83.5938,
+          74.4157
+        ],
+        "bestSource": "source-assets/figma/molekule-go/035-frame2.svg",
+        "sourceSize": [
+          83.5938,
+          74.4157
+        ],
+        "sha256": "140452dc42012e283ef2397453b82f02a881eaee9b0a9e2f5ececd0a6175f7d2",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/connectivity.svg"
+      },
+      {
+        "name": "research",
+        "box": [
+          966.75,
+          359.25,
+          64.75,
+          72.35
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          86.3299,
+          96.4688
+        ],
+        "bestSource": "source-assets/figma/molekule-go/036-frame3.svg",
+        "sourceSize": [
+          86.3299,
+          96.4688
+        ],
+        "sha256": "3369b85b85568e36c92212aca869bc981b13feafafaa12903f52d354bcc2cc59",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/research.svg"
+      }
+    ],
+    "links": [],
+    "alt": "Molekule brand research with four icons and explanatory captions. Panel text: Who is Molekule? Innovative research, polished design. Advanced technology that eliminates pollutants, instead of only capturing. App connectivity, so users can engage with and understand their air quality Elegant design, making clean air a stylistic decision. Scientifically rigorous research and testing behind products.",
+    "doubts": []
+  },
+  {
+    "id": "comparison",
+    "slide": "67b7c890457186c9fc7a05c1_7.png",
+    "ground": "black",
+    "kind": "columns",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "heading",
+        "words": "What do they currently produce and where is a gap?",
+        "x": 320,
+        "y": 127.25,
+        "w": 800,
+        "size": 27.47,
+        "lineHeight": 30,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0.18
+      },
+      {
+        "role": "model",
+        "words": "Pro",
+        "x": 163.2,
+        "y": 595.5,
+        "w": 350,
+        "size": 29.25,
+        "lineHeight": 34,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "body",
+        "words": "High volume air purification for homes or\nbusinesses.",
+        "x": 162.75,
+        "y": 649.85,
+        "w": 350,
+        "size": 17.28,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "model",
+        "words": "Mini",
+        "x": 544.5,
+        "y": 595.25,
+        "w": 350,
+        "size": 29.5,
+        "lineHeight": 34,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "body",
+        "words": "Compact purification for bedrooms or\npersonal offices.",
+        "x": 544.5,
+        "y": 648.3,
+        "w": 350,
+        "size": 17.9,
+        "lineHeight": 26.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "symbol",
+        "words": "?",
+        "x": 926.25,
+        "y": 281,
+        "w": 350.25,
+        "size": 225,
+        "lineHeight": 243,
+        "weight": 500,
+        "color": "#999999",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "model",
+        "words": "???",
+        "x": 926.25,
+        "y": 595.85,
+        "w": 350,
+        "size": 30.3,
+        "lineHeight": 34,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      },
+      {
+        "role": "body",
+        "words": "Market opportunity for market leading\npurification in a portable factor.",
+        "x": 926.25,
+        "y": 650.05,
+        "w": 350,
+        "size": 17.32,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [
+      {
+        "name": "pro",
+        "box": [
+          162.35,
+          226.125,
+          350.25,
+          350.25
+        ],
+        "alt": "The tall Molekule Pro with a tan strap.",
+        "crop": [
+          0,
+          0,
+          800,
+          800
+        ],
+        "bestSource": "source-assets/figma/molekule-go/007-image89.png",
+        "sourceSize": [
+          800,
+          800
+        ],
+        "sha256": "6f159d1df79aa81d2fc4c5727fc56c37beaf93bafd9fcd71def2196ac2b99994",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/pro",
+          "widths": [
+            240,
+            420,
+            800
+          ],
+          "width": 800,
+          "height": 800,
+          "sizes": "24.32vw"
+        }
+      },
+      {
+        "name": "mini",
+        "box": [
+          544.5,
+          226.125,
+          350.25,
+          350.25
+        ],
+        "alt": "The shorter Molekule Mini with a side handle.",
+        "crop": [
+          150,
+          273,
+          498,
+          498
+        ],
+        "bestSource": "source-assets/figma/molekule-go/008-image90.png",
+        "sourceSize": [
+          800,
+          800
+        ],
+        "sha256": "52caa375c3a4d25e05779d38a988afcdf5cebfbefed2f3c2c4723fa9857f495c",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/mini",
+          "widths": [
+            240,
+            420,
+            498
+          ],
+          "width": 498,
+          "height": 498,
+          "sizes": "24.32vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Product comparison showing the Pro, Mini and a question mark for a portable product. Panel text: What do they currently produce and where is a gap? Pro High volume air purification for homes or businesses. Mini Compact purification for bedrooms or personal offices. ??? Market opportunity for market leading purification in a portable factor.",
+    "doubts": []
+  },
+  {
+    "id": "question",
+    "slide": "67b7c89483bd471df90f626d_8.webp",
+    "ground": "picture",
+    "kind": "question",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "question",
+        "words": "How might Molekule empower users to carry\nthe peace of mind of clean air wherever they\ngo?",
+        "x": 279,
+        "y": 339,
+        "w": 882,
+        "size": 38.14,
+        "lineHeight": 45.75,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0
+      }
+    ],
+    "pictures": [
+      {
+        "name": "interior",
+        "box": [
+          0,
+          0,
+          1440,
+          810.1875
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          78,
+          1500,
+          844
+        ],
+        "bestSource": "source-assets/figma/molekule-go/009-image91.png",
+        "sourceSize": [
+          1500,
+          1000
+        ],
+        "sha256": "371ade234b9db9d0d9d32988dc176744ccc21b0ae4c37cdd6bf869c9b5917af0",
+        "alsoIn": [],
+        "note": "Unblurred Figma original, center crop and the measured 10px CSS blur at 1440.",
+        "web": {
+          "base": "/assets/molekule-go/native/interior",
+          "widths": [
+            640,
+            1040,
+            1500
+          ],
+          "width": 1500,
+          "height": 844,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A blurred living room photograph behind the Molekule Go design question. Panel text: How might Molekule empower users to carry the peace of mind of clean air wherever they go?",
+    "doubts": []
+  },
+  {
+    "id": "sketches",
+    "slide": "67b7c898a9827fe28953cb9f_9-p-500.webp",
+    "ground": "white",
+    "kind": "full picture",
+    "height": 810.1875,
+    "text": [],
+    "pictures": [
+      {
+        "name": "drawings",
+        "box": [
+          0,
+          0,
+          1440,
+          810.1875
+        ],
+        "alt": "Hand-drawn purifier concepts exploring handles, vents, fans and swivel joints.",
+        "crop": [
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "bestSource": "more/drawings.psd",
+        "sourceSize": [
+          1920,
+          1080
+        ],
+        "sha256": "a73a19c32e673e4984648e4739abfa84327cc2a3866e9b1f5fecc98c8073d01c",
+        "alsoIn": [
+          "source-assets/figma/molekule-go/022-drawing-slide1.jpg",
+          "drawings/250217/drawings.psd",
+          "in/molekule-go/originals/drawings/250217/1.png",
+          "in/molekule-go/originals/drawings/250217/2.png"
+        ],
+        "note": "Full-resolution lossless composite from Alex’s Photoshop file. The two larger raw scans also include page edges and unrelated notes. The Figma JPG has the same layout, with additional compression.",
+        "web": {
+          "base": "/assets/molekule-go/native/drawings",
+          "widths": [
+            640,
+            1080,
+            1440,
+            1920
+          ],
+          "width": 1920,
+          "height": 1080,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A sheet of hand-drawn cylindrical purifier concepts, handles and vents.",
+    "doubts": [
+      "The pen annotations remain in the sketches. Small handwriting is not transcribed."
+    ]
+  },
+  {
+    "id": "introducing",
+    "slide": "67b7c8b5533b2b704338e5c2_12.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Meet the Molekule Go",
+        "x": 925.75,
+        "y": 391.85,
+        "w": 372,
+        "size": 27.37,
+        "lineHeight": 32,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.18
+      }
+    ],
+    "pictures": [
+      {
+        "name": "hand",
+        "box": [
+          217.7,
+          53,
+          476.9,
+          757.43
+        ],
+        "alt": "A hand holding the silver purifier upright.",
+        "crop": [
+          616,
+          0,
+          680,
+          1080
+        ],
+        "bestSource": "source-assets/figma/molekule-go/001-hand-v21.jpg",
+        "sourceSize": [
+          1920,
+          1080
+        ],
+        "sha256": "81b6154a1d8f4f23075ddb98e51bb0b53abceb525c75e9f24f9375a1b78ca441",
+        "alsoIn": [
+          "in/molekule-go/originals/photoshop/250219 exports/hand v2.jpg"
+        ],
+        "note": "The same photograph occurs twice with different scale and offset.",
+        "web": {
+          "base": "/assets/molekule-go/native/hand",
+          "widths": [
+            340,
+            520,
+            680
+          ],
+          "width": 680,
+          "height": 1080,
+          "sizes": "33.12vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Molekule Go held upright in a hand beside its introductory caption. Panel text: Meet the Molekule Go",
+    "doubts": []
+  },
+  {
+    "id": "airflow",
+    "slide": "67ed9067435598210e230469_13.png",
+    "ground": "white",
+    "kind": "diagram",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "caption",
+        "words": "an air quality monitor and purifier, for peace of mind you can feel and see",
+        "x": 300,
+        "y": 703.45,
+        "w": 840,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0.23
+      }
+    ],
+    "pictures": [
+      {
+        "name": "airflow",
+        "box": [
+          507.75,
+          88.5,
+          424.5,
+          589.6
+        ],
+        "alt": "Blue arrow above the outlet and two red arrows entering at the base.",
+        "crop": [
+          0,
+          0,
+          7500,
+          10417
+        ],
+        "bestSource": "in/molekule-go/originals/photoshop/250402 air flow/airflow.png",
+        "sourceSize": [
+          7500,
+          10417
+        ],
+        "sha256": "2263c6a618b42e73e9a837c283669edea3d09657c8595bdcced3148bb8be7c34",
+        "alsoIn": [],
+        "note": "Original red arrows. The alternate Figma export has green arrows.",
+        "web": {
+          "base": "/assets/molekule-go/native/airflow",
+          "widths": [
+            324,
+            550,
+            875,
+            1300
+          ],
+          "width": 1300,
+          "height": 1806,
+          "sizes": "29.48vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Molekule Go render with arrows showing air entering below and leaving above. Panel text: an air quality monitor and purifier, for peace of mind you can feel and see",
+    "doubts": []
+  },
+  {
+    "id": "ultraviolet",
+    "slide": "UV-animation-transcode.mp4",
+    "ground": "white",
+    "kind": "film",
+    "height": 810.0,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Combined ultraviolet light and filtering\nsanitizes air",
+        "x": 170.25,
+        "y": 378.0,
+        "w": 500,
+        "size": 25,
+        "lineHeight": 30,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.1
+      }
+    ],
+    "pictures": [
+      {
+        "name": "uv",
+        "box": [
+          720,
+          0,
+          720,
+          810
+        ],
+        "alt": "The purifier reveals the ultraviolet filter inside.",
+        "crop": [
+          1280,
+          0,
+          1280,
+          1440
+        ],
+        "bestSource": "in/molekule-go/originals/presentation/250221/UV animation.mp4",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "21b88211419210ca2032f595c988c56bc3c9e5716ff46c44d20c102ba829cacc",
+        "alsoIn": [
+          "public/assets/molekule-go/media/uv-web.mp4",
+          "public/assets/molekule-go/media/uv-web.webm"
+        ],
+        "note": "Poster from the 2560-wide master. The moving area is cropped, at half these coordinates, from the site’s matching 1280-wide web encodes to preserve the current timing and isolate the live text.",
+        "film": "/assets/molekule-go/native/uv"
+      }
+    ],
+    "links": [],
+    "alt": "Animation of the Molekule Go purifier with a caption about ultraviolet light and filtering. Panel text: Combined ultraviolet light and filtering sanitizes air",
+    "doubts": []
+  },
+  {
+    "id": "indicator",
+    "slide": "aq-indicator-transcode.mp4",
+    "ground": "black",
+    "kind": "film",
+    "height": 810.0,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Sensors monitor the air quality, providing\nvisual peace of mind",
+        "x": 941.25,
+        "y": 379.5,
+        "w": 432,
+        "size": 21.82,
+        "lineHeight": 27,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.25
+      },
+      {
+        "role": "label",
+        "words": "Good",
+        "x": 919.5,
+        "y": 702,
+        "w": 142.5,
+        "size": 21.4,
+        "lineHeight": 27,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0.25
+      },
+      {
+        "role": "label",
+        "words": "Moderate",
+        "x": 1066.5,
+        "y": 702,
+        "w": 142.5,
+        "size": 21.5,
+        "lineHeight": 27,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0.25
+      },
+      {
+        "role": "label",
+        "words": "Unhealthy",
+        "x": 1213.5,
+        "y": 702,
+        "w": 142.5,
+        "size": 21.25,
+        "lineHeight": 27,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "tracking": 0,
+        "stroke": 0.25
+      }
+    ],
+    "pictures": [
+      {
+        "name": "aq",
+        "box": [
+          0,
+          0,
+          900,
+          810
+        ],
+        "alt": "The indicator lights on the purifier change color.",
+        "crop": [
+          0,
+          0,
+          1600,
+          1440
+        ],
+        "bestSource": "in/molekule-go/originals/presentation/260201/aq indicator.mp4",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "ed5d5e256adb06fea63d7a4a20ac7e013d754ed051a1f08246be71da5fa5f990",
+        "alsoIn": [
+          "public/assets/molekule-go/media/aq-web.mp4",
+          "public/assets/molekule-go/media/aq-web.webm"
+        ],
+        "note": "Poster from the 2560-wide master. The moving area is cropped, at half these coordinates, from the site’s matching 1280-wide web encodes to preserve the current timing and isolate the live text.",
+        "film": "/assets/molekule-go/native/aq"
+      },
+      {
+        "name": "good",
+        "box": [
+          960,
+          623.25,
+          61.875,
+          72
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          79.0,
+          92.0
+        ],
+        "bestSource": "source-assets/figma/molekule-go/039-vector.svg",
+        "sourceSize": [
+          79.0,
+          92.0
+        ],
+        "sha256": "ac194c5f801fcea48eb3fbf615ac745cc9ac2c4edfd9af4f0e619000e72bc9f4",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/good.svg"
+      },
+      {
+        "name": "moderate",
+        "box": [
+          1106.75,
+          623.25,
+          62.6,
+          72
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          80.0,
+          92.0
+        ],
+        "bestSource": "source-assets/figma/molekule-go/040-vector1.svg",
+        "sourceSize": [
+          80.0,
+          92.0
+        ],
+        "sha256": "c2bc4536db6b7aa3bebd56fdd8b904fae5d0b1a846037f18f3ff9bd41b254215",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/moderate.svg"
+      },
+      {
+        "name": "unhealthy",
+        "box": [
+          1253.25,
+          623.25,
+          62.6,
+          72
+        ],
+        "alt": "",
+        "crop": [
+          0,
+          0,
+          80.0,
+          92.0
+        ],
+        "bestSource": "source-assets/figma/molekule-go/041-vector2.svg",
+        "sourceSize": [
+          80.0,
+          92.0
+        ],
+        "sha256": "ef34f88a265793647a0415cbe7d9a2673c2b915f4fbd9577da3d6e1b856a3a01",
+        "alsoIn": [],
+        "note": "Original scalable Figma vector. The adjacent text supplies its meaning.",
+        "svg": "/assets/molekule-go/native/unhealthy.svg"
+      }
+    ],
+    "links": [],
+    "alt": "Close-up animation of the purifier indicator with good, moderate and unhealthy states. Panel text: Sensors monitor the air quality, providing visual peace of mind Good Moderate Unhealthy",
+    "doubts": []
+  },
+  {
+    "id": "app",
+    "slide": "67b8c2fc707badb11073ae8a_16.png",
+    "ground": "white",
+    "kind": "picture-and-text",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Open the companion app for more advanced\nair quality information",
+        "x": 187.5,
+        "y": 381.95,
+        "w": 444,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.23
+      }
+    ],
+    "pictures": [
+      {
+        "name": "monitor",
+        "box": [
+          704.35,
+          65.25,
+          332,
+          710.48
+        ],
+        "alt": "Molekule Go viewed slightly from above.",
+        "crop": [
+          780,
+          683,
+          1000,
+          2140
+        ],
+        "bestSource": "source-assets/figma/molekule-go/025-v10202502191.png",
+        "sourceSize": [
+          2560,
+          3413
+        ],
+        "sha256": "0510aef53a92e6b87e3afbf5c505eb2228a759584eb5827bf35b06822da5b06e",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/monitor",
+          "widths": [
+            315,
+            630,
+            990
+          ],
+          "width": 990,
+          "height": 2119,
+          "sizes": "23.06vw"
+        }
+      },
+      {
+        "name": "phone",
+        "box": [
+          1091,
+          170,
+          252.07,
+          471.04
+        ],
+        "alt": "The Molekule Go companion app showing an air quality graph.",
+        "crop": [
+          0,
+          0,
+          1096,
+          2048
+        ],
+        "bestSource": "source-assets/figma/molekule-go/026-image93.png",
+        "sourceSize": [
+          1096,
+          2048
+        ],
+        "sha256": "5d9f84c01bcd7ff95767b65e57e6c0dd074a0928d8f6516e9944055107e4fdd8",
+        "alsoIn": [],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/phone",
+          "widths": [
+            242,
+            490,
+            780
+          ],
+          "width": 780,
+          "height": 1458,
+          "sizes": "17.5vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Molekule Go beside a phone displaying an air quality graph. Panel text: Open the companion app for more advanced air quality information",
+    "doubts": [
+      "Fine print inside the phone interface remains in the original screenshot."
+    ]
+  },
+  {
+    "id": "scale",
+    "slide": "67b7c8c8079958f79c5e89c8_17.webp",
+    "ground": "white",
+    "kind": "full picture",
+    "height": 810.1875,
+    "text": [],
+    "pictures": [
+      {
+        "name": "bottle",
+        "box": [
+          279.7,
+          -210.4,
+          880.6,
+          1133.46
+        ],
+        "alt": "A black water bottle beside the shorter Molekule Go.",
+        "crop": [
+          0,
+          0,
+          2560,
+          3295
+        ],
+        "bestSource": "source-assets/figma/molekule-go/027-waterbottle1.jpg",
+        "sourceSize": [
+          2560,
+          3295
+        ],
+        "sha256": "708bb5e2ce21fa9cdf44a17d270cebc9b480b60493209a33a51f2345c196c334",
+        "alsoIn": [
+          "in/molekule-go/originals/photoshop/250219 exports/waterbottle.jpg"
+        ],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/bottle",
+          "widths": [
+            480,
+            900,
+            1280,
+            1850
+          ],
+          "width": 1850,
+          "height": 2381,
+          "sizes": "61.15vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A black bottle beside a silver Molekule Go purifier on a white background.",
+    "doubts": []
+  },
+  {
+    "id": "swivel",
+    "slide": "67b7c8cb7571d49d5ac98813_18.webp",
+    "ground": "white",
+    "kind": "picture-and-text",
+    "height": 810.1875,
+    "text": [
+      {
+        "role": "caption",
+        "words": "The top swivels, allowing you to direct\nairflow",
+        "x": 188.4,
+        "y": 381.85,
+        "w": 417,
+        "size": 20.75,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "tracking": 0,
+        "stroke": 0.23
+      }
+    ],
+    "pictures": [
+      {
+        "name": "angled",
+        "box": [
+          651.35,
+          -27.15,
+          815.1,
+          865.5
+        ],
+        "alt": "The top tilts to direct airflow. The carrying loop is upright.",
+        "crop": [
+          0,
+          0,
+          2560,
+          2718
+        ],
+        "bestSource": "source-assets/figma/molekule-go/028-angled202502181.jpg",
+        "sourceSize": [
+          2560,
+          2718
+        ],
+        "sha256": "93514770f05391cfc88814af742f475c6e1872979c32bfd1fb958f2309543de3",
+        "alsoIn": [
+          "in/molekule-go/originals/photoshop/250219 exports/angled_2025-02-18.jpg"
+        ],
+        "note": "",
+        "web": {
+          "base": "/assets/molekule-go/native/angled",
+          "widths": [
+            360,
+            650,
+            940,
+            1410
+          ],
+          "width": 1410,
+          "height": 1497,
+          "sizes": "56.6vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Molekule Go with its upper section tilted, showing a carrying loop. Panel text: The top swivels, allowing you to direct airflow",
+    "doubts": []
+  },
+  {
+    "id": "exploded",
+    "slide": "sequence:molekule-go",
+    "ground": "white",
+    "kind": "scroll film",
+    "height": 810.0,
+    "text": [],
+    "pictures": [
+      {
+        "name": "exploded",
+        "box": [
+          0,
+          0,
+          1440,
+          810
+        ],
+        "alt": "Exploded view of the purifier separating into its component parts.",
+        "crop": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "bestSource": "in/molekule-go/originals/presentation/260201/explode_1.mp4",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "edab21be21b947f3ca0c8a5153738f2b1c3388bc7c97b46d88848b7f49f5ea1b",
+        "alsoIn": [
+          "public/assets/molekule-go/sequence-1c275d6e/"
+        ],
+        "note": "Full original master. The website uses 90 frames with three responsive frame sets, a pinned track and a reduced-motion still."
+      }
+    ],
+    "links": [],
+    "alt": "Exploded view of Molekule Go on white. Scrolling pulls it apart along its axis: the base, filter, motor and fan, the cap and the small internal parts separate.",
+    "doubts": []
+  },
+  {
+    "id": "bedside",
+    "slide": "67b7c8d47a4f2aac5389bc87_20.webp",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 810.1875,
+    "text": [],
+    "pictures": [
+      {
+        "name": "bedside",
+        "box": [
+          0,
+          0,
+          1440,
+          810.1875
+        ],
+        "alt": "Sunlight falls across the purifier and remote control on a bedside table.",
+        "crop": [
+          0,
+          975,
+          2560,
+          1440
+        ],
+        "bestSource": "more/bedside table_2025-02-18.psd",
+        "sourceSize": [
+          2560,
+          2718
+        ],
+        "sha256": "4c607561fd220d6127dcade9ec6ddaf11a90be2ad5ae6b07532e6d2f9eb0b1c7",
+        "alsoIn": [
+          "photoshop/250220 bedside table/bedside table_2025-02-18.psd"
+        ],
+        "note": "The original layered file contains the finished bedside scene.",
+        "web": {
+          "base": "/assets/molekule-go/native/bedside",
+          "widths": [
+            480,
+            870,
+            1440,
+            1920,
+            2560
+          ],
+          "width": 2560,
+          "height": 1440,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Molekule Go on a bedside table in sunlight beside a remote control.",
+    "doubts": []
+  }
+]

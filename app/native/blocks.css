@@ -1,0 +1,38 @@
+/* Import once in the native route. The site already supplies Funktional Grotesk. */
+.nc-block {
+  --unit: calc(100cqw / 1440);
+  color: white;
+  background: black;
+  min-width: 0;
+  font-family: "Funktional Grotesk", sans-serif;
+  overflow-wrap: normal;
+  text-rendering: geometricPrecision;
+  font-kerning: normal;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+.nc-block[data-ground="white"] {background: white; color: black;}
+.nc-block :where(ul,ol,dl,dd,figure,figcaption) {margin: 0; padding: 0;}
+.nc-block :where(ul,ol) {list-style: none;}
+.nc-block :focus-visible {outline: 2px solid currentColor; outline-offset: 4px;}
+.nc-stage {container-type: inline-size; position: relative; margin: 0;}
+.nc-block .nc-text {
+  margin: 0;
+  line-height: var(--nl);
+  letter-spacing: calc(var(--nt) * 1em);
+  -webkit-text-stroke: calc(var(--stroke) * 1em) currentColor;
+}
+.nc-picture {display: block; aspect-ratio: var(--nw) / var(--nh); min-width: 0;}
+.nc-block .nc-picture img {height: 100%; width: 100%; object-fit: cover;}
+
+/* Match the existing case media's 2px/3px seam trim without rasterising the type. */
+.nc-block {display: flow-root; overflow: clip;}
+.nc-stage {width: calc(100% + 4px); margin: -3px -2px -4px; aspect-ratio: 1440 / var(--nh-slide);}
+.nc-place {
+  position: absolute;
+  left: calc(var(--nx) * var(--unit));
+  top: calc(var(--ny) * var(--unit));
+  width: calc(var(--nw) * var(--unit));
+}
+.nc-block .nc-text {font-size: calc(var(--ns) * var(--unit)); white-space: pre;}
+.nc-columns, .nc-copy {display: contents;}

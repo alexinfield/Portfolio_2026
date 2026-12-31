@@ -13,6 +13,9 @@ const pages = ["index.html", "personal/index.html", "info/index.html", ...slugs.
 const read = path => readFile(new URL(`../${path}`,import.meta.url),"utf8");
 const exported = path => read(`gh-pages/${path}`);
 const documentOnly = html => html.slice(0,html.indexOf("</html>")+7);
+// The words on a page, whatever lines and tags they are split into.
+const shown = html => html.replace(/<head[\s\S]*?<\/head>/,"").replace(/<[^>]+>/g," ").replace(/\s+/g," ");
+const nativeSlugs = ["ping","molekule-go","luma","mode"]; // real text; see the *-native tests
 const text = html => html.replace(/<[^>]+>/g,"").trim();
 // Scroll sequences carry their own poster, still and placeholder (scroll-sequence.js).
 const withoutSequences = html => html.replace(/<section class="ss[\s\S]*?<\/section>/g,"");
@@ -149,22 +152,13 @@ test("Personal carousel SSR keeps a usable deferred fallback and ships no music 
   await assert.rejects(access(new URL("../gh-pages/assets/original-tracks/",import.meta.url)));
 });
 
-test("Molekule phone cover embeds exact cleared pixels and retains its field and larger candidates",async()=>{
-  const html=documentOnly(await exported('projects/molekule-go/index.html'));
-  const inline=[...html.matchAll(/data:image\/webp;base64,([A-Za-z0-9+/=]+) 768w/g)];
-  assert.equal(inline.length,1,'the document carries the cover once');
-  const registry=JSON.parse(await read('lib/project-media.json'));
-  const cover=registry['molekule-go'][0].source.replace(/\.[^.]+$/, '-w768.webp');
-  assert.deepEqual(Buffer.from(inline[0][1],'base64'),await readFile(new URL('../public'+cover,import.meta.url)));
-  assert.match(html,/<img data-eb-native="" data-eb-media=""[^>]*fetchpriority="high"/i);
-  assert.match(html,/-w1600\.webp 1600w/);
-});
-test("all six cases preserve the complete ordered image content and descriptions",async()=>{
+test("the slide cases preserve the complete ordered image content and descriptions",async()=>{
   const registry=JSON.parse(await read("lib/project-media.json"));
   const expected={ping:17,"molekule-go":18,luma:22,niche:20,hyphae:26,mode:17};
   for(const [index,slug] of slugs.entries()){
     assert.equal(registry[slug].length,expected[slug]);
     const html=documentOnly(await exported(`projects/${slug}/index.html`));
+    if(nativeSlugs.includes(slug))continue;
     assert.match(html,new RegExp(`<h1 class="sr-only">${titles[index]}</h1>`));
     assert.doesNotMatch(html,/portfolio-case-heading|Back to Work/);
     const tags=[...withoutSequences(html).replace(/<noscript\b[^>]*>[\s\S]*?<\/noscript>/g,'').matchAll(/<img\b[^>]*>/g)].map(match=>match[0]);
@@ -179,27 +173,19 @@ test("all six cases preserve the complete ordered image content and descriptions
   }
 });
 
-// Alex deferred semantic copy to the later rebuild. Flip CASE_TEXT_ENABLED and
-// these two authored-text checks resume; alt/image-order checks always run.
-test("Ping exposes its authored narrative as semantic HTML",{skip:CASE_TEXT_ENABLED ? false : "Alex deferred case text to the later rebuild"},async()=>{
-  const html=await (await render("/projects/ping")).text();
-  assert.match(html,/<section class="case-text"[^>]*><h2>Ping<\/h2>/);
-  assert.match(html,/voice messaging device that keeps families connected without smartphone distractions/);
-  assert.match(html,/<dt>Role<\/dt><dd>Industrial Design/);
-  assert.match(html,/<dt>Date<\/dt><dd>2025<\/dd>/);
-  assert.match(html,/Why do families give their kids mobile devices\?/);
-  assert.match(html,/Location is revealed progressively/);
-});
-test("all cases expose authored summaries, dates and research captions",{skip:CASE_TEXT_ENABLED ? false : "Alex deferred case text to the later rebuild"},async()=>{
+test("all cases expose authored summaries, dates and research captions",async()=>{
   const expected={
-    ping:["Ping","2025","Why do families give their kids mobile devices?"],
-    "molekule-go":["Molekule Go","2025","This is a student project and is not affiliated with Molekule."],
-    luma:["Luma","2024","I visited 2 smart homes to see the problems for myself."],
-    niche:["Niche","2024","Quotes from interviews with 2 employers, 3 employees, and a 10-person survey."],
-    hyphae:["Hyphae","2023","Extracting form from nature"],
-    mode:["Folio","2023","Folio is a bedside table designed for the routines of modern life."],
+    ping:["2025","Industrial Design","voice messaging device that keeps families connected without smartphone distractions","Why do families give their kids mobile devices?"],
+    "molekule-go":["2025","This is a student project and is not affiliated with Molekule."],
+    luma:["2024","I visited 2 smart homes to see the problems for myself."],
+    niche:["2024","Quotes from interviews with 2 employers, 3 employees, and a 10-person survey."],
+    hyphae:["2023","Extracting form from nature"],
+    mode:["2023","Folio is a bedside table designed for the routines of modern life."],
   };
-  for(const slug of slugs){const html=await (await render(`/projects/${slug}`)).text();assert.match(html,new RegExp(`<section class="case-text"[^>]*><h2>${expected[slug][0]}</h2>`));for(const copy of expected[slug].slice(1))assert.ok(html.includes(copy),`${slug}: ${copy}`);}
+  for(const [index,slug] of slugs.entries()){
+    const said=shown(await exported(`projects/${slug}/index.html`));
+    for(const copy of [titles[index].replace("Hyphae Light","Hyphae"),...expected[slug]])assert.ok(said.includes(copy),`${slug}: ${copy}`);
+  }
 });
 
 test("video preserves preload none, posters, no autoplay and MP4 first; long films expose real sources",async()=>{
@@ -298,7 +284,7 @@ test("share metadata resolves to retained covers and Folio everywhere displayed"
     const said=[...html.matchAll(/(?:name="description"|property="og:description"|name="twitter:description") content="([^"]+)"/g)].map(match=>match[1]);
     assert.equal(said.length,3,path);assert.equal(new Set(said).size,1,path);
     if(path==="personal/index.html")assert.equal(said[0],"Practice");
-    else{const shown=await exported(path==="index.html"?"info/index.html":path);assert.ok(shown.replace(/<head[\s\S]*?<\/head>/,"").includes(said[0]),path);}
+    else{const page=await exported(path==="index.html"?"info/index.html":path);assert.ok(shown(page).includes(said[0]),path);}
     assert.doesNotMatch(html.match(/<meta[^>]+>/g).join(""),/—/);
     const image=/property="og:image" content="https:\/\/alexinfield.com([^\"]+)"/.exec(html)?.[1];assert.ok(image);await access(new URL(`../public${image}`,import.meta.url));
   }
@@ -456,7 +442,7 @@ test("Luma opens and Molekule Go panel 19 plays as scroll sequences with version
     const sections=[...html.matchAll(/<div class="case-sequence"><section class="ss[^"]*"[\s\S]*?<\/section><\/div>/g)].map(m=>m[0]);
     assert.equal(sections.length,1,slug);
     const section=sections[0];
-    if(stackIndex===0)assert.match(html,/<div class="portfolio-case-stack"><div class="case-scroll-track"><div class="case-pin-strip"><div class="case-panel"><div class="case-sequence">/);
+    if(stackIndex===0)assert.match(html,/<div class="portfolio-case-stack luma-case"><div class="case-scroll-track"><div class="case-pin-strip"><div class="case-panel" data-slide="sequence"><div class="case-sequence">/);
     assert.match(section,/role="img" aria-label="[^"]{30,}"/);
     assert.match(section,/<img\b[^>]*\ssrc="[^"]*sequence-[0-9a-f]{8}\/landscape\/jpg\/001\.jpg"/);
     assert.match(section,slug === "luma" ? /fetchpriority="high"/ : /loading="lazy" fetchpriority="low"/);

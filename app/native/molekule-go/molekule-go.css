@@ -1,0 +1,31 @@
+.mg-case .nc-text {
+  user-select: text;
+  -webkit-user-select: text;
+}
+.mg-case .mg-unknown {background: white;}
+.mg-case [data-slide="question"] .nc-stage {background:#494949;}
+.mg-case [data-slide="question"] .nc-picture {filter:blur(calc(10 * var(--unit)));}
+.mg-case [data-slide="question"] .nc-text {
+  text-shadow: 0 calc(3 * var(--unit)) calc(8 * var(--unit)) #0006;
+}
+/* Keep the existing controls at the edge of the original slide. Only the moving
+   area is encoded. Captions and the three indicator states remain selectable. */
+/* Unlike the stills, the original video boxes have no additional 1px bleed. */
+.mg-case [data-kind="film"] .nc-stage {margin-bottom:-3px;}
+.mg-case .mg-film {position:absolute; inset:0;}
+.mg-case .mg-film video {
+  position:absolute;
+  left:calc(var(--nx) * var(--unit));
+  top:calc(var(--ny) * var(--unit));
+  width:calc(var(--nw) * var(--unit));
+  height:calc(var(--nh) * var(--unit));
+  object-fit:cover;
+}
+.mg-case .mg-film .media-controls {left:calc(2px + var(--inline)); bottom:calc(3px + var(--inline));}
+.mg-case .mg-film :focus-visible {outline:2px solid var(--focus); outline-offset:2px;}
+@media (prefers-reduced-motion: reduce) {
+  .mg-case .media-controls, .mg-case video {transition:none;}
+}
+@media (scripting: none) {
+  .mg-case .media-controls {display:none;}
+}
