@@ -57,7 +57,7 @@ test("home has exactly the four approved name-only captions in order",async()=>{
   assert.equal((html.match(/>Practice →<\/a>/g)||[]).length,1);
   assert.match(html,/href="\.\/personal\/"/);
   assert.doesNotMatch(html,/mailto:/);
-  assert.doesNotMatch(html,/I'm Alex|I&#x27;m Alex|ASCII|Grow a flower|portfolio-gallery/);
+  assert.doesNotMatch(html.replace(/<head[\s\S]*?<\/head>/,""),/I'm Alex|I&#x27;m Alex|ASCII|Grow a flower|portfolio-gallery/);
   assert.match(html,/hero-hand-w768\.webp 768w/);
   assert.match(html,/sizes="\(max-width: 767px\) 100vw, 50vw"/);
 });
@@ -251,7 +251,7 @@ test("404 retains a same-document skip target, one robots tag and no inherited U
 });
 
 test("redirects and aliases have real targets and Compass fallback controls",async()=>{
-  for(const [route,target] of [["etc","../personal/"],["play","../personal/"],["projects/pillar","../niche/"],["projects/furniture","../mode/"]]){
+  for(const [route,target] of [["etc","../personal/"],["play","../personal/"],["projects/pillar","../niche/"],["projects/furniture","../mode/"],["practice","../personal/"],["projects/folio","../mode/"]]){
     const html=await exported(`${route}/index.html`);
     assert.ok(html.includes(`content="0;url=${target}"`));
     assert.ok(new RegExp(`href="${target}"[^>]*>Continue to`).test(html));
@@ -260,7 +260,7 @@ test("redirects and aliases have real targets and Compass fallback controls",asy
     assert.match(html,/Page moved/);
     assert.doesNotMatch(html,/<base\b/);
   }
-  for(const [route,target] of [["/etc","/personal/"],["/play","/personal/"],["/projects/pillar","/projects/niche"],["/projects/furniture","/projects/mode"]]){
+  for(const [route,target] of [["/etc","/personal/"],["/play","/personal/"],["/projects/pillar","/projects/niche"],["/projects/furniture","/projects/mode"],["/practice","/personal/"],["/projects/folio","/projects/mode"]]){
     const response=await render(route);assert.ok([307,308].includes(response.status));assert.equal(new URL(response.headers.get("location"),"http://localhost").pathname,target);
   }
 });
@@ -295,7 +295,10 @@ test("only public Compass exports are consumed and the tarball is pinned",async(
 test("share metadata resolves to retained covers and Folio everywhere displayed",async()=>{
   for(const [path,title] of [["index.html","Alex Infield"],["info/index.html","Info"],["personal/index.html","Practice"],...slugs.map((slug,index)=>[`projects/${slug}/index.html`,titles[index]])]){
     const html=await exported(path);assert.ok(html.includes(`<title>${title}</title>`));assert.ok(html.includes(`property="og:title" content="${title}"`));assert.match(html,/name="twitter:card" content="summary_large_image"/);
-    assert.ok(html.includes(`name="description" content="${title}"`));
+    const said=[...html.matchAll(/(?:name="description"|property="og:description"|name="twitter:description") content="([^"]+)"/g)].map(match=>match[1]);
+    assert.equal(said.length,3,path);assert.equal(new Set(said).size,1,path);
+    if(path==="personal/index.html")assert.equal(said[0],"Practice");
+    else{const shown=await exported(path==="index.html"?"info/index.html":path);assert.ok(shown.replace(/<head[\s\S]*?<\/head>/,"").includes(said[0]),path);}
     assert.doesNotMatch(html.match(/<meta[^>]+>/g).join(""),/—/);
     const image=/property="og:image" content="https:\/\/alexinfield.com([^\"]+)"/.exec(html)?.[1];assert.ok(image);await access(new URL(`../public${image}`,import.meta.url));
   }
@@ -304,11 +307,11 @@ test("share metadata resolves to retained covers and Folio everywhere displayed"
 
 test("every page uses the one black square tab icon",async()=>{
   const size=async name=>{const data=await readFile(new URL(`../gh-pages/${name}`,import.meta.url));return [data.readUInt32BE(16),data.readUInt32BE(20)];};
-  assert.deepEqual(await size("tab-icon.png"),[64,64]);assert.deepEqual(await size("favicon.png"),[32,32]);
+  assert.deepEqual(await size("tab-icon.png"),[64,64]);assert.deepEqual(await size("favicon.png"),[32,32]);assert.deepEqual(await size("apple-touch-icon.png"),[180,180]);await access(new URL("../gh-pages/favicon.ico",import.meta.url));
   for(const path of (await files()).filter(name=>name.endsWith(".html"))){
     const html=await exported(path);if(/http-equiv="refresh"/i.test(html))continue;
     const icons=[...documentOnly(html).matchAll(/<link\b[^>]*rel="[^"]*icon[^"]*"[^>]*href="([^"]+)"/g)].map(match=>match[1]);
-    assert.equal(icons.length,1,path);assert.match(icons[0],/^(?:\.\.?\/)*tab-icon\.png$|^\/tab-icon\.png$/,path);
+    assert.equal(icons.length,2,path);assert.match(icons[0],/^(?:\.\.?\/)*tab-icon\.png$|^\/tab-icon\.png$/,path);assert.equal(icons[1],icons[0].replace("tab-icon","apple-touch-icon"),path);
     assert.doesNotMatch(html,/favicon/,path);
   }
 });

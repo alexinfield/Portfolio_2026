@@ -5,7 +5,7 @@ import "@alex-infield/compass-augmentation/styles.css";
 import "./alex-tokens.css";
 import "./portfolio-type.css";
 import "./globals.css";
-import { socialMetadata } from "@/lib/social-metadata";
+import { introduction, socialMetadata } from "@/lib/social-metadata";
 
 const firstScreenFonts = [
   "/assets/home/media/6709e4711141238c6075e88b_FunktionalGrotesk-Regular.woff2",
@@ -17,7 +17,7 @@ const clarityProjectId = process.env.PORTFOLIO_CLARITY_ID?.trim() || "xz6mz3a8cb
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://alexinfield.com"),
-  ...socialMetadata("Alex Infield", "Alex Infield", "/"),
+  ...socialMetadata("Alex Infield", introduction, "/"),
 };
 
 export default function RootLayout({
@@ -32,6 +32,7 @@ export default function RootLayout({
     <html lang="en" className="dark" data-theme="dark" style={{ colorScheme: "dark" }} suppressHydrationWarning>
       <head>
         <link rel="icon" type="image/png" sizes="64x64" href={withBasePath("/tab-icon.png")} />
+        <link rel="apple-touch-icon" sizes="180x180" href={withBasePath("/apple-touch-icon.png")} />
         <meta name="referrer" content="strict-origin-when-cross-origin" />
 
       </head>

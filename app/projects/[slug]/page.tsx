@@ -7,7 +7,7 @@ import CaseText, { casePanel } from "@/app/case-text";
 import DeferredVideo from "@/app/deferred-video";
 import { sequences } from "@/lib/sequences";
 import { withBasePath } from "@/lib/base-path";
-import { socialMetadata, projectShareImage } from "@/lib/social-metadata";
+import { projectDescriptions, socialMetadata, projectShareImage } from "@/lib/social-metadata";
 import {
   getProject,
   getProjectMedia,
@@ -228,7 +228,7 @@ export async function generateMetadata({
   const project = getProject(slug);
   return project ? socialMetadata(
     project.title,
-    project.title,
+    projectDescriptions[project.slug] ?? project.title,
     `/projects/${project.slug}`,
     projectShareImage(project),
   ) : { title: "Alex Infield" };
@@ -241,7 +241,7 @@ export default async function ProjectPage({
 }) {
   const { slug } = await params;
   if (slug === "pillar") redirect("/projects/niche");
-  if (slug === "furniture") redirect("/projects/mode");
+  if (slug === "furniture" || slug === "folio") redirect("/projects/mode");
 
   const project = getProject(slug);
   if (!project) notFound();
