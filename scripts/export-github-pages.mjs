@@ -8,6 +8,7 @@ import { secureHtml } from "./meta-security.mjs";
 import { pruneSourceImages } from "./prune-source-images.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
+const native = process.env.PORTFOLIO_NATIVE !== "false";
 const output = join(root, process.env.PORTFOLIO_EXPORT_DIR || "gh-pages");
 const siteOrigin = (process.env.PORTFOLIO_SITE_ORIGIN ?? "https://alexinfield.com").replace(/\/+$/, "");
 const allowIndexing = process.env.PORTFOLIO_ALLOW_INDEXING === "true";
@@ -178,11 +179,22 @@ function staticHtml(html, route) {
     `<link rel="canonical" href="${siteOrigin}${canonicalPath}"/>${robots}</head>`,
   );
 
+  if (native && route === "/projects/luma") {
+    // Start the dial before the two font preloads so it can paint without waiting for the reveal.
+    // The reduced-motion poster uses the last frame instead.
+    const frame = result.match(/<source type="image\/avif" srcset="([^"]+\/001\.avif)"/)?.[1];
+    if (!frame) throw new Error("Missing opening Luma frame");
+    result = result.replace(/<head>\s*<meta[^>]*charset[^>]*>/i,
+      `$&<link rel="preload" as="image" type="image/avif" href="${frame}" media="(prefers-reduced-motion: no-preference)" fetchpriority="high"/>`);
+  }
+
   if (route === "/projects/molekule-go") {
     // Panel 19 is many screens below the opening photograph. Its poster
     // must not compete with the actual first-screen LCP image.
     result = result.replace(/(<picture class="ss-poster">[\s\S]*?<img\b[^>]*?)fetchpriority="high"/,
       '$1loading="lazy" fetchpriority="low"');
+  }
+  if (!native && route === "/projects/molekule-go") {
     result = result.replace(/(<img\b[^>]*?)decoding="sync"/, '$1decoding="async"');
     // Keep the approved font preloads so the header is ready at first paint.
     const hero = /<link\b(?=[^>]*rel="preload")(?=[^>]*as="image")(?=[^>]*fetchPriority="high")[^>]*>/i.exec(result);
@@ -220,7 +232,7 @@ async function renderRoute(route) {
   if (!response.ok) throw new Error(`Failed to render ${route}: ${response.status}`);
   let html = withExtendBlur(staticHtml(await response.text(), route), route);
   // Derive the approved Extend field from the original cleared path first.
-  if (route === "/projects/molekule-go") {
+  if (!native && route === "/projects/molekule-go") {
     html = html.replaceAll(relativeRoot(route)+moleculeCover.slice(1), moleculeCoverInline)
       .replace(/<div\b(?=[^>]*class="case-panel")[^>]*>/, tag=>tag.replace('<div ', '<div data-eb="done" '))
       .replace(/<img\b/, '<img data-eb-native=""');
@@ -244,7 +256,11 @@ async function renderRoute(route) {
 }
 
 for (const route of routes) {
-  await renderRoute(route);
+  const html = await renderRoute(route);
+  if (native && html.includes('class="nc-stage"')) {
+    const slug = route.split("/").at(-1);
+    await cp(join(root, "preview", slug), join(output, "assets", slug, "native"), { recursive: true });
+  }
 }
 
 // Render the real application 404 so recovery keeps the same header and type.

@@ -8,6 +8,13 @@ const derivatives: Record<string, string> = {
   "/assets/hyphae/media/hyphae-light-film.mp4": "/assets/hyphae/media/film-web",
 };
 
+if (process.env.PORTFOLIO_NATIVE === "true") {
+  for (const film of ["uv", "aq"]) {
+    const path = `/assets/molekule-go/native/${film}`;
+    derivatives[`${path}.mp4`] = path;
+  }
+}
+
 export function videoSources(source: string) {
   const base = derivatives[source];
   return base

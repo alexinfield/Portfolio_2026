@@ -1,0 +1,5075 @@
+[
+  {
+    "id": "ping-01",
+    "slide": "6954e5bc488edcd5e0b3e784_1.webp",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 795.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4240
+    ],
+    "text": [],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          795.0
+        ],
+        "crop": [
+          1.155,
+          0.114,
+          2781.793,
+          1534.765
+        ],
+        "bestSource": "pictures/ping/hand-and-sky.png",
+        "original": "source-assets/figma/ping/001-251202-hero-hand1.png",
+        "sourceSize": [
+          2784,
+          1536
+        ],
+        "sha256": "a23cf9a9f498da748d78944eaa4fe9a613ad8b721f02909238edec4ba4f6d9a4",
+        "alsoIn": [],
+        "alt": "A hand holding Ping against a blue sky.",
+        "note": "Use the original composite and its sky. No extra cutout.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/hand-and-sky",
+          "widths": [
+            482,
+            780,
+            1080,
+            1440,
+            1921,
+            2560
+          ],
+          "width": 2560,
+          "height": 1413,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A hand holding a black Ping device against a blue sky.",
+    "doubts": []
+  },
+  {
+    "id": "ping-02",
+    "slide": "6954e47a9ac533d993ab9fd2_2.png",
+    "ground": "black",
+    "kind": "title",
+    "height": 402.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      2144
+    ],
+    "text": [
+      {
+        "role": "title",
+        "words": "Ping",
+        "x": 95.946,
+        "y": 66.522,
+        "w": 165.117,
+        "size": 84,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 95,
+        "tracking": 0.025,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Ping",
+            "x": 95.946,
+            "baseline": 134.182,
+            "advance": 164.992,
+            "inkBox": [
+              102.75,
+              77.062,
+              152.812,
+              72.938
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Ping is a voice messaging device that keeps families connected without\nsmartphone distractions. No browsing capabilities, no buzzing alerts. Just simple\ncommunication that lets kids stay focused on being kids.",
+        "x": 96.022,
+        "y": 185.605,
+        "w": 637.501,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Ping is a voice messaging device that keeps families connected without",
+            "x": 96.042,
+            "baseline": 202.545,
+            "advance": 563.936,
+            "inkBox": [
+              97.5,
+              190.125,
+              561.938,
+              15.75
+            ]
+          },
+          {
+            "words": "smartphone distractions. No browsing capabilities, no buzzing alerts. Just simple",
+            "x": 96.022,
+            "baseline": 226.552,
+            "advance": 637.376,
+            "inkBox": [
+              96.562,
+              214.312,
+              636.188,
+              15.562
+            ]
+          },
+          {
+            "words": "communication that lets kids stay focused on being kids.",
+            "x": 95.878,
+            "baseline": 250.545,
+            "advance": 445.132,
+            "inkBox": [
+              96.562,
+              238.125,
+              443.062,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Developed in Spring 2025 at MIT on a seven-person team of MBAs, engineers,\nand a UI/UX designer.",
+        "x": 95.969,
+        "y": 281.4085,
+        "w": 618.344,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Developed in Spring 2025 at MIT on a seven-person team of MBAs, engineers,",
+            "x": 96.042,
+            "baseline": 298.545,
+            "advance": 618.219,
+            "inkBox": [
+              97.5,
+              286.125,
+              615.375,
+              15.75
+            ]
+          },
+          {
+            "words": "and a UI/UX designer.",
+            "x": 95.896,
+            "baseline": 322.552,
+            "advance": 170.427,
+            "inkBox": [
+              96.562,
+              310.312,
+              168.375,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "ROLE",
+        "x": 908.292,
+        "y": 190.725,
+        "w": 44.563,
+        "size": 18,
+        "weight": 500,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "ROLE",
+            "x": 908.292,
+            "baseline": 207.045,
+            "advance": 44.438,
+            "inkBox": [
+              909.75,
+              194.625,
+              42.188,
+              12.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "value",
+        "words": "Industrial Design\nConcept Development\nUser Research\nUser Testing",
+        "x": 908.198,
+        "y": 221.452,
+        "w": 177.501,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Industrial Design",
+            "x": 908.202,
+            "baseline": 238.552,
+            "advance": 133.056,
+            "inkBox": [
+              909.75,
+              226.312,
+              130.5,
+              15.562
+            ]
+          },
+          {
+            "words": "Concept Development",
+            "x": 908.226,
+            "baseline": 262.545,
+            "advance": 177.376,
+            "inkBox": [
+              909.0,
+              250.125,
+              176.062,
+              15.562
+            ]
+          },
+          {
+            "words": "User Research",
+            "x": 908.194,
+            "baseline": 286.552,
+            "advance": 114.894,
+            "inkBox": [
+              909.562,
+              274.312,
+              112.5,
+              12.375
+            ]
+          },
+          {
+            "words": "User Testing",
+            "x": 908.194,
+            "baseline": 310.552,
+            "advance": 98.332,
+            "inkBox": [
+              909.562,
+              298.312,
+              95.812,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "DATE",
+        "x": 1206.042,
+        "y": 190.732,
+        "w": 44.0,
+        "size": 18,
+        "weight": 500,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "DATE",
+            "x": 1206.042,
+            "baseline": 207.052,
+            "advance": 43.875,
+            "inkBox": [
+              1207.5,
+              194.812,
+              41.625,
+              12.188
+            ]
+          }
+        ]
+      },
+      {
+        "role": "value",
+        "words": "2025",
+        "x": 1205.976,
+        "y": 221.632,
+        "w": 39.627,
+        "size": 18,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "2025",
+            "x": 1205.976,
+            "baseline": 238.532,
+            "advance": 39.502,
+            "inkBox": [
+              1206.75,
+              226.688,
+              38.062,
+              12.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Ping project title, summary, role and date panel. Panel text: Ping Role: Industrial Design, Concept Development, User Research, User Testing Date: 2025 Ping is a voice messaging device that keeps families connected without smartphone distractions. No browsing capabilities, no buzzing alerts. Just simple communication that lets kids stay focused on being kids. Developed in Spring 2025 at MIT on a seven-person team of MBAs, engineers, and a UI/UX designer.",
+    "doubts": []
+  },
+  {
+    "id": "ping-03",
+    "slide": "6954e5cc05ce517d28b32744_3.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Technology lets families stay connected when it\nmatters, but the devices kids use are often loaded\nwith features that distract from growing up.",
+        "x": 137.194,
+        "y": 340.5478,
+        "w": 612.372,
+        "size": 28.08,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 43.2,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Technology lets families stay connected when it",
+            "x": 137.27,
+            "baseline": 368.687,
+            "advance": 589.1989,
+            "inkBox": [
+              137.438,
+              349.312,
+              588.188,
+              24.562
+            ]
+          },
+          {
+            "words": "matters, but the devices kids use are often loaded",
+            "x": 137.141,
+            "baseline": 411.437,
+            "advance": 612.2473,
+            "inkBox": [
+              138.938,
+              392.062,
+              608.625,
+              23.25
+            ]
+          },
+          {
+            "words": "with features that distract from growing up.",
+            "x": 137.194,
+            "baseline": 454.937,
+            "advance": 537.3419,
+            "inkBox": [
+              137.812,
+              435.562,
+              534.562,
+              24.562
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          852.75,
+          102.375,
+          450.0,
+          605.25
+        ],
+        "crop": [
+          135.43,
+          12.96,
+          397.02,
+          534.17
+        ],
+        "bestSource": "pictures/ping/soccer.png",
+        "original": "source-assets/figma/ping/025-image212.png",
+        "sourceSize": [
+          1024,
+          572
+        ],
+        "sha256": "c2ddfa2f7111e4f95fa870b47897540c2ea7c1fff56e742f4729de7edb69f61e",
+        "alsoIn": [],
+        "alt": "Children playing soccer.",
+        "note": "Portrait crop of a landscape picture. The reference is blurred and darkened.",
+        "blur": 2.825,
+        "brightness": 0.9,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/soccer",
+          "widths": [
+            151,
+            244,
+            338,
+            397
+          ],
+          "width": 397,
+          "height": 534,
+          "sizes": "31.25vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Children running outdoors beside a statement about connected devices. Panel text: Technology lets families stay connected when it matters, but the devices kids use are often loaded with features that distract from growing up.",
+    "doubts": []
+  },
+  {
+    "id": "ping-04",
+    "slide": "6954e5dcd0ebbca07d234468_4.webp",
+    "ground": "black",
+    "kind": "columns",
+    "height": 618.75,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      3300
+    ],
+    "text": [
+      {
+        "role": "question",
+        "words": "Why do families give their kids mobile devices?",
+        "x": 112.416,
+        "y": 44.8238,
+        "w": 580.95,
+        "size": 28.08,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 43.2,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Why do families give their kids mobile devices?",
+            "x": 112.416,
+            "baseline": 73.563,
+            "advance": 580.8248,
+            "inkBox": [
+              113.062,
+              54.188,
+              578.438,
+              24.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Families want to stay connected",
+        "x": 116.63,
+        "y": 402.99,
+        "w": 293.792,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2176,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Families want to stay connected",
+            "x": 116.63,
+            "baseline": 419.75,
+            "advance": 293.6665,
+            "inkBox": [
+              118.125,
+              406.125,
+              291.0,
+              17.812
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Parents need reliable ways to reach their\nchildren and ensure their safety during\nemergencies. Mobile devices provide this\nessential connection.",
+        "x": 116.504,
+        "y": 452.352,
+        "w": 328.573,
+        "size": 18,
+        "weight": 500,
+        "color": "#cccccc",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Parents need reliable ways to reach their",
+            "x": 116.48,
+            "baseline": 468.802,
+            "advance": 321.61,
+            "inkBox": [
+              117.938,
+              456.562,
+              320.062,
+              15.562
+            ]
+          },
+          {
+            "words": "children and ensure their safety during",
+            "x": 116.504,
+            "baseline": 492.795,
+            "advance": 304.836,
+            "inkBox": [
+              117.188,
+              480.375,
+              303.0,
+              15.75
+            ]
+          },
+          {
+            "words": "emergencies. Mobile devices provide this",
+            "x": 116.504,
+            "baseline": 516.802,
+            "advance": 328.448,
+            "inkBox": [
+              117.188,
+              504.562,
+              327.188,
+              15.562
+            ]
+          },
+          {
+            "words": "essential connection.",
+            "x": 116.504,
+            "baseline": 540.802,
+            "advance": 168.382,
+            "inkBox": [
+              117.188,
+              528.562,
+              166.312,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Smart devices solve parents’ worries",
+        "x": 537.582,
+        "y": 403.006,
+        "w": 331.172,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2216,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Smart devices solve parents’ worries",
+            "x": 537.582,
+            "baseline": 419.766,
+            "advance": 331.0465,
+            "inkBox": [
+              538.125,
+              405.938,
+              330.0,
+              17.812
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Modern devices include safety tools, location\nsharing, and communication features that\naddress parents' core concerns about their\nchildren's wellbeing.",
+        "x": 537.616,
+        "y": 452.3525,
+        "w": 357.153,
+        "size": 18,
+        "weight": 500,
+        "color": "#cccccc",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Modern devices include safety tools, location",
+            "x": 537.604,
+            "baseline": 468.795,
+            "advance": 357.028,
+            "inkBox": [
+              539.062,
+              456.375,
+              354.562,
+              15.75
+            ]
+          },
+          {
+            "words": "sharing, and communication features that",
+            "x": 537.585,
+            "baseline": 492.795,
+            "advance": 329.018,
+            "inkBox": [
+              538.125,
+              480.375,
+              327.938,
+              15.75
+            ]
+          },
+          {
+            "words": "address parents' core concerns about their",
+            "x": 537.646,
+            "baseline": 516.75,
+            "advance": 337.881,
+            "inkBox": [
+              538.312,
+              503.25,
+              337.125,
+              16.688
+            ]
+          },
+          {
+            "words": "children's wellbeing.",
+            "x": 537.628,
+            "baseline": 540.75,
+            "advance": 162.758,
+            "inkBox": [
+              538.312,
+              527.25,
+              160.688,
+              16.875
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Parent anxiety outweighs device\nmisuse concerns",
+        "x": 958.677,
+        "y": 402.99,
+        "w": 296.766,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2202,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Parent anxiety outweighs device",
+            "x": 958.693,
+            "baseline": 419.75,
+            "advance": 296.6413,
+            "inkBox": [
+              960.188,
+              406.125,
+              294.562,
+              17.812
+            ]
+          },
+          {
+            "words": "misuse concerns",
+            "x": 958.661,
+            "baseline": 445.25,
+            "advance": 152.966,
+            "inkBox": [
+              959.812,
+              431.625,
+              151.312,
+              14.063
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Parents know smart devices expose kids to\napps, distractions, and online risks. But the\nfear of being unable to reach their child is\nmore tangible, justifying a trade-off.",
+        "x": 958.6035,
+        "y": 477.3985,
+        "w": 340.535,
+        "size": 18,
+        "weight": 500,
+        "color": "#cccccc",
+        "align": "left",
+        "lineHeight": 24,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Parents know smart devices expose kids to",
+            "x": 958.542,
+            "baseline": 494.302,
+            "advance": 340.41,
+            "inkBox": [
+              960.0,
+              482.062,
+              338.25,
+              15.375
+            ]
+          },
+          {
+            "words": "apps, distractions, and online risks. But the",
+            "x": 958.584,
+            "baseline": 518.302,
+            "advance": 338.252,
+            "inkBox": [
+              959.25,
+              506.062,
+              336.938,
+              15.375
+            ]
+          },
+          {
+            "words": "fear of being unable to reach their child is",
+            "x": 958.623,
+            "baseline": 542.295,
+            "advance": 326.328,
+            "inkBox": [
+              958.875,
+              529.875,
+              325.5,
+              15.75
+            ]
+          },
+          {
+            "words": "more tangible, justifying a trade-off.",
+            "x": 958.66,
+            "baseline": 566.295,
+            "advance": 284.726,
+            "inkBox": [
+              959.812,
+              553.875,
+              282.188,
+              15.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          112.6875,
+          118.5,
+          372.75,
+          259.5
+        ],
+        "crop": [
+          100.6842,
+          5.3765,
+          797.7541,
+          555.0965
+        ],
+        "bestSource": "pictures/ping/crowded-street.png",
+        "original": "source-assets/figma/ping/026-image251.png",
+        "sourceSize": [
+          1000,
+          563
+        ],
+        "sha256": "55c159cef248b1bf8916605b412fc6c0a6f64accd9ba03378efcd6187e190f72",
+        "alsoIn": [],
+        "alt": "A small child walking among adults.",
+        "note": "Landscape crop, no additional color shift detected.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/crowded-street",
+          "widths": [
+            125,
+            202,
+            280,
+            373,
+            497,
+            797
+          ],
+          "width": 797,
+          "height": 555,
+          "sizes": "25.885vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          533.625,
+          118.5,
+          372.75,
+          259.5
+        ],
+        "crop": [
+          200.83,
+          69.036,
+          623.665,
+          432.915
+        ],
+        "bestSource": "pictures/ping/beach-runner.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/ba/7b/8b86fb674a9b8b9e5bff01104c3b",
+        "sourceSize": [
+          1024,
+          572
+        ],
+        "sha256": "7f72ef07c96c6d35099bce37d678c2df1bffd5b8c2d3b5ea697aec9835b8b5a8",
+        "alsoIn": [],
+        "alt": "Child running on the beach.",
+        "note": "Preserve the motion blur and crop.",
+        "blur": 1.24,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/beach-runner",
+          "widths": [
+            125,
+            202,
+            280,
+            373,
+            497,
+            623
+          ],
+          "width": 623,
+          "height": 434,
+          "sizes": "25.885vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          954.5625,
+          118.5,
+          372.75,
+          259.5
+        ],
+        "crop": [
+          136.907,
+          206.666,
+          878.773,
+          610.737
+        ],
+        "bestSource": "pictures/ping/screen-in-transit.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/60/ba/98dc0ff24ac0ad7affeaa85d2d8f",
+        "sourceSize": [
+          1200,
+          900
+        ],
+        "sha256": "c918e7cd7be9be653c29061eef5e5cb859d1a4973245fd79317eb4816af7e4ef",
+        "alsoIn": [],
+        "alt": "Child lit by a screen while travelling.",
+        "note": "Preserve the motion blur and crop.",
+        "blur": 2.53,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/screen-in-transit",
+          "widths": [
+            125,
+            202,
+            280,
+            373,
+            497,
+            839
+          ],
+          "width": 839,
+          "height": 584,
+          "sizes": "25.885vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Three research columns with photographs of families and children using devices. Panel text: Why do families give their kids mobile devices? Families want to stay connected Parents need reliable ways to reach their children and ensure their safety during emergencies. Mobile devices provide this essential connection. Smart devices solve parents’ worries Modern devices include safety tools, location sharing, and communication features that address parents' core concerns about their children's wellbeing. Parent anxiety outweighs device misuse concerns Parents know smart devices expose kids to apps, distractions, and online risks. But the fear of being unable to reach their child is more tangible, justifying a trade-off.",
+    "doubts": []
+  },
+  {
+    "id": "ping-05",
+    "slide": "6954e5fe529845a0d1d14b5c_5.png",
+    "ground": "black",
+    "kind": "columns",
+    "height": 675.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      3600
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Current options trade capability for distraction and control.",
+        "x": 112.418,
+        "y": 71.4738,
+        "w": 724.807,
+        "size": 28.08,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 43.2,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Current options trade capability for distraction and control.",
+            "x": 112.418,
+            "baseline": 99.813,
+            "advance": 724.6816,
+            "inkBox": [
+              113.625,
+              80.438,
+              721.312,
+              24.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Phones",
+        "x": 272.325,
+        "y": 224.135,
+        "w": 88.838,
+        "size": 27,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 30,
+        "tracking": 0.147,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Phones",
+            "x": 272.325,
+            "baseline": 245.035,
+            "advance": 88.713,
+            "inkBox": [
+              274.312,
+              226.875,
+              86.062,
+              18.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "pro",
+        "words": "Device that does everything: calls, texts,\napps, camera, GPS, tracking",
+        "x": 151.395,
+        "y": 315.4768,
+        "w": 280.226,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0251,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Device that does everything: calls, texts,",
+            "x": 151.401,
+            "baseline": 328.712,
+            "advance": 280.1012,
+            "inkBox": [
+              152.812,
+              317.812,
+              277.312,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "Device that ",
+                "x": 151.401,
+                "advance": 79.9463,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.01442
+              },
+              {
+                "words": "does everything",
+                "x": 231.3473,
+                "advance": 115.8581,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.13678
+              },
+              {
+                "words": ": calls, texts,",
+                "x": 347.2054,
+                "advance": 84.2968,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.01158
+              }
+            ]
+          },
+          {
+            "words": "apps, camera, GPS, tracking",
+            "x": 151.389,
+            "baseline": 347.436,
+            "advance": 192.6704,
+            "inkBox": [
+              152.062,
+              336.375,
+              190.875,
+              13.875
+            ],
+            "runs": [
+              {
+                "words": "apps, camera, GPS, tracking",
+                "x": 151.389,
+                "advance": 192.6704,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00211
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Distraction of full internet and attention\ntraps in a Child’s pocket",
+        "x": 151.413,
+        "y": 376.9138,
+        "w": 276.362,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0552,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Distraction of full internet and attention",
+            "x": 151.427,
+            "baseline": 390.086,
+            "advance": 276.2371,
+            "inkBox": [
+              152.625,
+              379.125,
+              274.125,
+              11.062
+            ],
+            "runs": [
+              {
+                "words": "Distraction of full internet",
+                "x": 151.427,
+                "advance": 183.2285,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.14268
+              },
+              {
+                "words": " and attention",
+                "x": 334.6555,
+                "advance": 93.0086,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.04083
+              }
+            ]
+          },
+          {
+            "words": "traps in a Child’s pocket",
+            "x": 151.399,
+            "baseline": 408.936,
+            "advance": 157.1444,
+            "inkBox": [
+              151.688,
+              397.875,
+              156.375,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "traps in a Child’s pocket",
+                "x": 151.399,
+                "advance": 157.1444,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.01052
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Safety controls are bolted on adult\nsettings, easy to misconfigure or bypass",
+        "x": 151.5195,
+        "y": 438.5638,
+        "w": 271.219,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0459,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Safety controls are bolted on adult",
+            "x": 151.43,
+            "baseline": 451.586,
+            "advance": 243.7379,
+            "inkBox": [
+              151.875,
+              440.625,
+              242.812,
+              13.875
+            ],
+            "runs": [
+              {
+                "words": "Safety controls are bolted on",
+                "x": 151.43,
+                "advance": 206.4879,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.12162
+              },
+              {
+                "words": " adult",
+                "x": 357.9179,
+                "advance": 37.25,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00856
+              }
+            ]
+          },
+          {
+            "words": "settings, easy to misconfigure or bypass",
+            "x": 151.609,
+            "baseline": 470.436,
+            "advance": 271.0944,
+            "inkBox": [
+              152.25,
+              459.375,
+              269.812,
+              13.875
+            ],
+            "runs": [
+              {
+                "words": "settings, easy to misconfigure or bypass",
+                "x": 151.609,
+                "advance": 271.0944,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00782
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Smartwatches",
+        "x": 669.032,
+        "y": 224.03,
+        "w": 176.445,
+        "size": 27,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 30,
+        "tracking": 0.2191,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Smartwatches",
+            "x": 669.032,
+            "baseline": 244.93,
+            "advance": 176.32,
+            "inkBox": [
+              669.75,
+              226.5,
+              174.938,
+              19.125
+            ]
+          }
+        ]
+      },
+      {
+        "role": "pro",
+        "words": "Communication and tracking with fewer\ndistractions than a phone",
+        "x": 588.486,
+        "y": 315.2398,
+        "w": 281.434,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0402,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Communication and tracking with fewer",
+            "x": 588.536,
+            "baseline": 328.399,
+            "advance": 281.3093,
+            "inkBox": [
+              589.125,
+              317.438,
+              280.688,
+              14.062
+            ],
+            "runs": [
+              {
+                "words": "Communication and tracking",
+                "x": 588.536,
+                "advance": 205.9387,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.12751
+              },
+              {
+                "words": " with fewer",
+                "x": 794.4747,
+                "advance": 75.3707,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00213
+              }
+            ]
+          },
+          {
+            "words": "distractions than a phone",
+            "x": 588.436,
+            "baseline": 347.275,
+            "advance": 169.9406,
+            "inkBox": [
+              589.125,
+              336.375,
+              168.562,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "distractions than a phone",
+                "x": 588.436,
+                "advance": 169.9406,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": -6e-05
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Phone behavior on wrist, calls, texts,\nnotifications urgently grab attention",
+        "x": 588.434,
+        "y": 376.8333,
+        "w": 257.327,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0402,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Phone behavior on wrist, calls, texts,",
+            "x": 588.49,
+            "baseline": 389.925,
+            "advance": 257.202,
+            "inkBox": [
+              589.688,
+              379.125,
+              254.625,
+              12.938
+            ],
+            "runs": [
+              {
+                "words": "Phone behavior on wrist",
+                "x": 588.49,
+                "advance": 173.2493,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.12946
+              },
+              {
+                "words": ", calls, texts,",
+                "x": 761.7393,
+                "advance": 83.9527,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00789
+              }
+            ]
+          },
+          {
+            "words": "notifications urgently grab attention",
+            "x": 588.378,
+            "baseline": 408.936,
+            "advance": 239.4108,
+            "inkBox": [
+              589.5,
+              397.875,
+              237.375,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "notifications urgently grab attention",
+                "x": 588.378,
+                "advance": 239.4108,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.01782
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Short battery life of one day relies on\nfrequent charging habits",
+        "x": 588.531,
+        "y": 438.4203,
+        "w": 257.609,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0324,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Short battery life of one day relies on",
+            "x": 588.493,
+            "baseline": 451.399,
+            "advance": 257.4837,
+            "inkBox": [
+              588.938,
+              440.438,
+              256.125,
+              14.062
+            ],
+            "runs": [
+              {
+                "words": "Short battery life",
+                "x": 588.493,
+                "advance": 121.9289,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.13206
+              },
+              {
+                "words": " of one day relies on",
+                "x": 710.4219,
+                "advance": 135.5548,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.02543
+              }
+            ]
+          },
+          {
+            "words": "frequent charging habits",
+            "x": 588.569,
+            "baseline": 470.436,
+            "advance": 164.3219,
+            "inkBox": [
+              588.938,
+              459.375,
+              163.312,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "frequent charging habits",
+                "x": 588.569,
+                "advance": 164.3219,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": -0.00083
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Kid branded watches can feel babyish or\nlike a “my parents do not trust me” badge, so\nkids hide them or do not want to wear them",
+        "x": 588.486,
+        "y": 500.0528,
+        "w": 302.017,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Kid branded watches can feel babyish or",
+            "x": 588.49,
+            "baseline": 512.899,
+            "advance": 287.1685,
+            "inkBox": [
+              589.688,
+              501.938,
+              285.938,
+              14.062
+            ],
+            "runs": [
+              {
+                "words": "Kid branded watches can feel babyish",
+                "x": 588.49,
+                "advance": 269.5412,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.10672
+              },
+              {
+                "words": " or",
+                "x": 858.0312,
+                "advance": 17.6273,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": -0.00893
+              }
+            ]
+          },
+          {
+            "words": "like a “my parents do not trust me” badge, so",
+            "x": 588.486,
+            "baseline": 531.936,
+            "advance": 301.8915,
+            "inkBox": [
+              589.688,
+              520.875,
+              300.0,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "like a “my parents do not trust me” badge, so",
+                "x": 588.486,
+                "advance": 301.8915,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.00683
+              }
+            ]
+          },
+          {
+            "words": "kids hide them or do not want to wear them",
+            "x": 588.378,
+            "baseline": 550.525,
+            "advance": 292.6608,
+            "inkBox": [
+              589.5,
+              539.625,
+              290.625,
+              10.875
+            ],
+            "runs": [
+              {
+                "words": "kids hide them or do not want to wear them",
+                "x": 588.378,
+                "advance": 292.6608,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.0068
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Trackers",
+        "x": 1149.6,
+        "y": 221.885,
+        "w": 102.751,
+        "size": 27,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 30,
+        "tracking": 0.1889,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Trackers",
+            "x": 1149.6,
+            "baseline": 242.785,
+            "advance": 102.626,
+            "inkBox": [
+              1149.562,
+              224.625,
+              102.0,
+              18.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "pro",
+        "words": "Dependable location data",
+        "x": 1025.552,
+        "y": 314.0158,
+        "w": 182.555,
+        "size": 16.03,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.1039,
+        "stroke": 0.2,
+        "lines": [
+          {
+            "words": "Dependable location data",
+            "x": 1025.552,
+            "baseline": 326.738,
+            "advance": 182.4299,
+            "inkBox": [
+              1026.75,
+              315.938,
+              180.562,
+              13.5
+            ],
+            "runs": [
+              {
+                "words": "Dependable location data",
+                "x": 1025.552,
+                "advance": 182.4299,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.10906
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "pro",
+        "words": "Months long battery life",
+        "x": 1025.552,
+        "y": 361.4888,
+        "w": 171.863,
+        "size": 16.03,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.1319,
+        "stroke": 0.2,
+        "lines": [
+          {
+            "words": "Months long battery life",
+            "x": 1025.552,
+            "baseline": 374.711,
+            "advance": 171.7375,
+            "inkBox": [
+              1026.75,
+              363.75,
+              170.062,
+              13.875
+            ],
+            "runs": [
+              {
+                "words": "Months long battery life",
+                "x": 1025.552,
+                "advance": 171.7375,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.13692
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "Surveillance first tool that treats kids like\nobjects and only assures parents",
+        "x": 1025.433,
+        "y": 406.9268,
+        "w": 275.009,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0.0397,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Surveillance first tool that treats kids like",
+            "x": 1025.367,
+            "baseline": 420.086,
+            "advance": 274.8843,
+            "inkBox": [
+              1025.812,
+              409.125,
+              273.75,
+              11.062
+            ],
+            "runs": [
+              {
+                "words": "Surveillance first tool",
+                "x": 1025.367,
+                "advance": 152.6362,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.1419
+              },
+              {
+                "words": " that treats kids like",
+                "x": 1178.0032,
+                "advance": 122.2481,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.02902
+              }
+            ]
+          },
+          {
+            "words": "objects and only assures parents",
+            "x": 1025.499,
+            "baseline": 438.962,
+            "advance": 213.7685,
+            "inkBox": [
+              1026.188,
+              428.062,
+              212.438,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "objects and only assures parents",
+                "x": 1025.499,
+                "advance": 213.7685,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.0031
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "con",
+        "words": "No way to communicate through the tag,\nso families still need another device for\ncommunication",
+        "x": 1025.547,
+        "y": 468.5638,
+        "w": 284.686,
+        "size": 16.03,
+        "weight": 300,
+        "color": "#999999",
+        "align": "left",
+        "lineHeight": 18.75,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "No way to communicate through the tag,",
+            "x": 1025.568,
+            "baseline": 481.612,
+            "advance": 284.561,
+            "inkBox": [
+              1026.75,
+              470.812,
+              282.0,
+              13.688
+            ],
+            "runs": [
+              {
+                "words": "No way to communicate",
+                "x": 1025.568,
+                "advance": 173.5097,
+                "weight": 500,
+                "stroke": 0.2,
+                "color": "#ffffff",
+                "kind": "text",
+                "tracking": 0.11981
+              },
+              {
+                "words": " through the tag,",
+                "x": 1199.0777,
+                "advance": 111.0513,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": -0.00823
+              }
+            ]
+          },
+          {
+            "words": "so families still need another device for",
+            "x": 1025.547,
+            "baseline": 500.436,
+            "advance": 262.0483,
+            "inkBox": [
+              1026.188,
+              489.375,
+              261.375,
+              11.062
+            ],
+            "runs": [
+              {
+                "words": "so families still need another device for",
+                "x": 1025.547,
+                "advance": 262.0483,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": 0.01128
+              }
+            ]
+          },
+          {
+            "words": "communication",
+            "x": 1025.499,
+            "baseline": 519.212,
+            "advance": 103.603,
+            "inkBox": [
+              1026.188,
+              508.312,
+              102.0,
+              10.875
+            ],
+            "runs": [
+              {
+                "words": "communication",
+                "x": 1025.499,
+                "advance": 103.603,
+                "weight": 300,
+                "stroke": 0,
+                "color": "#999999",
+                "kind": "text",
+                "tracking": -0.02516
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "vector",
+        "box": [
+          0,
+          0,
+          1440,
+          675.0
+        ],
+        "crop": [
+          0,
+          0,
+          1440,
+          675.0
+        ],
+        "bestSource": "pictures/ping/comparison-icons.svg",
+        "original": "Measured SVG assembled from Figma paths and slide geometry",
+        "sourceSize": [
+          1440,
+          675.0
+        ],
+        "sha256": "b776e949c2c1d520d1064165ac9d3e9c209008fce0056aeec9373593f0b6bd59",
+        "alsoIn": [
+          "source-assets/figma/ping/039-frame.svg",
+          "source-assets/figma/ping/040-frame1.svg",
+          "source-assets/figma/ping/041-frame2.svg"
+        ],
+        "alt": "Phone, smartwatch, tracker, checks and crosses.",
+        "note": "Original Figma device paths scaled by 0.75. Four green checks and seven red crosses measured against the slide. Headings and all comparison text are separate.",
+        "slideOnly": false,
+        "svg": "/assets/ping/native/comparison-icons.svg"
+      }
+    ],
+    "links": [],
+    "alt": "Comparison chart for phones, smartwatches and trackers with green and red markers. Panel text: Current options trade capability for distraction and control. Phones Device that does everything: calls, texts, apps, camera, GPS, tracking Distraction of full internet and attention traps in a Child’s pocket Safety controls are bolted on adult settings, easy to misconfigure or bypass Smartwatches Communication and tracking with fewer distractions than a phone Phone behavior on wrist, calls, texts, notifications urgently grab attention Short battery life of one day relies on frequent charging habits Kid branded watches can feel babyish or like a ‘my parents do not trust me’ badge, so kids hide them or do not want to wear them Trackers Dependable location data Months long battery life Surveillance first tool that treats kids like objects and only assures parents No way to communicate through the tag, so families still need another device for communication",
+    "doubts": []
+  },
+  {
+    "id": "ping-06",
+    "slide": "6954e60420f0839d3a9c0738_6.webp",
+    "ground": "picture",
+    "kind": "question",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "question",
+        "words": "How might we create a device that keeps families connected\nwhen it matters, while keeping the internet's distractions out?",
+        "x": 201.8405,
+        "y": 359.57,
+        "w": 1036.3,
+        "size": 37.5,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 45.75,
+        "tracking": 0.277,
+        "stroke": 0.85,
+        "lines": [
+          {
+            "words": "How might we create a device that keeps families connected",
+            "x": 212.263,
+            "baseline": 391.075,
+            "advance": 1015.437,
+            "inkBox": [
+              214.875,
+              365.625,
+              1010.812,
+              32.812
+            ]
+          },
+          {
+            "words": "when it matters, while keeping the internet's distractions out?",
+            "x": 201.912,
+            "baseline": 436.825,
+            "advance": 1036.175,
+            "inkBox": [
+              202.312,
+              409.125,
+              1033.875,
+              35.062
+            ]
+          }
+        ],
+        "shadow": [
+          0,
+          2.25,
+          6,
+          "#00000088"
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          810.0
+        ],
+        "crop": [
+          67.736,
+          54.619,
+          888.572,
+          499.471
+        ],
+        "bestSource": "pictures/ping/sunset-trail.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/ae/c1/cd026beb4ff4895de84f88b5fa2d",
+        "sourceSize": [
+          1024,
+          572
+        ],
+        "sha256": "8a2748aa12c1cddf003b21c205b0a7e2956d070771e3faa4203fffd338b50ca0",
+        "alsoIn": [],
+        "alt": "Child running along a trail at sunset.",
+        "note": "Enlarged and blurred behind the question. Extend the edges under the blur.",
+        "blur": 8.698,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/sunset-trail",
+          "widths": [
+            482,
+            780,
+            888
+          ],
+          "width": 888,
+          "height": 500,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A blurred photograph of a child running outdoors behind the design question. Panel text: How might we create a device that keeps families connected when it matters, while keeping the internet's distractions out?",
+    "doubts": []
+  },
+  {
+    "id": "ping-07",
+    "slide": "69571cc2cda1499b34d965b6_7.webp",
+    "ground": "white",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Families stay connected with Ping",
+        "x": 899.325,
+        "y": 390.675,
+        "w": 411.078,
+        "size": 27,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 30,
+        "tracking": 0.2025,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Families stay connected with Ping",
+            "x": 899.325,
+            "baseline": 411.535,
+            "advance": 410.953,
+            "inkBox": [
+              901.312,
+              393.375,
+              407.438,
+              23.438
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          150,
+          838,
+          506
+        ],
+        "crop": [
+          0.147,
+          143.502,
+          3629.554,
+          2189.795
+        ],
+        "bestSource": "pictures/ping/watch-on-wrist.png",
+        "original": "in/ping/originals/photoshop/260101 exports/watch backplate.png",
+        "sourceSize": [
+          3840,
+          2496
+        ],
+        "sha256": "ba2ca7d6c1ae98492ff9ec0cc741d1e00bcbd087954133421acd9d62c4703fff",
+        "alsoIn": [],
+        "alt": "Ping worn on a wrist against white.",
+        "note": "Later watch export. Preserve the left edge cut and native shadow.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/watch-on-wrist",
+          "widths": [
+            281,
+            454,
+            628,
+            838,
+            1118,
+            1886
+          ],
+          "width": 1886,
+          "height": 1139,
+          "sizes": "58.194vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A black Ping device worn on a wrist with a heart on its screen. Panel text: Families stay connected with Ping",
+    "doubts": []
+  },
+  {
+    "id": "ping-08",
+    "slide": "6954e60bd993fd9b12f6680f_8.webp",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Ping is a communication device for kids that lets them\nexchange voice messages and location with their families.",
+        "x": 75.0655,
+        "y": 380.13,
+        "w": 528.852,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#e7e7e7",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2218,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Ping is a communication device for kids that lets them",
+            "x": 75.005,
+            "baseline": 396.89,
+            "advance": 489.8165,
+            "inkBox": [
+              76.5,
+              383.062,
+              487.312,
+              18.0
+            ]
+          },
+          {
+            "words": "exchange voice messages and location with their families.",
+            "x": 75.126,
+            "baseline": 422.39,
+            "advance": 528.7268,
+            "inkBox": [
+              75.75,
+              408.562,
+              526.688,
+              18.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          720,
+          0,
+          720,
+          810
+        ],
+        "crop": [
+          694.017,
+          0.002,
+          1365.346,
+          1534.936
+        ],
+        "bestSource": "pictures/ping/jacket.png",
+        "original": "in/ping/originals/photoshop/260101 exports/251204 watch/251230hangtag on jacket.png",
+        "sourceSize": [
+          2752,
+          1536
+        ],
+        "sha256": "5020025c311e67216a7a3a6714bcf19976d76c02945a35c341dc8bcc751e548b",
+        "alsoIn": [],
+        "alt": "Ping clipped to a printed fleece jacket.",
+        "note": "The 30 December export matches the live screen and fabric most closely. The earlier Figma version has different detail.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/jacket",
+          "widths": [
+            241,
+            390,
+            540,
+            720,
+            960,
+            1365
+          ],
+          "width": 1365,
+          "height": 1536,
+          "sizes": "50vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A Ping pendant clipped to a patterned jacket zipper. Panel text: Ping is a communication device for kids that lets them exchange voice messages and location with their families.",
+    "doubts": []
+  },
+  {
+    "id": "ping-09",
+    "slide": "6954e6105c2847a6ec297fbb_9.png",
+    "ground": "black",
+    "kind": "diagram",
+    "height": 725.4375,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      3869
+    ],
+    "text": [
+      {
+        "role": "label",
+        "words": "Open internet",
+        "x": 203.9173,
+        "y": 216.18,
+        "w": 108.87,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#f65757",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Open internet",
+            "x": 203.98,
+            "baseline": 231.726,
+            "advance": 108.7447,
+            "inkBox": [
+              204.75,
+              219.375,
+              107.438,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Unknown calls",
+        "x": 570.8276,
+        "y": 140.438,
+        "w": 114.183,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#f65757",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Unknown calls",
+            "x": 570.89,
+            "baseline": 155.984,
+            "advance": 114.0582,
+            "inkBox": [
+              572.25,
+              143.812,
+              112.125,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Distracting messages",
+        "x": 324.7373,
+        "y": 476.438,
+        "w": 169.773,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#f65757",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Distracting messages",
+            "x": 324.8,
+            "baseline": 491.984,
+            "advance": 169.6477,
+            "inkBox": [
+              326.25,
+              479.812,
+              167.625,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Ping",
+        "x": 456.5947,
+        "y": 405.9794,
+        "w": 34.327,
+        "size": 17.34,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0.041,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Ping",
+            "x": 456.657,
+            "baseline": 421.291,
+            "advance": 34.2023,
+            "inkBox": [
+              458.062,
+              409.5,
+              31.688,
+              15.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Voice",
+        "x": 709.1956,
+        "y": 295.688,
+        "w": 43.761,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#a0bee5",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Voice",
+            "x": 709.258,
+            "baseline": 311.234,
+            "advance": 43.6361,
+            "inkBox": [
+              709.312,
+              299.062,
+              42.938,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Location",
+        "x": 788.2377,
+        "y": 295.688,
+        "w": 68.389,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#a0bee5",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Location",
+            "x": 788.3,
+            "baseline": 311.234,
+            "advance": 68.2643,
+            "inkBox": [
+              789.75,
+              299.062,
+              65.812,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Emergency",
+        "x": 891.5496,
+        "y": 294.001,
+        "w": 89.825,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#a0bee5",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Emergency",
+            "x": 891.612,
+            "baseline": 309.547,
+            "advance": 89.7002,
+            "inkBox": [
+              893.062,
+              297.375,
+              88.125,
+              15.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Parent’s phone",
+        "x": 1128.5944,
+        "y": 378.7054,
+        "w": 114.092,
+        "size": 17.34,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Parent’s phone",
+            "x": 1128.657,
+            "baseline": 394.277,
+            "advance": 113.9668,
+            "inkBox": [
+              1130.062,
+              382.312,
+              111.938,
+              15.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "caption",
+        "words": "Ping operates within a closed loop system, keeping the distractions of the internet out",
+        "x": 329.1924,
+        "y": 625.125,
+        "w": 781.333,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 25.5,
+        "tracking": 0.2205,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Ping operates within a closed loop system, keeping the distractions of the internet out",
+            "x": 329.255,
+            "baseline": 641.765,
+            "advance": 781.2078,
+            "inkBox": [
+              330.75,
+              627.938,
+              779.25,
+              18.0
+            ]
+          }
+        ],
+        "shadow": [
+          1.5,
+          2.25,
+          5,
+          "#ffffff22"
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "vector",
+        "box": [
+          0,
+          0,
+          1440,
+          725.4375
+        ],
+        "crop": [
+          0,
+          0,
+          1440,
+          725.4375
+        ],
+        "bestSource": "pictures/ping/closed-loop.svg",
+        "original": "Measured SVG assembled from Figma paths and slide geometry",
+        "sourceSize": [
+          1440,
+          725.4375
+        ],
+        "sha256": "6fbce08371e0dac695cb50a05b45222be4578855549828842eae6b7c9a5441cf",
+        "alsoIn": [
+          "source-assets/figma/ping/029-iphone1.svg",
+          "source-assets/figma/ping/030-ellipse3.svg",
+          "source-assets/figma/ping/031-ellipse2.svg",
+          "source-assets/figma/ping/032-vector.svg"
+        ],
+        "alt": "Closed-loop arrow between Ping and a phone with distractions outside.",
+        "note": "Original phone and arrow paths. The two ellipse layers, inner and outer pills and colors follow the measured slide. All labels are live.",
+        "slideOnly": false,
+        "svg": "/assets/ping/native/closed-loop.svg"
+      },
+      {
+        "type": "picture",
+        "box": [
+          377,
+          208,
+          193,
+          194
+        ],
+        "crop": [
+          174.25,
+          171.011,
+          3475.241,
+          3493.322
+        ],
+        "bestSource": "pictures/ping/ping-front.png",
+        "original": "source-assets/figma/ping/009-frontt251215-ping-front1.png",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "080d400f363bb3ade1bb8a6b3dc8597919440d59f1bada4cc936e534f8a1c50e",
+        "alsoIn": [],
+        "alt": "Ping with the home symbol on the display.",
+        "note": "Keep the original alpha over the black center of the ring.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/ping-front",
+          "widths": [
+            65,
+            105,
+            145,
+            193,
+            257,
+            434
+          ],
+          "width": 434,
+          "height": 436,
+          "sizes": "13.403vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Diagram connecting a Ping device to a parent's phone, with other communications outside the loop. Panel text: Ping operates within a closed loop system, keeping the distractions of the internet out Ping Voice Location Emergency Parent's phone Open internet Unknown calls Distracting messages",
+    "doubts": []
+  },
+  {
+    "id": "ping-10",
+    "slide": "6954e6134a140b3b2417ee88_10.webp",
+    "ground": "picture",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Ping interface focuses on the essentials: front buttons for voice messaging, side navigation\nbuttons for selecting contacts, and an emergency button",
+        "x": 173.6125,
+        "y": 666.738,
+        "w": 1093.549,
+        "size": 27,
+        "weight": 500,
+        "color": "#000000",
+        "align": "center",
+        "lineHeight": 30,
+        "tracking": 0.2032,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Ping interface focuses on the essentials: front buttons for voice messaging, side navigation",
+            "x": 173.701,
+            "baseline": 687.618,
+            "advance": 1093.424,
+            "inkBox": [
+              175.688,
+              669.188,
+              1090.125,
+              23.625
+            ]
+          },
+          {
+            "words": "buttons for selecting contacts, and an emergency button",
+            "x": 378.722,
+            "baseline": 717.618,
+            "advance": 683.278,
+            "inkBox": [
+              380.25,
+              699.188,
+              680.438,
+              23.625
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          0,
+          0,
+          1440,
+          810.0
+        ],
+        "crop": [
+          0,
+          0,
+          7680,
+          4320
+        ],
+        "bestSource": "pictures/ping/three-devices.png",
+        "original": "in/ping/originals/photoshop/260101 exports/251204 watch/251227 yuh.png",
+        "sourceSize": [
+          7680,
+          4320
+        ],
+        "sha256": "2fb252bcbab5e1a409d2a295cccf10604d69a5038c503b6dc12963725e8803d3",
+        "alsoIn": [],
+        "alt": "Three Ping variants against the gradient background.",
+        "note": "The later 7680 px composite has the pictured red heart. The Figma variant has a different display.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/three-devices",
+          "widths": [
+            482,
+            780,
+            1080,
+            1440,
+            1921,
+            2560
+          ],
+          "width": 2560,
+          "height": 1440,
+          "sizes": "100vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Red, black and green Ping devices showing buttons and screens. Panel text: Ping interface focuses on the essentials: front buttons for voice messaging, side navigation buttons for selecting contacts, and an emergency button",
+    "doubts": []
+  },
+  {
+    "id": "ping-11",
+    "slide": "ping-functions.mp4",
+    "ground": "white",
+    "kind": "film",
+    "height": 621.0,
+    "width": 1440,
+    "sourceSize": [
+      1280,
+      552
+    ],
+    "text": [
+      {
+        "role": "title",
+        "words": "Ping functionality",
+        "x": 613.7835,
+        "y": 34.117,
+        "w": 211.684,
+        "size": 27,
+        "weight": 500,
+        "color": "#000000",
+        "align": "center",
+        "lineHeight": 30,
+        "tracking": 0.2288,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Ping functionality",
+            "x": 613.846,
+            "baseline": 55.097,
+            "advance": 211.559,
+            "inkBox": [
+              615.833,
+              36.667,
+              209.583,
+              23.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Voice messages",
+        "x": 157.83,
+        "y": 456.3784,
+        "w": 204.469,
+        "size": 28.89,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Voice messages",
+            "x": 157.83,
+            "baseline": 480.062,
+            "advance": 204.3441,
+            "inkBox": [
+              157.917,
+              460.417,
+              203.333,
+              25.0
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Buttons on the face of the device allow you\nto record and listen to messages.",
+        "x": 157.328,
+        "y": 509.7492,
+        "w": 326.386,
+        "size": 17.32,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Buttons on the face of the device allow you",
+            "x": 157.347,
+            "baseline": 526.534,
+            "advance": 326.2614,
+            "inkBox": [
+              158.75,
+              514.583,
+              323.75,
+              15.0
+            ]
+          },
+          {
+            "words": "to record and listen to messages.",
+            "x": 157.309,
+            "baseline": 551.778,
+            "advance": 251.5242,
+            "inkBox": [
+              157.5,
+              540.0,
+              250.0,
+              15.0
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Location",
+        "x": 545.09,
+        "y": 455.9,
+        "w": 113.368,
+        "size": 29.75,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": -0.0317,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Location",
+            "x": 545.09,
+            "baseline": 480.23,
+            "advance": 113.2428,
+            "inkBox": [
+              547.5,
+              460.0,
+              109.167,
+              20.417
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Ping makes location sharing mutual,\nallowing kids to locate parents in\neveryday and emergency situations.",
+        "x": 545.171,
+        "y": 509.3863,
+        "w": 283.848,
+        "size": 17.88,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Ping makes location sharing mutual,",
+            "x": 545.219,
+            "baseline": 526.325,
+            "advance": 282.408,
+            "inkBox": [
+              546.667,
+              514.167,
+              279.583,
+              15.833
+            ]
+          },
+          {
+            "words": "allowing kids to locate parents in",
+            "x": 545.171,
+            "baseline": 552.575,
+            "advance": 256.2458,
+            "inkBox": [
+              545.833,
+              540.417,
+              254.583,
+              15.417
+            ]
+          },
+          {
+            "words": "everyday and emergency situations.",
+            "x": 545.154,
+            "baseline": 577.991,
+            "advance": 283.7232,
+            "inkBox": [
+              545.833,
+              565.833,
+              281.667,
+              15.417
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Emergencies",
+        "x": 932.541,
+        "y": 456.5256,
+        "w": 174.806,
+        "size": 30.36,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Emergencies",
+            "x": 932.541,
+            "baseline": 481.062,
+            "advance": 174.6807,
+            "inkBox": [
+              935.0,
+              460.417,
+              171.25,
+              26.25
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "A dedicated emergency button alerts\nfamily first, who can evaluate and contact\nemergency services if needed.",
+        "x": 932.675,
+        "y": 510.0942,
+        "w": 316.304,
+        "size": 17.32,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "A dedicated emergency button alerts",
+            "x": 932.5,
+            "baseline": 526.361,
+            "advance": 283.0542,
+            "inkBox": [
+              932.5,
+              514.583,
+              282.5,
+              15.0
+            ]
+          },
+          {
+            "words": "family first, who can evaluate and contact",
+            "x": 932.675,
+            "baseline": 551.951,
+            "advance": 316.1791,
+            "inkBox": [
+              932.917,
+              540.0,
+              315.417,
+              15.0
+            ]
+          },
+          {
+            "words": "emergency services if needed.",
+            "x": 932.675,
+            "baseline": 578.201,
+            "advance": 233.2418,
+            "inkBox": [
+              933.333,
+              566.25,
+              231.25,
+              15.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "film region",
+        "box": [
+          154,
+          84,
+          355,
+          359
+        ],
+        "crop": [
+          369.6,
+          201.6,
+          852.0,
+          861.6
+        ],
+        "bestSource": "pictures/ping/ping-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/ping functions.mp4",
+        "sourceSize": [
+          3456,
+          1490
+        ],
+        "sha256": "2d56ccd501ebb7c2b299e38fa80808746b7fe6620321073f6223cc5689d4eb6b",
+        "alsoIn": [],
+        "alt": "Voice message controls on the device.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      },
+      {
+        "type": "film region",
+        "box": [
+          535,
+          84,
+          370,
+          373
+        ],
+        "crop": [
+          1284.0,
+          201.6,
+          888.0,
+          895.2
+        ],
+        "bestSource": "pictures/ping/ping-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/ping functions.mp4",
+        "sourceSize": [
+          3456,
+          1490
+        ],
+        "sha256": "2d56ccd501ebb7c2b299e38fa80808746b7fe6620321073f6223cc5689d4eb6b",
+        "alsoIn": [],
+        "alt": "Location display on the device.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      },
+      {
+        "type": "film region",
+        "box": [
+          930,
+          84,
+          357,
+          359
+        ],
+        "crop": [
+          2232.0,
+          201.6,
+          856.8,
+          861.6
+        ],
+        "bestSource": "pictures/ping/ping-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/ping functions.mp4",
+        "sourceSize": [
+          3456,
+          1490
+        ],
+        "sha256": "2d56ccd501ebb7c2b299e38fa80808746b7fe6620321073f6223cc5689d4eb6b",
+        "alsoIn": [],
+        "alt": "The orange emergency button on the side of Ping.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      }
+    ],
+    "links": [],
+    "alt": "Animation demonstrating the Ping device's buttons and screen.",
+    "doubts": [],
+    "film": {
+      "bestSource": "pictures/ping/ping-functions.mp4",
+      "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/ping functions.mp4",
+      "size": [
+        3456,
+        1490
+      ],
+      "fps": 25,
+      "codec": "vp9",
+      "durationSeconds": 19.285,
+      "bytes": 20471339,
+      "sha256": "2d56ccd501ebb7c2b299e38fa80808746b7fe6620321073f6223cc5689d4eb6b",
+      "hasAudioTrack": true,
+      "audible": false,
+      "audio": "Opus stereo. Peak level −91 dBFS in the full file.",
+      "live": {
+        "source": "/assets/ping/media/ping-functions.mp4",
+        "size": [
+          1280,
+          552
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "durationSeconds": 19.3,
+        "poster": "/assets/ping/media/6954c0b14010a0624b61e67e_ping-functions_poster.0000000.jpg",
+        "hasAudioTrack": false,
+        "bytes": 701866,
+        "sha256": "26095af723e037ced12a0f51c42f102fe2d61255f135b03adcbef7e08fe8da5c"
+      },
+      "playback": {
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "playsInline": true,
+        "scrollScrub": false,
+        "component": "DeferredVideo"
+      },
+      "proofSecond": 0.6,
+      "note": "All regions share the same film clock. Retain existing playback, poster, pause and viewport behavior. Use the listed windows to omit the baked page copy. Keep product lettering in the footage.",
+      "web": "/assets/ping/native/ping-functions"
+    },
+    "embeddedText": [
+      "MOM"
+    ]
+  },
+  {
+    "id": "ping-12",
+    "slide": "12.mp4",
+    "ground": "white",
+    "kind": "film",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "The parents’ companion app shows information only when\nparents actively request it, making every check-in a deliberate\nchoice rather than passive surveillance.",
+        "x": 75.099,
+        "y": 366.775,
+        "w": 565.61,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#121212",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2154,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "The parents’ companion app shows information only when",
+            "x": 75.023,
+            "baseline": 383.828,
+            "advance": 525.5485,
+            "inkBox": [
+              75.0,
+              370.0,
+              524.583,
+              17.917
+            ]
+          },
+          {
+            "words": "parents actively request it, making every check-in a deliberate",
+            "x": 75.099,
+            "baseline": 409.458,
+            "advance": 565.485,
+            "inkBox": [
+              76.25,
+              395.833,
+              563.75,
+              17.5
+            ]
+          },
+          {
+            "words": "choice rather than passive surveillance.",
+            "x": 75.209,
+            "baseline": 434.875,
+            "advance": 359.5388,
+            "inkBox": [
+              75.833,
+              421.25,
+              357.5,
+              17.5
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "film region",
+        "box": [
+          694,
+          239,
+          265,
+          332
+        ],
+        "crop": [
+          1665.6,
+          573.6,
+          636.0,
+          796.8
+        ],
+        "bestSource": "pictures/ping/device-and-app.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/device app.mp4",
+        "sourceSize": [
+          3456,
+          1944
+        ],
+        "sha256": "c4928e42cb928e8ea00d9ae2f8adb565697b79378c33c9913587175c10d3c258",
+        "alsoIn": [],
+        "alt": "Blue Ping with a heart on the display.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      },
+      {
+        "type": "film region",
+        "box": [
+          1067,
+          55,
+          350,
+          702
+        ],
+        "crop": [
+          2560.8,
+          132.0,
+          840.0,
+          1684.8
+        ],
+        "bestSource": "pictures/ping/device-and-app.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/device app.mp4",
+        "sourceSize": [
+          3456,
+          1944
+        ],
+        "sha256": "c4928e42cb928e8ea00d9ae2f8adb565697b79378c33c9913587175c10d3c258",
+        "alsoIn": [],
+        "alt": "Phone showing the companion app.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      }
+    ],
+    "links": [],
+    "alt": "Animation showing a Ping device beside the parent's phone interface. Panel text: The parents’ companion app shows information only when parents actively request it, making every check-in a deliberate choice rather than passive surveillance.",
+    "doubts": [],
+    "film": {
+      "bestSource": "pictures/ping/device-and-app.mp4",
+      "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/device app.mp4",
+      "size": [
+        3456,
+        1944
+      ],
+      "fps": 120,
+      "codec": "vp9",
+      "durationSeconds": 10.016667,
+      "bytes": 17233225,
+      "sha256": "c4928e42cb928e8ea00d9ae2f8adb565697b79378c33c9913587175c10d3c258",
+      "hasAudioTrack": false,
+      "audible": false,
+      "audio": "No audio track.",
+      "live": {
+        "source": "/assets/ping/media/12.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "durationSeconds": 10.033333,
+        "poster": "/assets/ping/media/6954df0d296b11374906723f_12-_poster.0000000.jpg",
+        "hasAudioTrack": false,
+        "bytes": 194201,
+        "sha256": "27a89ab5f30262ca8fbdbe20fb62ff56d4ece4a63b6af6e639df4162cfc66ed2"
+      },
+      "playback": {
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "playsInline": true,
+        "scrollScrub": false,
+        "component": "DeferredVideo"
+      },
+      "proofSecond": 0.6,
+      "note": "All regions share the same film clock. Retain existing playback, poster, pause and viewport behavior. Use the listed windows to omit the baked page copy. Keep product lettering in the footage.",
+      "web": "/assets/ping/native/device-and-app"
+    },
+    "embeddedText": [
+      "MOM",
+      "9:41",
+      "Ping",
+      "Emergency",
+      "Jackson is at school",
+      "More info",
+      "Record Ping"
+    ]
+  },
+  {
+    "id": "ping-13",
+    "slide": "app-functions.mp4",
+    "ground": "white",
+    "kind": "film",
+    "height": 862.562396,
+    "width": 1440,
+    "sourceSize": [
+      1202,
+      720
+    ],
+    "text": [
+      {
+        "role": "title",
+        "words": "App functionality",
+        "x": 616.3875,
+        "y": 67.033,
+        "w": 206.997,
+        "size": 27,
+        "weight": 500,
+        "color": "#000000",
+        "align": "center",
+        "lineHeight": 30,
+        "tracking": 0.2127,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "App functionality",
+            "x": 616.45,
+            "baseline": 88.013,
+            "advance": 206.872,
+            "inkBox": [
+              616.25,
+              69.583,
+              207.083,
+              23.75
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Messaging",
+        "x": 136.82,
+        "y": 676.7472,
+        "w": 140.159,
+        "size": 28.97,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Messaging",
+            "x": 136.82,
+            "baseline": 700.95,
+            "advance": 140.0336,
+            "inkBox": [
+              139.167,
+              681.25,
+              135.833,
+              25.417
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Easily send and receive pings from your\nkid, or review past messages.",
+        "x": 137.0775,
+        "y": 730.5412,
+        "w": 301.615,
+        "size": 17.32,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Easily send and receive pings from your",
+            "x": 136.93,
+            "baseline": 747.368,
+            "advance": 301.4895,
+            "inkBox": [
+              138.333,
+              735.417,
+              300.0,
+              15.417
+            ]
+          },
+          {
+            "words": "kid, or review past messages.",
+            "x": 137.225,
+            "baseline": 773.028,
+            "advance": 224.5251,
+            "inkBox": [
+              138.333,
+              761.25,
+              222.083,
+              15.0
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Location",
+        "x": 537.586,
+        "y": 676.642,
+        "w": 113.791,
+        "size": 29.8,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Location",
+            "x": 537.586,
+            "baseline": 701.514,
+            "advance": 113.6656,
+            "inkBox": [
+              540.0,
+              681.25,
+              109.583,
+              20.417
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "Location is revealed progressively,\nencouraging parents to monitor\nresponsibly rather than habitually track.",
+        "x": 537.654,
+        "y": 730.3463,
+        "w": 310.979,
+        "size": 17.88,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.875,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Location is revealed progressively,",
+            "x": 537.719,
+            "baseline": 747.575,
+            "advance": 270.742,
+            "inkBox": [
+              539.167,
+              735.417,
+              267.917,
+              15.833
+            ]
+          },
+          {
+            "words": "encouraging parents to monitor",
+            "x": 537.654,
+            "baseline": 773.825,
+            "advance": 248.6858,
+            "inkBox": [
+              538.333,
+              761.667,
+              247.917,
+              15.833
+            ]
+          },
+          {
+            "words": "responsibly rather than habitually track.",
+            "x": 537.606,
+            "baseline": 799.241,
+            "advance": 310.8541,
+            "inkBox": [
+              538.75,
+              787.083,
+              308.333,
+              15.833
+            ]
+          }
+        ]
+      },
+      {
+        "role": "heading",
+        "words": "Emergencies",
+        "x": 938.368,
+        "y": 677.1388,
+        "w": 175.231,
+        "size": 30.43,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 34.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Emergencies",
+            "x": 938.368,
+            "baseline": 701.942,
+            "advance": 175.1056,
+            "inkBox": [
+              940.833,
+              681.25,
+              171.667,
+              26.667
+            ]
+          }
+        ]
+      },
+      {
+        "role": "body",
+        "words": "In an emergency, parents get specific\nactions to defuse or escalate as needed.",
+        "x": 938.518,
+        "y": 730.7357,
+        "w": 305.016,
+        "size": 17.32,
+        "weight": 500,
+        "color": "#000000",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "In an emergency, parents get specific",
+            "x": 938.51,
+            "baseline": 747.784,
+            "advance": 285.3594,
+            "inkBox": [
+              940.0,
+              735.833,
+              283.333,
+              15.0
+            ]
+          },
+          {
+            "words": "actions to defuse or escalate as needed.",
+            "x": 938.526,
+            "baseline": 773.201,
+            "advance": 304.8915,
+            "inkBox": [
+              939.167,
+              761.25,
+              302.917,
+              12.083
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "film region",
+        "box": [
+          152,
+          100,
+          321,
+          565
+        ],
+        "crop": [
+          364.8,
+          240.0,
+          770.4,
+          1356.0
+        ],
+        "bestSource": "pictures/ping/app-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/app functions.mp4",
+        "sourceSize": [
+          3456,
+          2070
+        ],
+        "sha256": "d345d9c6148a4b1fef7d7ff5d21372014cb059835202d82b1caf140dc4882d31",
+        "alsoIn": [],
+        "alt": "App messaging demonstration.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      },
+      {
+        "type": "film region",
+        "box": [
+          553,
+          100,
+          321,
+          565
+        ],
+        "crop": [
+          1327.2,
+          240.0,
+          770.4,
+          1356.0
+        ],
+        "bestSource": "pictures/ping/app-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/app functions.mp4",
+        "sourceSize": [
+          3456,
+          2070
+        ],
+        "sha256": "d345d9c6148a4b1fef7d7ff5d21372014cb059835202d82b1caf140dc4882d31",
+        "alsoIn": [],
+        "alt": "App location demonstration.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      },
+      {
+        "type": "film region",
+        "box": [
+          954,
+          100,
+          321,
+          565
+        ],
+        "crop": [
+          2289.6,
+          240.0,
+          770.4,
+          1356.0
+        ],
+        "bestSource": "pictures/ping/app-functions.mp4",
+        "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/app functions.mp4",
+        "sourceSize": [
+          3456,
+          2070
+        ],
+        "sha256": "d345d9c6148a4b1fef7d7ff5d21372014cb059835202d82b1caf140dc4882d31",
+        "alsoIn": [],
+        "alt": "App emergency demonstration.",
+        "note": "Clip this region from the common master at the same time as its siblings. Page text is separate.",
+        "slideOnly": false
+      }
+    ],
+    "links": [],
+    "alt": "Three phone screens demonstrating messaging, location and emergency actions. Panel text: App functionality Messaging Easily send and receive pings from your kid, or review past messages. Location Location is revealed progressively, encouraging parents to monitor responsibly rather than habitually track. Emergencies In an emergency, parents get specific actions to defuse or escalate as needed.",
+    "doubts": [],
+    "film": {
+      "bestSource": "pictures/ping/app-functions.mp4",
+      "original": "in/ping/originals/presentation/251231 v1/shutterEncoder/app functions.mp4",
+      "size": [
+        3456,
+        2070
+      ],
+      "fps": 120,
+      "codec": "vp9",
+      "durationSeconds": 16.966667,
+      "bytes": 27732085,
+      "sha256": "d345d9c6148a4b1fef7d7ff5d21372014cb059835202d82b1caf140dc4882d31",
+      "hasAudioTrack": false,
+      "audible": false,
+      "audio": "No audio track.",
+      "live": {
+        "source": "/assets/ping/media/app-functions.mp4",
+        "size": [
+          1202,
+          720
+        ],
+        "codec": "h264",
+        "fps": 30,
+        "durationSeconds": 16.966667,
+        "poster": "/assets/ping/media/6954c0f7d7d559ac2df5e0e6_app-functions_poster.0000000.jpg",
+        "hasAudioTrack": false,
+        "bytes": 400825,
+        "sha256": "dec66e9fbe55f819addc7366dd333c4c47390b1d3fc70fecf20743cc88765e66"
+      },
+      "playback": {
+        "autoplay": true,
+        "loop": true,
+        "muted": true,
+        "playsInline": true,
+        "scrollScrub": false,
+        "component": "DeferredVideo"
+      },
+      "proofSecond": 0.6,
+      "note": "All regions share the same film clock. Retain existing playback, poster, pause and viewport behavior. Use the listed windows to omit the baked page copy. Keep product lettering in the footage.",
+      "web": "/assets/ping/native/app-functions"
+    },
+    "embeddedText": [
+      "9:41",
+      "Ping",
+      "Emergency",
+      "Jackson is at school",
+      "More info",
+      "He arrived at 10:14 AM",
+      "Ping device info",
+      "Map",
+      "Record Ping"
+    ]
+  },
+  {
+    "id": "ping-14",
+    "slide": "695ed81af0021571e85519a6_14.webp",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "Accessories come in varied colors, forms, and collabs, so\nyounger kids can show off a Bluey necklace or Minecraft\nwatch, while older kids can opt for simpler mature styles.",
+        "x": 75.09,
+        "y": 367.006,
+        "w": 519.152,
+        "size": 20.25,
+        "weight": 500,
+        "color": "#e7e7e7",
+        "align": "left",
+        "lineHeight": 25.5,
+        "tracking": 0.2183,
+        "stroke": 0.29,
+        "lines": [
+          {
+            "words": "Accessories come in varied colors, forms, and collabs, so",
+            "x": 75.145,
+            "baseline": 383.766,
+            "advance": 517.9998,
+            "inkBox": [
+              75.0,
+              369.938,
+              517.5,
+              17.062
+            ]
+          },
+          {
+            "words": "younger kids can show off a Bluey necklace or Minecraft",
+            "x": 75.09,
+            "baseline": 409.266,
+            "advance": 513.5605,
+            "inkBox": [
+              75.188,
+              395.438,
+              513.0,
+              18.0
+            ]
+          },
+          {
+            "words": "watch, while older kids can opt for simpler mature styles.",
+            "x": 75.075,
+            "baseline": 434.766,
+            "advance": 519.0267,
+            "inkBox": [
+              75.375,
+              420.938,
+              517.312,
+              18.0
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          634.4115,
+          208.8315,
+          342.8182,
+          342.8182
+        ],
+        "crop": [
+          0,
+          0,
+          3840,
+          3840
+        ],
+        "bestSource": "pictures/ping/blue-accessory.png",
+        "original": "Drive/ping/Keyshot/251230 Renders/251230 creeping case/4_251230.png",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "9261678d4a12c084ccc5fabe3d45e34fb8cde617f748aba292dffbf5ce72e450",
+        "alsoIn": [],
+        "alt": "Blue character accessory.",
+        "note": "Transparent render. Rotate the box about its center in CSS degrees after placing it. Retain source colors.",
+        "rotation": -35.0,
+        "visibleBox": [
+          721.688,
+          245.812,
+          173.625,
+          270.75
+        ],
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/blue-accessory",
+          "widths": [
+            115,
+            186,
+            257,
+            343,
+            457,
+            771
+          ],
+          "width": 771,
+          "height": 771,
+          "sizes": "23.807vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          832.1743,
+          221.1259,
+          327.038,
+          327.038
+        ],
+        "crop": [
+          0,
+          0,
+          3840,
+          3840
+        ],
+        "bestSource": "pictures/ping/red-accessory.png",
+        "original": "Drive/ping/Keyshot/251230 Renders/251230 creeping case/tage_260102.png",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "22d7f27b28081662dcb5db8dc6bedbb4886ab70a418a75ff2780086bc7f07711",
+        "alsoIn": [],
+        "alt": "Translucent red accessory with a distance display.",
+        "note": "Transparent render. Rotate the box about its center in CSS degrees after placing it. Retain source colors.",
+        "rotation": 0.0,
+        "visibleBox": [
+          918.75,
+          231.562,
+          172.875,
+          282.938
+        ],
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/red-accessory",
+          "widths": [
+            110,
+            177,
+            245,
+            327,
+            436,
+            736
+          ],
+          "width": 736,
+          "height": 736,
+          "sizes": "22.711vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          985.3477,
+          125.0775,
+          578.7471,
+          578.7471
+        ],
+        "crop": [
+          0,
+          0,
+          3840,
+          3840
+        ],
+        "bestSource": "pictures/ping/green-watch.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/2e/c6/014fecf74d59ae87a676bdfa2e37",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "d2907a627b6ec03f5415aa66d6216ef813858e268e51dfb92c03dd6eb54e0d9e",
+        "alsoIn": [],
+        "alt": "Green watch with a pixel pattern.",
+        "note": "Transparent render. Rotate the box about its center in CSS degrees after placing it. Retain source colors.",
+        "rotation": -38.5,
+        "visibleBox": [
+          1109.44,
+          242.44,
+          296.44,
+          333.94
+        ],
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/green-watch",
+          "widths": [
+            194,
+            314,
+            434,
+            579,
+            772,
+            1302
+          ],
+          "width": 1302,
+          "height": 1302,
+          "sizes": "40.191vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Blue and red Ping pendants and a green wrist strap with different screen designs. Panel text: Accessories come in varied colors, forms, and collabs, so younger kids can show off a Bluey necklace or Minecraft watch, while older kids can opt for simpler mature styles.",
+    "doubts": []
+  },
+  {
+    "id": "ping-15",
+    "slide": "6954e6331c6dfbcf4f706bee_15.webp",
+    "ground": "white",
+    "kind": "diagram",
+    "height": 720.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      3840
+    ],
+    "text": [
+      {
+        "role": "label",
+        "words": "Talk and listen\nbuttons",
+        "x": 598.2446,
+        "y": 178.501,
+        "w": 111.297,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 19.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Talk and listen",
+            "x": 597.268,
+            "baseline": 192.547,
+            "advance": 111.1718,
+            "inkBox": [
+              597.375,
+              180.375,
+              110.062,
+              12.375
+            ]
+          },
+          {
+            "words": "buttons",
+            "x": 624.729,
+            "baseline": 212.047,
+            "advance": 60.4064,
+            "inkBox": [
+              625.875,
+              199.875,
+              58.688,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Display",
+        "x": 88.4876,
+        "y": 255.001,
+        "w": 57.762,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Display",
+            "x": 88.55,
+            "baseline": 270.547,
+            "advance": 57.6372,
+            "inkBox": [
+              90.0,
+              258.375,
+              56.062,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Nav buttons",
+        "x": 604.6934,
+        "y": 286.501,
+        "w": 95.505,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Nav buttons",
+            "x": 604.756,
+            "baseline": 302.047,
+            "advance": 95.3798,
+            "inkBox": [
+              606.188,
+              289.875,
+              93.375,
+              12.375
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "PCB",
+        "x": 616.123,
+        "y": 351.358,
+        "w": 34.065,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "left",
+        "lineHeight": 22.5,
+        "tracking": 0.0721,
+        "stroke": 0.38,
+        "lines": [
+          {
+            "words": "PCB",
+            "x": 616.123,
+            "baseline": 366.404,
+            "advance": 33.94,
+            "inkBox": [
+              617.438,
+              354.188,
+              32.062,
+              12.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "list",
+        "words": "• speaker\n• mic\n• esp-32\n• bluetooth\n• GPS\n• cellular\n• gyro",
+        "x": 613.57,
+        "y": 373.501,
+        "w": 92.86,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "left",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "• speaker",
+            "x": 613.57,
+            "baseline": 389.047,
+            "advance": 79.4295,
+            "inkBox": [
+              614.25,
+              376.875,
+              78.75,
+              15.375
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "speaker",
+                "x": 630.94,
+                "advance": 62.1495,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• mic",
+            "x": 613.57,
+            "baseline": 411.547,
+            "advance": 45.9569,
+            "inkBox": [
+              614.25,
+              399.375,
+              44.812,
+              12.375
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "mic",
+                "x": 630.94,
+                "advance": 28.6769,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• esp-32",
+            "x": 613.57,
+            "baseline": 434.028,
+            "advance": 71.6896,
+            "inkBox": [
+              614.25,
+              422.25,
+              70.312,
+              15.0
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "esp-32",
+                "x": 630.94,
+                "advance": 54.4096,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• bluetooth",
+            "x": 613.57,
+            "baseline": 456.547,
+            "advance": 92.7353,
+            "inkBox": [
+              614.25,
+              444.375,
+              91.125,
+              12.375
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "bluetooth",
+                "x": 630.94,
+                "advance": 75.4553,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• GPS",
+            "x": 613.57,
+            "baseline": 479.039,
+            "advance": 51.5918,
+            "inkBox": [
+              614.25,
+              466.688,
+              50.25,
+              12.562
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "GPS",
+                "x": 630.94,
+                "advance": 34.3118,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• cellular",
+            "x": 613.57,
+            "baseline": 501.547,
+            "advance": 74.5545,
+            "inkBox": [
+              614.25,
+              489.375,
+              73.875,
+              12.375
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "cellular",
+                "x": 630.94,
+                "advance": 57.2745,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          },
+          {
+            "words": "• gyro",
+            "x": 613.57,
+            "baseline": 524.048,
+            "advance": 53.0381,
+            "inkBox": [
+              614.25,
+              515.062,
+              51.75,
+              12.375
+            ],
+            "runs": [
+              {
+                "words": "•",
+                "x": 613.6,
+                "advance": 17.34,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "marker"
+              },
+              {
+                "words": "gyro",
+                "x": 630.94,
+                "advance": 35.7581,
+                "weight": 500,
+                "stroke": 0,
+                "color": "#b2b2b2",
+                "kind": "list-item"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Battery",
+        "x": 87.7376,
+        "y": 378.001,
+        "w": 58.325,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Battery",
+            "x": 87.8,
+            "baseline": 393.547,
+            "advance": 58.2002,
+            "inkBox": [
+              89.25,
+              381.375,
+              56.625,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Emergency button",
+        "x": 44.4257,
+        "y": 415.501,
+        "w": 145.827,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Emergency button",
+            "x": 44.488,
+            "baseline": 431.047,
+            "advance": 145.7023,
+            "inkBox": [
+              45.938,
+              418.875,
+              143.25,
+              15.562
+            ]
+          }
+        ]
+      },
+      {
+        "role": "label",
+        "words": "Wireless charger",
+        "x": 51.0876,
+        "y": 453.001,
+        "w": 133.376,
+        "size": 17.9,
+        "weight": 500,
+        "color": "#b2b2b2",
+        "align": "center",
+        "lineHeight": 22.5,
+        "tracking": 0,
+        "stroke": 0,
+        "lines": [
+          {
+            "words": "Wireless charger",
+            "x": 51.15,
+            "baseline": 468.547,
+            "advance": 133.2512,
+            "inkBox": [
+              51.562,
+              456.375,
+              132.75,
+              15.562
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          225,
+          109,
+          260,
+          468
+        ],
+        "crop": [
+          965.866,
+          141.966,
+          1843.03,
+          3314.131
+        ],
+        "bestSource": "pictures/ping/exploded-assembly.png",
+        "original": "source-assets/figma/ping/022-exploded2512191.png",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "ccd49ba81472e2adc3b5766bc5cf03c35e34ec809513b1d4b0265ca572dae151",
+        "alsoIn": [],
+        "alt": "Exploded product view showing the enclosure, board, battery and charger.",
+        "note": "Original transparent Figma render. Labels and leader lines are independent.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/exploded-assembly",
+          "widths": [
+            87,
+            141,
+            195,
+            260,
+            347,
+            585
+          ],
+          "width": 585,
+          "height": 1053,
+          "sizes": "18.056vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          804,
+          60,
+          636,
+          582
+        ],
+        "crop": [
+          449.046,
+          319.882,
+          3390.904,
+          3104.671
+        ],
+        "bestSource": "pictures/ping/wireless-charging.png",
+        "original": "source-assets/figma/ping/023-251221-charging1.png",
+        "sourceSize": [
+          3840,
+          3840
+        ],
+        "sha256": "9b0ee04375ce08975766db8d603d86fe3731b31dbbeffd2ea86503a2c56e073c",
+        "alsoIn": [],
+        "alt": "Charger and Ping seen from the side with a cable continuing past the right edge.",
+        "note": "Original transparent Figma render. Preserve the right crop.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/wireless-charging",
+          "widths": [
+            213,
+            345,
+            477,
+            636,
+            848,
+            1431
+          ],
+          "width": 1431,
+          "height": 1310,
+          "sizes": "44.167vw"
+        }
+      },
+      {
+        "type": "vector",
+        "box": [
+          0,
+          0,
+          1440,
+          720.0
+        ],
+        "crop": [
+          0,
+          0,
+          1440,
+          720.0
+        ],
+        "bestSource": "pictures/ping/assembly-leaders.svg",
+        "original": "Measured SVG assembled from Figma paths and slide geometry",
+        "sourceSize": [
+          1440,
+          720.0
+        ],
+        "sha256": "b41b9a9dd8c51ee1ce7618e71420605e08e2d2e6e829941dc19c21a585e8fa72",
+        "alsoIn": [
+          "source-assets/figma/ping/036-vector105.svg",
+          "source-assets/figma/ping/037-vector109.svg",
+          "source-assets/figma/ping/038-vector110.svg"
+        ],
+        "alt": "Seven callout lines.",
+        "note": "Five lines use exported Figma paths. The two shorter leaders use the same stroke and round caps at their measured lengths. All labels and the seven PCB items are live.",
+        "slideOnly": false,
+        "svg": "/assets/ping/native/assembly-leaders.svg"
+      }
+    ],
+    "links": [],
+    "alt": "Exploded Ping assembly beside a wireless charging pad and assembled device. Panel text: Display Battery Emergency button Wireless charger Talk and listen buttons Nav buttons PCB speaker mic esp-32 bluetooth GPS cellular gyro",
+    "doubts": []
+  },
+  {
+    "id": "ping-16",
+    "slide": "6965569371cb40fc554eb46b_slide-16-9-8.webp",
+    "ground": "white",
+    "kind": "collage",
+    "height": 810.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      4320
+    ],
+    "text": [
+      {
+        "role": "caption",
+        "words": "Sketch → CAD prototypes → Refined sketches → Final CAD",
+        "x": 368.4075,
+        "y": 757.208,
+        "w": 703.804,
+        "size": 27,
+        "weight": 500,
+        "color": "#000000",
+        "align": "center",
+        "lineHeight": 30,
+        "tracking": 0.1718,
+        "stroke": 0.4,
+        "lines": [
+          {
+            "words": "Sketch → CAD prototypes → Refined sketches → Final CAD",
+            "x": 368.47,
+            "baseline": 778.368,
+            "advance": 703.679,
+            "inkBox": [
+              369.188,
+              759.938,
+              702.0,
+              23.625
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "type": "picture",
+        "box": [
+          115,
+          24,
+          218,
+          267.25
+        ],
+        "crop": [
+          1176.112,
+          560.554,
+          422.695,
+          519.446
+        ],
+        "bestSource": "pictures/ping/concept-sketches.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/a1/8b/5230a96b424584a2b290d0dca11a",
+        "sourceSize": [
+          1602,
+          1080
+        ],
+        "sha256": "adaabe2d13709b68c057b9f8ec631ce632794c1434ec70b7fd760ab30fa65f4a",
+        "alsoIn": [],
+        "alt": "Early device and wristband pencil sketches.",
+        "note": "One of four independent windows on the same pencil sheet. Retain the pale marks and paper.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/concept-sketches-1",
+          "widths": [
+            73,
+            118,
+            164,
+            218,
+            291,
+            422
+          ],
+          "width": 422,
+          "height": 517,
+          "sizes": "15.139vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          57.75,
+          268,
+          191.7,
+          212
+        ],
+        "crop": [
+          747.46,
+          575.023,
+          454.3,
+          502.48
+        ],
+        "bestSource": "pictures/ping/concept-sketches.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/a1/8b/5230a96b424584a2b290d0dca11a",
+        "sourceSize": [
+          1602,
+          1080
+        ],
+        "sha256": "adaabe2d13709b68c057b9f8ec631ce632794c1434ec70b7fd760ab30fa65f4a",
+        "alsoIn": [],
+        "alt": "Sketches of screens, button positions and internal layout.",
+        "note": "One of four independent windows on the same pencil sheet. Retain the pale marks and paper.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/concept-sketches-2",
+          "widths": [
+            64,
+            104,
+            144,
+            192,
+            256,
+            431
+          ],
+          "width": 431,
+          "height": 477,
+          "sizes": "13.312vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          305,
+          255,
+          182,
+          219
+        ],
+        "crop": [
+          1320.981,
+          99.962,
+          251.353,
+          302.939
+        ],
+        "bestSource": "pictures/ping/concept-sketches.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/a1/8b/5230a96b424584a2b290d0dca11a",
+        "sourceSize": [
+          1602,
+          1080
+        ],
+        "sha256": "adaabe2d13709b68c057b9f8ec631ce632794c1434ec70b7fd760ab30fa65f4a",
+        "alsoIn": [],
+        "alt": "Pencil sketches of playback controls.",
+        "note": "One of four independent windows on the same pencil sheet. Retain the pale marks and paper.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/concept-sketches-3",
+          "widths": [
+            61,
+            99,
+            136,
+            182,
+            251
+          ],
+          "width": 251,
+          "height": 302,
+          "sizes": "12.639vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          327,
+          474,
+          225,
+          264
+        ],
+        "crop": [
+          21.05,
+          549.5,
+          430.2,
+          503.5
+        ],
+        "bestSource": "pictures/ping/concept-sketches.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/a1/8b/5230a96b424584a2b290d0dca11a",
+        "sourceSize": [
+          1602,
+          1080
+        ],
+        "sha256": "adaabe2d13709b68c057b9f8ec631ce632794c1434ec70b7fd760ab30fa65f4a",
+        "alsoIn": [],
+        "alt": "Dense exploration of buttons, cases and charging.",
+        "note": "One of four independent windows on the same pencil sheet. Retain the pale marks and paper.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/concept-sketches-4",
+          "widths": [
+            75,
+            122,
+            169,
+            225,
+            300,
+            430
+          ],
+          "width": 430,
+          "height": 505,
+          "sizes": "15.625vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          351.75,
+          40.5,
+          252.75,
+          200.25
+        ],
+        "crop": [
+          787.236,
+          279.501,
+          3108.148,
+          2470.001
+        ],
+        "bestSource": "pictures/ping/paper-layouts.jpg",
+        "original": "in/ping/originals/Process/stickies.jpeg",
+        "sourceSize": [
+          4032,
+          3024
+        ],
+        "sha256": "96b0c950682aa96fb23882cf9ac666a89a4bd98e29f25df203710f03ac0eeddd",
+        "alsoIn": [],
+        "alt": "Arrangements of sticky notes and hand-drawn controls.",
+        "note": "Monochrome in the collage. Keep the original crop and 100% desaturation.",
+        "gray": true,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/paper-layouts",
+          "widths": [
+            85,
+            137,
+            190,
+            253,
+            337,
+            569
+          ],
+          "width": 569,
+          "height": 451,
+          "sizes": "17.552vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          883.5,
+          57.0,
+          243.75,
+          182.25
+        ],
+        "crop": [
+          0,
+          4.737,
+          4029.269,
+          3014.028
+        ],
+        "bestSource": "pictures/ping/shell-options.png",
+        "original": "in/ping/originals/Sketch/260107 process slide/images/IMG_4483.png",
+        "sourceSize": [
+          4032,
+          3024
+        ],
+        "sha256": "3c40b6006cc1858a510488ba61f4807586ef6b80b744036e8ea0addd9716a57b",
+        "alsoIn": [],
+        "alt": "Four rows of white prototype shells.",
+        "note": "Monochrome in the collage. Keep the original crop and 100% desaturation.",
+        "gray": true,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/shell-options",
+          "widths": [
+            82,
+            132,
+            183,
+            244,
+            325,
+            548
+          ],
+          "width": 548,
+          "height": 410,
+          "sizes": "16.927vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          1186.5,
+          121.5,
+          195.75,
+          260.25
+        ],
+        "crop": [
+          0,
+          2.728,
+          3024,
+          4018.78
+        ],
+        "bestSource": "pictures/ping/shell-in-hand.png",
+        "original": "in/ping/originals/Sketch/260107 process slide/images/IMG_4487.png",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "3c69df16f4facfbc8feb964c73edb424e57323e8bf2bde84bb8b6ac9255c3b8a",
+        "alsoIn": [],
+        "alt": "Hand holding a white prototype shell.",
+        "note": "Monochrome in the collage. Keep the original crop and 100% desaturation.",
+        "gray": true,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/shell-in-hand",
+          "widths": [
+            66,
+            106,
+            147,
+            196,
+            261,
+            440
+          ],
+          "width": 440,
+          "height": 585,
+          "sizes": "13.594vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          656.0,
+          41.4092,
+          126.0,
+          171.5908
+        ],
+        "crop": [
+          1199.645,
+          0,
+          898.976,
+          1224.745
+        ],
+        "bestSource": "pictures/ping/blue-prototype.png",
+        "original": "in/ping/originals/Sketch/260107 process slide/images/IMG_0711.png",
+        "sourceSize": [
+          2388,
+          1668
+        ],
+        "sha256": "7f3c88938711bc44b61e928ed4fe6cd553d321e6f107b8940da7351d70fd98b3",
+        "alsoIn": [],
+        "alt": "Front and top views of the blue and black concept.",
+        "note": "Both views are together in the original. Preserve the white separation. Convert the embedded Display P3 profile to sRGB for the website.",
+        "slideOnly": false,
+        "convertToSRGB": true,
+        "sourceProfile": "Display P3",
+        "web": {
+          "base": "/assets/ping/native/blue-prototype",
+          "widths": [
+            42,
+            68,
+            94,
+            126,
+            168,
+            284
+          ],
+          "width": 284,
+          "height": 387,
+          "sizes": "8.75vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          728,
+          223,
+          136,
+          185
+        ],
+        "crop": [
+          41.136,
+          114.356,
+          788.641,
+          1066.717
+        ],
+        "bestSource": "pictures/ping/purple-prototype.png",
+        "original": "in/ping/originals/Process/sk3.png",
+        "sourceSize": [
+          1051,
+          1332
+        ],
+        "sha256": "89a6ab8577150ec87be506ada0c3c6e564e8e21cf44a63e15d9179220c9aa278",
+        "alsoIn": [
+          "in/ping/originals/Sketch/260107 process slide/images/IMG_0713.png"
+        ],
+        "alt": "Angled view of the purple prototype.",
+        "note": "Keep the black outlines and the purple edge of the original.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/purple-prototype",
+          "widths": [
+            46,
+            74,
+            102,
+            136,
+            181,
+            306
+          ],
+          "width": 306,
+          "height": 416,
+          "sizes": "9.444vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          783,
+          480,
+          152,
+          151
+        ],
+        "crop": [
+          916.709,
+          173.811,
+          624.826,
+          620.323
+        ],
+        "bestSource": "pictures/ping/car-display.png",
+        "original": "in/ping/originals/Sketch/251001/IMG_0689.png",
+        "sourceSize": [
+          2388,
+          1668
+        ],
+        "sha256": "e7ff805e7e79583221fb1909f2280cd1bf89d0f05bebca1191faab9b8f127d3f",
+        "alsoIn": [],
+        "alt": "Front view of the red car display.",
+        "note": "One of two independent windows on the same concept sheet. Convert the embedded Display P3 profile to sRGB for the website.",
+        "slideOnly": false,
+        "convertToSRGB": true,
+        "sourceProfile": "Display P3",
+        "web": {
+          "base": "/assets/ping/native/car-display-1",
+          "widths": [
+            51,
+            82,
+            114,
+            152,
+            203,
+            342
+          ],
+          "width": 342,
+          "height": 340,
+          "sizes": "10.556vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          1010,
+          434,
+          222,
+          270
+        ],
+        "crop": [
+          82.353,
+          609.843,
+          811.094,
+          989.105
+        ],
+        "bestSource": "pictures/ping/car-display.png",
+        "original": "in/ping/originals/Sketch/251001/IMG_0689.png",
+        "sourceSize": [
+          2388,
+          1668
+        ],
+        "sha256": "e7ff805e7e79583221fb1909f2280cd1bf89d0f05bebca1191faab9b8f127d3f",
+        "alsoIn": [],
+        "alt": "Angled view of the red car display.",
+        "note": "One of two independent windows on the same concept sheet. Convert the embedded Display P3 profile to sRGB for the website.",
+        "slideOnly": false,
+        "convertToSRGB": true,
+        "sourceProfile": "Display P3",
+        "web": {
+          "base": "/assets/ping/native/car-display-2",
+          "widths": [
+            74,
+            120,
+            166,
+            222,
+            296,
+            500
+          ],
+          "width": 500,
+          "height": 608,
+          "sizes": "15.417vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          605.25,
+          507,
+          159.75,
+          198
+        ],
+        "crop": [
+          421.615,
+          432.563,
+          2178.454,
+          2700.903
+        ],
+        "bestSource": "pictures/ping/cord-prototype.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/9f/79/cf3d02e54761a9385ee07ae674f2",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "b6c064fbd6ce61a62f95d432110ba8a2345c0598fec37ab0804d5bbd558378bc",
+        "alsoIn": [],
+        "alt": "Three-button prototype hanging from a cord.",
+        "note": "Use the measured crop.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/cord-prototype",
+          "widths": [
+            54,
+            87,
+            120,
+            160,
+            213,
+            359
+          ],
+          "width": 359,
+          "height": 445,
+          "sizes": "11.094vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          517.5,
+          273.0,
+          168.75,
+          225.75
+        ],
+        "crop": [
+          1.073,
+          0,
+          3017.322,
+          4032
+        ],
+        "bestSource": "pictures/ping/electronics-test.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/d0/ef/73b166434df4918244d84687deec",
+        "sourceSize": [
+          3024,
+          4032
+        ],
+        "sha256": "f85247d8b63136a2ee96eb8457ac48da7b1e53dfa8b4b9a116757d8ec59a1fb9",
+        "alsoIn": [],
+        "alt": "A hand holds a working circuit board in front of the onscreen design.",
+        "note": "Monochrome in the collage. Keep the original crop and 100% desaturation.",
+        "gray": true,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/electronics-test",
+          "widths": [
+            57,
+            91,
+            127,
+            169,
+            225,
+            380
+          ],
+          "width": 380,
+          "height": 508,
+          "sizes": "11.719vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          892.5,
+          276.75,
+          265.5,
+          153.0
+        ],
+        "crop": [
+          188.216,
+          0.076,
+          2179.126,
+          1255.512
+        ],
+        "bestSource": "pictures/ping/cad-stack.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/5e/5b/1c347d104aca94669364dfbda7b6",
+        "sourceSize": [
+          2368,
+          1256
+        ],
+        "sha256": "0ed14293531c5524a7fee1c58b2d23b37d9e5a5fd2d0a3c116dab16a15a13200",
+        "alsoIn": [],
+        "alt": "Several blue and gold shells in CAD.",
+        "note": "Use the measured crop.",
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/cad-stack",
+          "widths": [
+            89,
+            144,
+            199,
+            266,
+            354,
+            597
+          ],
+          "width": 597,
+          "height": 344,
+          "sizes": "18.438vw"
+        }
+      },
+      {
+        "type": "picture",
+        "box": [
+          128.25,
+          500.4375,
+          186.75,
+          194.8125
+        ],
+        "crop": [
+          1.354,
+          1.786,
+          1070.646,
+          1115.368
+        ],
+        "bestSource": "pictures/ping/sketching.webp",
+        "original": "Portfolio Website/Archive/Penpot export · 30 Nov · final export before removal · v1.tar!/penpot-export-261130/assets/c2/d2/4c750c4e4d369dc2d30054c36cf8",
+        "sourceSize": [
+          1072,
+          1120
+        ],
+        "sha256": "5b07b89395d9c3574d35b8a10a87d9ea02cc44f1ec7c7de61018b64b564b35d1",
+        "alsoIn": [],
+        "alt": "A person drawing alternatives in a sketchbook.",
+        "note": "Monochrome in the collage. Keep the original crop and 100% desaturation.",
+        "gray": true,
+        "slideOnly": false,
+        "web": {
+          "base": "/assets/ping/native/sketching",
+          "widths": [
+            63,
+            101,
+            140,
+            187,
+            249,
+            420
+          ],
+          "width": 420,
+          "height": 438,
+          "sizes": "12.969vw"
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Collage of Ping sketches, CAD models, physical prototypes and refined renders. Panel text: Sketch → CAD prototypes → Refined sketches → Final CAD",
+    "doubts": []
+  },
+  {
+    "id": "ping-17",
+    "slide": "6954e810fe5a48b43139cca2_tmp.png",
+    "ground": "black",
+    "kind": "statement",
+    "height": 402.0,
+    "width": 1440,
+    "sourceSize": [
+      7680,
+      2144
+    ],
+    "text": [
+      {
+        "role": "statement",
+        "words": "design process available upon request",
+        "x": 184.0435,
+        "y": 163.432,
+        "w": 1071.597,
+        "size": 63,
+        "weight": 500,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 75,
+        "tracking": 0.435,
+        "stroke": 1.0,
+        "lines": [
+          {
+            "words": "design process available upon request",
+            "x": 184.106,
+            "baseline": 215.402,
+            "advance": 1071.472,
+            "inkBox": [
+              186.0,
+              173.062,
+              1068.188,
+              54.75
+            ]
+          }
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Closing panel offering the design process upon request. Panel text: design process available upon request",
+    "doubts": []
+  }
+]

@@ -1,0 +1,17 @@
+/* Folio's existing stills snap to whole CSS pixels before the one-pixel overlap.
+   The shared stage margins already account for the trim and overlap. */
+.mode-panel > .nc-stage {
+  height: round(nearest, calc((100cqw + 4px) * (var(--nh-slide) / 1440)), 1px);
+}
+.mode-panel .nc-text {
+  /* Account for the browser's integer-pixel baseline when setting the slide type. */
+  margin-top: 1px;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.mode-panel[data-kind="question"] .nc-picture {
+  filter: blur(calc(10.19 * var(--unit)));
+}
+.mode-panel[data-kind="question"] .nc-text {
+  text-shadow: calc(1.5 * var(--unit)) calc(2.25 * var(--unit)) calc(2.5 * var(--unit)) #00000050;
+}

@@ -1,0 +1,2517 @@
+[
+  {
+    "id": "sequence",
+    "slide": "sequence:luma",
+    "ground": "picture",
+    "kind": "scroll film",
+    "height": 810.0,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810
+        ],
+        "crop": [
+          0,
+          0,
+          1440,
+          810
+        ],
+        "bestSource": "public/assets/luma/sequence-e328d64a/landscape/avif/001.avif",
+        "sourceSize": [
+          1440,
+          810
+        ],
+        "sha256": "ee9dfef2bcc3213b5ffc1884802e4e340f111c408acb5b63b7e51d7da2ee3c18",
+        "alsoIn": [],
+        "note": "Opening frame of the existing 90-frame sequence. See lib/sequences.ts for all source sets."
+      }
+    ],
+    "links": [],
+    "alt": "Animation of a round Luma control mounted on a rectangular wall plate. Scrolling turns the dial up: its ring fills and the room lights up.",
+    "doubts": []
+  },
+  {
+    "id": "intro",
+    "slide": "67c857217cdd3cfa62c4ad76_2.png",
+    "ground": "black",
+    "kind": "title",
+    "height": 369.0,
+    "text": [
+      {
+        "role": "title",
+        "words": "Luma",
+        "x": 96,
+        "y": 66.56,
+        "w": 740,
+        "size": 84,
+        "lineHeight": 96,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "summary",
+        "words": "Luma is a dial designed to bring smart home controls\ninto physical space, rather than depending on voice or\nphones.",
+        "x": 96,
+        "y": 186.16,
+        "w": 453,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "label",
+        "words": "TYPE",
+        "x": 1031.6,
+        "y": 189.94,
+        "w": 123,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#a6a6a6",
+        "align": "left"
+      },
+      {
+        "role": "type",
+        "words": "Research\nPrototyping\nVisualization",
+        "x": 1031.6,
+        "y": 221.52,
+        "w": 180,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "label",
+        "words": "DATE",
+        "x": 1296.5,
+        "y": 190.87,
+        "w": 110,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#a6a6a6",
+        "align": "left"
+      },
+      {
+        "role": "date",
+        "words": "2024",
+        "x": 1296.5,
+        "y": 222.32,
+        "w": 100,
+        "size": 18,
+        "lineHeight": 24,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Luma title, summary, project type and date panel. Panel text: Luma Type: Research, Prototyping, Visualization Date: 2024 Luma is a dial designed to bring smart home controls into physical space, rather than depending on voice or phones.",
+    "doubts": []
+  },
+  {
+    "id": "comparison",
+    "slide": "68cc880a4d81294abb801f14_3.webp",
+    "ground": "black",
+    "kind": "statement",
+    "height": 915.0,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Luma is a light switch upgrade. It adds smart home features to your light\ncontrol panels, serving as a tactile controller for lights and other smart home\ndevices in the same space.",
+        "x": 309,
+        "y": 749.37,
+        "w": 822,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "stroke": 0.26
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          305.8,
+          165.35,
+          297.9,
+          457.9
+        ],
+        "crop": [
+          299,
+          178,
+          705,
+          1084
+        ],
+        "bestSource": "keyshot/250918 e ink/compare - room + tree-luma eink #1_1_2025-03-31.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "a5b0367e26ef8760e5b8b8ca63e27e6a4354d394552e62d9ca08f49418a5ee98",
+        "alsoIn": [],
+        "note": "The matched comparison render contains both versions. Separate crops retain the original gap.",
+        "alt": "One blank white Luma wall control.",
+        "web": {
+          "base": "/assets/luma/native/blank",
+          "widths": [
+            160,
+            320,
+            560,
+            705
+          ],
+          "sizes": "20.69vw",
+          "width": 705,
+          "height": 1084
+        }
+      },
+      {
+        "box": [
+          836.15,
+          166.4,
+          297.8,
+          456.9
+        ],
+        "crop": [
+          1555,
+          180,
+          705,
+          1082
+        ],
+        "bestSource": "source-assets/figma/luma/011-c253386-e3542-af44-e97-f72-b215512806-ce365-e5-f1.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "c8a203ded55af1b92309180b9b5bfaf5bb6f7858bfaf33e6dfab45f21cda9cfd",
+        "alsoIn": [
+          "keyshot/250918/c253386e3542af44e97f72b215512806ce365e5f.png",
+          "keyshot/250918 e ink/compare - room + tree-luma eink #1_1_2025-03-31.png"
+        ],
+        "note": "",
+        "alt": "A white Luma wall control displaying a light icon.",
+        "web": {
+          "base": "/assets/luma/native/lit",
+          "widths": [
+            160,
+            320,
+            560,
+            705
+          ],
+          "sizes": "20.68vw",
+          "width": 705,
+          "height": 1082
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Two white Luma wall controls, one blank and one displaying a light icon. Panel text: Luma is a light switch upgrade. It adds smart home features to your light control panels, serving as a tactile controller for lights and other smart home devices in the same space.",
+    "doubts": []
+  },
+  {
+    "id": "interaction",
+    "slide": "68cc8815f6bead8f564cea62_4.webp",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 810.5,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810.5
+        ],
+        "crop": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "bestSource": "source-assets/figma/luma/003-hand-photo4.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "ae7b3d4caf94599a41b75cabf2a89104a0152b0afefc08b4dd86e5d2b84770eb",
+        "alsoIn": [
+          "keyshot/250917/handPhoto.png"
+        ],
+        "note": "",
+        "alt": "A hand touching the face of a Luma dial on a sunlit wall.",
+        "web": {
+          "base": "/assets/luma/native/touch",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "100vw",
+          "width": 2560,
+          "height": 1441
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A hand touching the face of a Luma dial on a sunlit wall.",
+    "doubts": []
+  },
+  {
+    "id": "living",
+    "slide": "67c8579d328947d05c6da44d_5.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "statement",
+        "words": "Smart homes are confusing—not just for visitors,\nbut even for those who live there.",
+        "x": 137.65,
+        "y": 362.97,
+        "w": 690,
+        "size": 28.05,
+        "lineHeight": 43,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          899.15,
+          103,
+          403.75,
+          604.75
+        ],
+        "crop": [
+          3598,
+          413,
+          1613,
+          2417
+        ],
+        "bestSource": "website/250305 luma v2/5.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "0a2d328059d7ed6d8d40ea53f3ebc574db727c3f07836c0a030472eea02ff523",
+        "alsoIn": [],
+        "note": "Photo only available in the uncompressed board. Inset by one source pixel to avoid its outer fringe.",
+        "alt": "A living room photograph beside a statement about confusing smart homes.",
+        "web": {
+          "base": "/assets/luma/native/room",
+          "widths": [
+            200,
+            420,
+            800,
+            1220
+          ],
+          "sizes": "28.04vw",
+          "width": 1220,
+          "height": 1827
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A living room photograph beside a statement about confusing smart homes. Panel text: Smart homes are confusing—not just for visitors, but even for those who live there.",
+    "doubts": []
+  },
+  {
+    "id": "physical",
+    "slide": "67c857a2ca82b28f458c9412_6.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "statement",
+        "words": "Smart home devices are designed without\nconsideration of physical interfaces, so they rely\non voice control and phones—which only work if\nyou know how to use them.",
+        "x": 676,
+        "y": 320.19,
+        "w": 680,
+        "size": 28.05,
+        "lineHeight": 43.4,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          137.1,
+          103,
+          403.75,
+          604.75
+        ],
+        "crop": [
+          549,
+          413,
+          1613,
+          2417
+        ],
+        "bestSource": "website/250305 luma v2/6.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "1de27607a4c43ec645e91195b875fc8cc4e62c084f945bf917e94de9aa4139f1",
+        "alsoIn": [],
+        "note": "Photo only available in the uncompressed board. Inset by one source pixel to avoid its outer fringe.",
+        "alt": "A wall outlet and phone-controlled lighting beside a caption about physical interfaces.",
+        "web": {
+          "base": "/assets/luma/native/outlet",
+          "widths": [
+            200,
+            420,
+            800,
+            1220
+          ],
+          "sizes": "28.04vw",
+          "width": 1220,
+          "height": 1827
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A wall outlet and phone-controlled lighting beside a caption about physical interfaces. Panel text: Smart home devices are designed without consideration of physical interfaces, so they rely on voice control and phones—which only work if you know how to use them.",
+    "doubts": []
+  },
+  {
+    "id": "shared",
+    "slide": "67c857a86be65293daad8d44_7.png",
+    "ground": "black",
+    "kind": "picture-and-text",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "statement",
+        "words": "A phone controlled light is ok in a private bedroom,\nbut a living room light controlled by app or voice?\nThat confuses newcomers, friends, and family.",
+        "x": 137.65,
+        "y": 298.29,
+        "w": 702,
+        "size": 28.05,
+        "lineHeight": 43.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "statement",
+        "words": "People expect physical controls for their spaces.",
+        "x": 137.65,
+        "y": 471.44,
+        "w": 702,
+        "size": 28.05,
+        "lineHeight": 43.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          899.15,
+          103,
+          403.75,
+          604.75
+        ],
+        "crop": [
+          3598,
+          413,
+          1613,
+          2417
+        ],
+        "bestSource": "website/250305 luma v2/7.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "9a3289ed724080d3d2f83bf8297fa75fb4489265cafaa571306d8072e3794b45",
+        "alsoIn": [],
+        "note": "Photo only available in the uncompressed board. Inset by one source pixel to avoid its outer fringe.",
+        "alt": "A hand adjusting a round thermostat displaying 72 beside a research caption.",
+        "web": {
+          "base": "/assets/luma/native/thermostat",
+          "widths": [
+            200,
+            420,
+            800,
+            1220
+          ],
+          "sizes": "28.04vw",
+          "width": 1220,
+          "height": 1827
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A hand adjusting a round thermostat displaying 72 beside a research caption. Panel text: A phone controlled light is ok in a private bedroom, but a living room light controlled by app or voice? That confuses newcomers, friends, and family. People expect physical controls for their spaces.",
+    "doubts": []
+  },
+  {
+    "id": "home-one",
+    "slide": "67c857ad0f8265842d998cf3_8.png",
+    "ground": "black",
+    "kind": "diagram",
+    "height": 768.25,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Do actual homes reflect this?",
+        "x": 236.1,
+        "y": 45.08,
+        "w": 480,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.32
+      },
+      {
+        "role": "summary",
+        "words": "I visited 2 smart homes to see the problems for myself.",
+        "x": 236.4,
+        "y": 89.95,
+        "w": 575,
+        "size": 18.54,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#a5a5a5",
+        "align": "left",
+        "stroke": 0.18
+      },
+      {
+        "role": "subheading",
+        "words": "Home one",
+        "x": 548.6,
+        "y": 190.69,
+        "w": 205,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.32
+      },
+      {
+        "role": "device",
+        "words": "Voice Assistant",
+        "x": 287.40000000000003,
+        "y": 182.98,
+        "w": 177.3,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "voice",
+        "panel": [
+          282.8,
+          170.7,
+          182.3,
+          46.1
+        ],
+        "iconBox": [
+          431.0,
+          174.29999999999998,
+          30,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Main control for lamp in different room",
+        "x": 212.55,
+        "y": 224.31,
+        "w": 252.7,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          179.4,
+          219.5,
+          285.7,
+          30
+        ],
+        "iconBox": [
+          182.4,
+          222.5,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Lamp",
+        "x": 781.02,
+        "y": 189.93,
+        "w": 82.5,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "lamp",
+        "panel": [
+          777.8,
+          179.8,
+          87.5,
+          42
+        ],
+        "iconBox": [
+          836.0999999999999,
+          182.10000000000002,
+          31,
+          38
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Cannot turn on unless you know voice command",
+        "x": 903.9499999999999,
+        "y": 163.16,
+        "w": 314.3,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          870.8,
+          158.35,
+          347.3,
+          30
+        ],
+        "iconBox": [
+          873.8,
+          161.35,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "No physical switch, only controlled by voice or smartphone",
+        "x": 903.9499999999999,
+        "y": 196.86,
+        "w": 384,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          870.8,
+          192.05,
+          417,
+          30
+        ],
+        "iconBox": [
+          873.8,
+          195.05,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Light",
+        "x": 1139.32,
+        "y": 286.78,
+        "w": 82.5,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "lamp",
+        "panel": [
+          1136.1,
+          276.65,
+          87.5,
+          42
+        ],
+        "iconBox": [
+          1194.3999999999999,
+          278.95,
+          31,
+          38
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Bulb is set to custom color",
+        "x": 1169.4,
+        "y": 325.51,
+        "w": 173.3,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          1136.25,
+          320.7,
+          206.3,
+          30
+        ],
+        "iconBox": [
+          1139.25,
+          323.7,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Wall switch turns off bulb,\ndisabling internet controls",
+        "x": 1169.4,
+        "y": 356.5,
+        "w": 173.8,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          1136.25,
+          353.1,
+          206.8,
+          49.3
+        ],
+        "iconBox": [
+          1139.25,
+          365.75,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Wifi Switch",
+        "x": 252.2,
+        "y": 647.48,
+        "w": 150.65,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "wifi",
+        "panel": [
+          247.6,
+          637.35,
+          155.65,
+          42
+        ],
+        "iconBox": [
+          360.1,
+          638.85,
+          40,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Set to automated routine",
+        "x": 280.75,
+        "y": 687.01,
+        "w": 163.4,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          247.6,
+          682.2,
+          196.4,
+          30
+        ],
+        "iconBox": [
+          250.6,
+          685.2,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Voice Assistant",
+        "x": 897.1,
+        "y": 632.43,
+        "w": 177.3,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "voice",
+        "panel": [
+          892.5,
+          622.3,
+          182.3,
+          42
+        ],
+        "iconBox": [
+          1040.7,
+          621.8,
+          30,
+          39
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          223.4,
+          265.6,
+          846.1,
+          454.45
+        ],
+        "crop": [
+          0,
+          0,
+          2964.33,
+          1592.83
+        ],
+        "bestSource": "graphics/241103 floorplans/south court.svg",
+        "sourceSize": [
+          2964.33,
+          1592.83
+        ],
+        "sha256": "ff91e132b124d4af5db896630d27fee815825aee63a6e7f1bf5a236d94a73ba0",
+        "alsoIn": [],
+        "note": "Source SVG, drawing units in its viewBox. Contiguous CAD segments joined, line colour and thickness matched to board.",
+        "svg": "/assets/luma/native/home-1.svg",
+        "alt": "Annotated floor plan of Home one, showing lights, voice assistants and a WiFi switch."
+      }
+    ],
+    "links": [],
+    "alt": "Annotated floor plan of Home one, showing lights, voice assistants and a WiFi switch. Panel text: Do actual homes reflect this? I visited 2 smart homes to see the problems for myself. Home one Voice Assistant: Main control for lamp in different room Lamp: Cannot turn on unless you know voice command Lamp: No physical switch, only controlled by voice or smartphone Light: Bulb is set to custom color Light: Wall switch turns off bulb, disabling internet controls Wifi Switch: Set to automated routine",
+    "doubts": [],
+    "groups": [
+      {
+        "point": [
+          501.8,
+          373.6
+        ],
+        "leader": "M465 216H485L505.5 240V386",
+        "items": [
+          3,
+          4
+        ]
+      },
+      {
+        "point": [
+          712.45,
+          301.45
+        ],
+        "leader": "M778 222H735L715.7 240V305",
+        "items": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "point": [
+          902.2,
+          312.6
+        ],
+        "leader": "M1136 317.7H903.9",
+        "items": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "point": [
+          251.15,
+          535.5
+        ],
+        "leader": "M249 638V540.5",
+        "items": [
+          11,
+          12
+        ]
+      },
+      {
+        "point": [
+          893.8,
+          473.8
+        ],
+        "leader": "M893.8 623V475.3",
+        "items": [
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-two",
+    "slide": "672923c26c86b924de396a80_Section-1.avif",
+    "ground": "black",
+    "kind": "diagram",
+    "height": 776.25,
+    "text": [
+      {
+        "role": "subheading",
+        "words": "Home two",
+        "x": 631.4,
+        "y": 94.19,
+        "w": 214,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.32
+      },
+      {
+        "role": "device",
+        "words": "Wifi Switch",
+        "x": 252.2,
+        "y": 90.23,
+        "w": 150.65,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "wifi",
+        "panel": [
+          247.6,
+          80.1,
+          155.65,
+          42
+        ],
+        "iconBox": [
+          360.1,
+          81.6,
+          40,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Set to automated routine",
+        "x": 240.15,
+        "y": 129.81,
+        "w": 163.5,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          207,
+          125,
+          196.5,
+          30
+        ],
+        "iconBox": [
+          210,
+          128.0,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Thermostat",
+        "x": 283.70000000000005,
+        "y": 250.53,
+        "w": 138.2,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "thermometer",
+        "panel": [
+          279.1,
+          240.4,
+          143.2,
+          42
+        ],
+        "iconBox": [
+          396,
+          242,
+          24,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Temperature controls away from home",
+        "x": 169.70000000000002,
+        "y": 290.26,
+        "w": 252.60000000000002,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          136.55,
+          285.45,
+          285.6,
+          30
+        ],
+        "iconBox": [
+          139.55,
+          288.45,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Camera",
+        "x": 985.6,
+        "y": 195.48,
+        "w": 109.3,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "camera",
+        "panel": [
+          981,
+          183.2,
+          114.3,
+          42
+        ],
+        "iconBox": [
+          1061,
+          186.6,
+          31,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Cameras provide sense of security",
+        "x": 1014.15,
+        "y": 236.51,
+        "w": 225.10000000000002,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          981,
+          231.7,
+          258.1,
+          30
+        ],
+        "iconBox": [
+          984,
+          234.7,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Wifi Switch",
+        "x": 985.6,
+        "y": 330.53,
+        "w": 150.65,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "wifi",
+        "panel": [
+          981,
+          320.4,
+          155.65,
+          42
+        ],
+        "iconBox": [
+          1093.5,
+          321.9,
+          40,
+          39
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Set to automated routine",
+        "x": 1014.15,
+        "y": 370.21,
+        "w": 163.4,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "good",
+        "panel": [
+          981,
+          365.4,
+          196.4,
+          30
+        ],
+        "iconBox": [
+          984,
+          368.4,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "People often unplugged device to\npower off, disabling internet controls",
+        "x": 1014.15,
+        "y": 402.1,
+        "w": 241.5,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          981,
+          398.7,
+          274.5,
+          49.5
+        ],
+        "iconBox": [
+          984,
+          411.45,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Voice Assistant",
+        "x": 184.6,
+        "y": 466.28,
+        "w": 177.3,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "voice",
+        "panel": [
+          180,
+          454,
+          182.3,
+          46.1
+        ],
+        "iconBox": [
+          328.2,
+          457.6,
+          30,
+          39
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Camera",
+        "x": 985.6,
+        "y": 523.33,
+        "w": 109.3,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "camera",
+        "panel": [
+          981,
+          513.2,
+          114.3,
+          42
+        ],
+        "iconBox": [
+          1061,
+          516.6,
+          31,
+          39
+        ]
+      },
+      {
+        "role": "device",
+        "words": "Light",
+        "x": 984.22,
+        "y": 568.43,
+        "w": 82.5,
+        "size": 20.7,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#1a1a1a",
+        "align": "left",
+        "stroke": 0.19,
+        "icon": "lamp",
+        "panel": [
+          981,
+          558.3,
+          87.5,
+          42
+        ],
+        "iconBox": [
+          1039.3,
+          560.5999999999999,
+          31,
+          38
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Turning off the light also turned the camera off",
+        "x": 1014.15,
+        "y": 607.56,
+        "w": 302.3,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          981,
+          602.75,
+          335.3,
+          30
+        ],
+        "iconBox": [
+          984,
+          605.75,
+          24,
+          24
+        ]
+      },
+      {
+        "role": "observation",
+        "words": "Controls only accessible through app",
+        "x": 1014.15,
+        "y": 640.71,
+        "w": 241.39999999999998,
+        "size": 14.67,
+        "lineHeight": 21.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "left",
+        "icon": "bad",
+        "panel": [
+          981,
+          635.9,
+          274.4,
+          30
+        ],
+        "iconBox": [
+          984,
+          638.9,
+          24,
+          24
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          446.2,
+          167.2,
+          449.9,
+          441.7
+        ],
+        "crop": [
+          0,
+          0,
+          2027.95,
+          1990.63
+        ],
+        "bestSource": "graphics/241103 floorplans/welfleet.svg",
+        "sourceSize": [
+          2027.95,
+          1990.63
+        ],
+        "sha256": "b7c08b633e94c61443e22992f22e5dfb501747fa9927c9a65709db7805fe57ae",
+        "alsoIn": [],
+        "note": "Source SVG, drawing units in its viewBox. Contiguous CAD segments joined, line colour and thickness matched to board.",
+        "svg": "/assets/luma/native/home-2.svg",
+        "alt": "Annotated floor plan of Home two, showing cameras, lights, switches, thermostat and voice assistant."
+      }
+    ],
+    "links": [],
+    "alt": "Annotated floor plan of Home two, showing cameras, lights, switches, thermostat and voice assistant. Panel text: Home two Wifi Switch: Set to automated routine Thermostat: Temperature controls away from home Camera: Cameras provide sense of security Wifi Switch: Set to automated routine Wifi Switch: People often unplugged device to power off, disabling internet controls Voice Assistant Light: Turning off the light also turned the camera off Camera: Controls only accessible through app",
+    "doubts": [],
+    "groups": [
+      {
+        "point": [
+          541.6,
+          190.2
+        ],
+        "leader": "M401 121H546V194",
+        "items": [
+          1,
+          2
+        ]
+      },
+      {
+        "point": [
+          686.2,
+          385.9
+        ],
+        "leader": "M422 281.9H431.4V384.8H679",
+        "items": [
+          3,
+          4
+        ]
+      },
+      {
+        "point": [
+          885.8,
+          235.1
+        ],
+        "leader": "M981 228H885",
+        "items": [
+          5,
+          6
+        ]
+      },
+      {
+        "point": [
+          873,
+          476.2
+        ],
+        "leader": "M981 361.4H943.1V484.7H881",
+        "items": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "point": [
+          459.75,
+          496.65
+        ],
+        "leader": "M360 498.9H465.4",
+        "items": [
+          10
+        ]
+      },
+      {
+        "point": [
+          773.25,
+          607.1
+        ],
+        "leader": "M981 556.7H938.4V643.9H774.3V604.8",
+        "items": [
+          11,
+          12,
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "findings",
+    "slide": "67c857b97c7a46b4429989ce_10.png",
+    "ground": "black",
+    "kind": "findings",
+    "height": 675.25,
+    "text": [
+      {
+        "role": "label",
+        "words": "Field findings",
+        "x": 200.65,
+        "y": 299.22,
+        "w": 156,
+        "size": 12.2,
+        "lineHeight": 14,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "heading",
+        "words": "Only the home owner knows how\nto interact with devices",
+        "x": 200,
+        "y": 321.63,
+        "w": 447,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.32
+      },
+      {
+        "role": "finding",
+        "words": "Most smart devices only\nwork with phone or voice",
+        "x": 674,
+        "y": 249.42,
+        "w": 285,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.26,
+        "icon": "signal",
+        "iconBox": [
+          673,
+          162,
+          69,
+          51
+        ]
+      },
+      {
+        "role": "finding",
+        "words": "Visitors need to ask owner\nhow to control lights",
+        "x": 966.4,
+        "y": 249.42,
+        "w": 285,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.26,
+        "icon": "visitor",
+        "iconBox": [
+          971,
+          162,
+          47,
+          51
+        ]
+      },
+      {
+        "role": "finding",
+        "words": "Smart speaker commands\nare too specific to be\nintuitive",
+        "x": 674,
+        "y": 421.37,
+        "w": 285,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.26,
+        "icon": "speaker",
+        "iconBox": [
+          673,
+          334,
+          68,
+          50
+        ]
+      },
+      {
+        "role": "finding",
+        "words": "Smartphones required for\naccess to granular controls",
+        "x": 966.4,
+        "y": 421.37,
+        "w": 285,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.26,
+        "icon": "phone",
+        "iconBox": [
+          987,
+          334,
+          31,
+          50
+        ]
+      }
+    ],
+    "pictures": [],
+    "links": [],
+    "alt": "Field findings panel with four icons for phone and voice controls. Panel text: Field findings Only the home owner knows how to interact with devices Most smart devices only work with phone or voice Smart speaker commands are too specific to be intuitive Visitors need to ask owner how to control lights Smartphones required for access to granular controls",
+    "doubts": []
+  },
+  {
+    "id": "question",
+    "slide": "67c857c2ca82b28f458cb817_11.jpg",
+    "ground": "picture",
+    "kind": "question",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "question",
+        "words": "How might we improve tactile controls in\nsmart homes, so that interaction is not reliant\non invisible interfaces like voice and apps?",
+        "x": 264,
+        "y": 337.99,
+        "w": 912,
+        "size": 38.16,
+        "lineHeight": 45.8,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "stroke": 0.51
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810.25
+        ],
+        "crop": [
+          0,
+          0,
+          5760,
+          3241
+        ],
+        "bestSource": "website/250305 luma v2/exports/11.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "ca1f80e230d1936473efda08d8a78adfe8b0b7724e1861cc51e7831ef7b5af77",
+        "alsoIn": [
+          "website/241104 image page v2/Frame 11.jpg"
+        ],
+        "note": "Blurred room available only in the two slide exports. Used their unobscured pixels and locally averaged adjacent background where both have lettering.",
+        "alt": "A blurred home interior behind the Luma design question.",
+        "web": {
+          "base": "/assets/luma/native/question",
+          "widths": [
+            720,
+            1440
+          ],
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A blurred home interior behind the Luma design question. Panel text: How might we improve tactile controls in smart homes, so that interaction is not reliant on invisible interfaces like voice and apps?",
+    "doubts": []
+  },
+  {
+    "id": "criteria",
+    "slide": "67c857c88511ec5ecbf220cf_12.png",
+    "ground": "black",
+    "kind": "columns",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Criteria",
+        "x": 163.25,
+        "y": 126.73,
+        "w": 404,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.32
+      },
+      {
+        "role": "subheading",
+        "words": "Familiar",
+        "x": 163.1,
+        "y": 595.04,
+        "w": 355,
+        "size": 29,
+        "lineHeight": 35,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "body",
+        "words": "Approachable forms that users understand\nwithout explanation.",
+        "x": 163.1,
+        "y": 649.04,
+        "w": 362,
+        "size": 17.34,
+        "lineHeight": 25.8,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "subheading",
+        "words": "Intuitive",
+        "x": 544.55,
+        "y": 595.04,
+        "w": 355,
+        "size": 29.65,
+        "lineHeight": 35,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "body",
+        "words": "Simple interaction that visually indicates\nfunctionality.",
+        "x": 544.55,
+        "y": 649.04,
+        "w": 362,
+        "size": 17.9,
+        "lineHeight": 26.1,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "subheading",
+        "words": "Scalable",
+        "x": 926.2,
+        "y": 595.14,
+        "w": 355,
+        "size": 30.5,
+        "lineHeight": 35,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      },
+      {
+        "role": "body",
+        "words": "Implement next generation protocols, for\nuse in this generation and the next.",
+        "x": 926.2,
+        "y": 649.04,
+        "w": 362,
+        "size": 17.34,
+        "lineHeight": 25.8,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left"
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          162.75,
+          225.2,
+          350.5,
+          350.5
+        ],
+        "crop": [
+          652,
+          902,
+          1400,
+          1400
+        ],
+        "bestSource": "website/250305 luma v2/12.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "bb2eface28747ba34e9f9d5685bc2147be24193508c78d7d438aa9a87a58107e",
+        "alsoIn": [],
+        "note": "Square photograph only available in the uncompressed board.",
+        "alt": "A black door handle.",
+        "web": {
+          "base": "/assets/luma/native/handle",
+          "widths": [
+            160,
+            360,
+            720,
+            1050
+          ],
+          "sizes": "24.34vw",
+          "width": 1050,
+          "height": 1050
+        }
+      },
+      {
+        "box": [
+          544.25,
+          225.2,
+          350.5,
+          350.5
+        ],
+        "crop": [
+          2178,
+          902,
+          1400,
+          1400
+        ],
+        "bestSource": "website/250305 luma v2/12.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "bb2eface28747ba34e9f9d5685bc2147be24193508c78d7d438aa9a87a58107e",
+        "alsoIn": [],
+        "note": "Square photograph only available in the uncompressed board.",
+        "alt": "A hand turning a dial above a keyboard.",
+        "web": {
+          "base": "/assets/luma/native/dial",
+          "widths": [
+            160,
+            360,
+            720,
+            1050
+          ],
+          "sizes": "24.34vw",
+          "width": 1050,
+          "height": 1050
+        }
+      },
+      {
+        "box": [
+          926,
+          225.2,
+          350.5,
+          350.5
+        ],
+        "crop": [
+          3705,
+          902,
+          1400,
+          1400
+        ],
+        "bestSource": "website/250305 luma v2/12.png",
+        "sourceSize": [
+          5760,
+          3241
+        ],
+        "sha256": "bb2eface28747ba34e9f9d5685bc2147be24193508c78d7d438aa9a87a58107e",
+        "alsoIn": [],
+        "note": "Square photograph only available in the uncompressed board.",
+        "alt": "Connected-home objects.",
+        "web": {
+          "base": "/assets/luma/native/devices",
+          "widths": [
+            160,
+            360,
+            720,
+            1050
+          ],
+          "sizes": "24.34vw",
+          "width": 1050,
+          "height": 1050
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Design criteria with photographs of a door handle, dial controller and connected-home objects. Panel text: Criteria Familiar Approachable forms that users understand without explanation. Intuitive Simple interaction that visually indicates functionality. Scalable Implement next generation protocols, for use in this generation and the next.",
+    "doubts": []
+  },
+  {
+    "id": "clay",
+    "slide": "6718731809338115a4413dd1_luma-clay-render-p-2600.avif",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 828.0,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          828
+        ],
+        "crop": [
+          0,
+          0,
+          3840,
+          2208
+        ],
+        "bestSource": "keyshot/241006 final/luma clay render.png",
+        "sourceSize": [
+          3840,
+          2208
+        ],
+        "sha256": "79a70ccfd142aac19ebb556873d4de2d5ff6fcd99eb7d22fa358aa1c690c6faf",
+        "alsoIn": [],
+        "note": "",
+        "alt": "Rows of white dial and wall-plate form studies in a clay render.",
+        "web": {
+          "base": "/assets/luma/native/clay",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "100vw",
+          "width": 2560,
+          "height": 1472
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Rows of white dial and wall-plate form studies in a clay render.",
+    "doubts": []
+  },
+  {
+    "id": "prints",
+    "slide": "67187057961506f27d981d26_18-prints.avif",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 810.28213,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810.28213
+        ],
+        "crop": [
+          0,
+          0,
+          7656,
+          4308
+        ],
+        "bestSource": "website/241022 image page version/18 prints.png",
+        "sourceSize": [
+          7656,
+          4308
+        ],
+        "sha256": "4c0fbd367f90ef82be2a914d5b1d9ee9573e72a81bdcb9a2d1338b59cd777717",
+        "alsoIn": [
+          "website/241022 assets/c5e7bee04d5be0ca65d411b401317d14.jpeg"
+        ],
+        "note": "Full-frame colour-corrected photo export. The earlier JPEG is a warmer grade of the same photograph.",
+        "alt": "Five physical round control prototypes arranged in a row.",
+        "web": {
+          "base": "/assets/luma/native/prints",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "100vw",
+          "width": 2560,
+          "height": 1441
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Five physical round control prototypes arranged in a row.",
+    "doubts": []
+  },
+  {
+    "id": "prototype",
+    "slide": "671870547769831e639a1057_19-in-situation.avif",
+    "ground": "black",
+    "kind": "pair",
+    "height": 547.5,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          40.95,
+          23.9,
+          666.7,
+          500
+        ],
+        "crop": [
+          0,
+          0,
+          4032,
+          3024
+        ],
+        "bestSource": "website/241022 assets/d55a48b40ad0308acb1ea3de89f3f929.jpeg",
+        "sourceSize": [
+          4032,
+          3024
+        ],
+        "sha256": "d602df664e5a8451117ff23f05445ff69ae796fa86c7ac31cb166db9f781e235",
+        "alsoIn": [],
+        "note": "",
+        "alt": "A mounted dial prototype.",
+        "web": {
+          "base": "/assets/luma/native/mounted",
+          "widths": [
+            280,
+            480,
+            720,
+            1080,
+            1400
+          ],
+          "sizes": "46.3vw",
+          "width": 1400,
+          "height": 1050
+        }
+      },
+      {
+        "box": [
+          732,
+          23.9,
+          666.7,
+          500
+        ],
+        "crop": [
+          0,
+          0,
+          4032,
+          3024
+        ],
+        "bestSource": "website/241022 assets/4f0e3517ff3dfbba23064d5eb533e797.jpeg",
+        "sourceSize": [
+          4032,
+          3024
+        ],
+        "sha256": "7db006c21ae38d7b635a2c69e58f1e3859b73b25f60eeec33ea1a2cbda6e53d4",
+        "alsoIn": [],
+        "note": "",
+        "alt": "A hand holding the removable face.",
+        "web": {
+          "base": "/assets/luma/native/holding",
+          "widths": [
+            280,
+            480,
+            720,
+            1080,
+            1400
+          ],
+          "sizes": "46.3vw",
+          "width": 1400,
+          "height": 1050
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A mounted dial prototype and a hand holding its removable face.",
+    "doubts": []
+  },
+  {
+    "id": "product",
+    "slide": "68cc882837876bc16ee3a42c_16.webp",
+    "ground": "picture",
+    "kind": "overlay",
+    "height": 810.25,
+    "text": [
+      {
+        "role": "heading",
+        "words": "Luma",
+        "x": 897.3,
+        "y": 352.41,
+        "w": 414,
+        "size": 63.9,
+        "lineHeight": 72,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "stroke": 0.76
+      },
+      {
+        "role": "caption",
+        "words": "Smart home controls in your space",
+        "x": 875,
+        "y": 429.57,
+        "w": 458,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "stroke": 0.26
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810.25
+        ],
+        "crop": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "bestSource": "source-assets/figma/luma/002-heroish1.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "20e1ea14aecc48c3bc91907409bc38aac318c01224c6d19a523d4e74daf62ad0",
+        "alsoIn": [
+          "keyshot/250918 e ink/heroish.png"
+        ],
+        "note": "",
+        "alt": "A Luma wall dial in sunlight beside the project name and caption.",
+        "web": {
+          "base": "/assets/luma/native/sunlight",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "100vw",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A Luma wall dial in sunlight beside the project name and caption. Panel text: Luma Smart home controls in your space",
+    "doubts": []
+  },
+  {
+    "id": "dial",
+    "slide": "68cc8832340c3dad64cbf0ff_17.webp",
+    "ground": "black",
+    "kind": "captioned picture",
+    "height": 919.5,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Control your lights from a familiar dial interface",
+        "x": 406,
+        "y": 832.52,
+        "w": 628,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "center",
+        "stroke": 0.26
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          70.7,
+          63.8,
+          1298.8,
+          730.9
+        ],
+        "crop": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "bestSource": "source-assets/figma/luma/003-hand-photo4.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "ae7b3d4caf94599a41b75cabf2a89104a0152b0afefc08b4dd86e5d2b84770eb",
+        "alsoIn": [
+          "keyshot/250917/handPhoto.png"
+        ],
+        "note": "",
+        "alt": "A finger touching a wall-mounted Luma dial.",
+        "web": {
+          "base": "/assets/luma/native/touch",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "90.19vw",
+          "width": 2560,
+          "height": 1441
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A finger touching a wall-mounted Luma dial. Panel text: Control your lights from a familiar dial interface",
+    "doubts": []
+  },
+  {
+    "id": "swipe",
+    "slide": "68cc883f9740f79ae41446b3_18.webp",
+    "ground": "picture",
+    "kind": "overlay",
+    "height": 804.25,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Have a ceiling fan and lights in the same room?\nA swipe on the face switches functionality.",
+        "x": 183.5,
+        "y": 381.17,
+        "w": 527,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#fff",
+        "align": "left",
+        "stroke": 0.26
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          -2,
+          -2.95,
+          1442,
+          811.125
+        ],
+        "crop": [
+          0,
+          0,
+          2560,
+          1440
+        ],
+        "bestSource": "source-assets/figma/luma/005-ecobee3.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "2f51bda2749ee20b5b8b805f62c3a6a96ff25b3a6234dcdc9140dae39d8750f3",
+        "alsoIn": [
+          "keyshot/250918/ecobee.png"
+        ],
+        "note": "",
+        "alt": "A wall-mounted Luma dial showing a blue fan icon.",
+        "web": {
+          "base": "/assets/luma/native/fan",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2560
+          ],
+          "sizes": "100vw",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A wall-mounted Luma dial showing a blue fan icon. Panel text: Have a ceiling fan and lights in the same room? A swipe on the face switches functionality.",
+    "doubts": []
+  },
+  {
+    "id": "faces-film",
+    "slide": "screen-change-transcode.mp4",
+    "ground": "picture",
+    "kind": "film",
+    "height": 810.0,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          810
+        ],
+        "crop": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "bestSource": "public/assets/luma/media/screen-change-transcode.mp4",
+        "sourceSize": [
+          1280,
+          720
+        ],
+        "sha256": "b29cfb55a1f1d6abe8feef24c4e96c0b2683dc452d8d3d3aff4549409b86c31e",
+        "alsoIn": [],
+        "note": "Existing inline film and poster."
+      }
+    ],
+    "links": [],
+    "alt": "Animation of changing control faces on a Luma wall dial.",
+    "doubts": []
+  },
+  {
+    "id": "faces",
+    "slide": "68cc884f4aac42e702f29e53_20.webp",
+    "ground": "white",
+    "kind": "columns",
+    "height": 701.5,
+    "text": [
+      {
+        "role": "heading",
+        "words": "A variety of custom faces for all your different devices",
+        "x": 275,
+        "y": 102.34,
+        "w": 890,
+        "size": 27.46,
+        "lineHeight": 30.25,
+        "weight": 500,
+        "color": "#000",
+        "align": "center",
+        "stroke": 0.32
+      },
+      {
+        "role": "caption",
+        "words": "Light color",
+        "x": 179.70000000000002,
+        "y": 541.69,
+        "w": 298,
+        "size": 17.34,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "center"
+      },
+      {
+        "role": "caption",
+        "words": "Locks",
+        "x": 570.8,
+        "y": 541.59,
+        "w": 298,
+        "size": 17.34,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "center"
+      },
+      {
+        "role": "caption",
+        "words": "Temperature control",
+        "x": 951.95,
+        "y": 541.69,
+        "w": 298,
+        "size": 17.34,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "center"
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          247.6,
+          212.8,
+          180.7,
+          275.15
+        ],
+        "crop": [
+          913,
+          157,
+          740,
+          1126
+        ],
+        "bestSource": "source-assets/figma/luma/007-color11.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "db8442045d51077aba23b03a3aeb3871c84cbd30277fe1363b0218c34f24ba3d",
+        "alsoIn": [
+          "keyshot/250918/color.png"
+        ],
+        "note": "",
+        "alt": "A dial with a colour wheel.",
+        "web": {
+          "base": "/assets/luma/native/colour",
+          "widths": [
+            100,
+            192,
+            384,
+            640
+          ],
+          "sizes": "12.55vw",
+          "width": 640,
+          "height": 975
+        }
+      },
+      {
+        "box": [
+          629.3,
+          212.8,
+          180.7,
+          275.15
+        ],
+        "crop": [
+          913,
+          157,
+          740,
+          1126
+        ],
+        "bestSource": "source-assets/figma/luma/008-lock1-background-removed1.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "d84e514cf117e3cfffd96ea9aaaba48c8369eddd90b0b9bc77c3cfc7dcf6e445",
+        "alsoIn": [
+          "keyshot/250918/lock.png"
+        ],
+        "note": "",
+        "alt": "A dial displaying a lock.",
+        "web": {
+          "base": "/assets/luma/native/lock",
+          "widths": [
+            100,
+            192,
+            384,
+            640
+          ],
+          "sizes": "12.55vw",
+          "width": 640,
+          "height": 975
+        }
+      },
+      {
+        "box": [
+          1011.15,
+          212.8,
+          180.7,
+          275.15
+        ],
+        "crop": [
+          913,
+          157,
+          740,
+          1126
+        ],
+        "bestSource": "source-assets/figma/luma/009-temp1-background-removed1.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "fa21790a7aa9a3a9f6552a1edea074168c2b105e94e04e25c6240ffc9b84fb1e",
+        "alsoIn": [
+          "keyshot/250918/therm.png"
+        ],
+        "note": "",
+        "alt": "A dial displaying the temperature.",
+        "web": {
+          "base": "/assets/luma/native/temperature",
+          "widths": [
+            100,
+            192,
+            384,
+            640
+          ],
+          "sizes": "12.55vw",
+          "width": 640,
+          "height": 975
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Three Luma face examples for light colour, locks and temperature. Panel text: A variety of custom faces for all your different devices Light color Locks Temperature control",
+    "doubts": []
+  },
+  {
+    "id": "configure",
+    "slide": "68cc8860d6b03b3ea70f3901_21.webp",
+    "ground": "white",
+    "kind": "captioned picture",
+    "height": 835.0,
+    "text": [
+      {
+        "role": "caption",
+        "words": "Configure Luma’s different faces on your phone, and now anyone can access controls within your space",
+        "x": 174,
+        "y": 733.37,
+        "w": 1092,
+        "size": 20.74,
+        "lineHeight": 25.5,
+        "weight": 500,
+        "color": "#000",
+        "align": "center",
+        "stroke": 0.26
+      }
+    ],
+    "pictures": [
+      {
+        "box": [
+          195,
+          77.9,
+          1050,
+          629.2
+        ],
+        "crop": [
+          117,
+          0,
+          3606,
+          2160
+        ],
+        "bestSource": "source-assets/figma/luma/010-image29.png",
+        "sourceSize": [
+          3840,
+          2160
+        ],
+        "sha256": "ec6aec4a556c30e6450939782ef0825936ea5168deb600597af4c010749dc6ca",
+        "alsoIn": [
+          "website/241022 assets/5bc9fef3e7d6301756143dbd2c3b6c88.png"
+        ],
+        "note": "Phone scene, light dial and Matter artwork composited from the three Figma exports.",
+        "layers": [
+          {
+            "box": [
+              825.7,
+              185.9,
+              269.5,
+              414.0
+            ],
+            "crop": [
+              1556,
+              181,
+              703,
+              1080
+            ],
+            "bestSource": "source-assets/figma/luma/011-c253386-e3542-af44-e97-f72-b215512806-ce365-e5-f1.png",
+            "sourceSize": [
+              2560,
+              1440
+            ],
+            "sha256": "c8a203ded55af1b92309180b9b5bfaf5bb6f7858bfaf33e6dfab45f21cda9cfd",
+            "alsoIn": [
+              "keyshot/250918/c253386e3542af44e97f72b215512806ce365e5f.png"
+            ],
+            "note": ""
+          },
+          {
+            "box": [
+              834.8,
+              630.0,
+              231.8,
+              50.0
+            ],
+            "crop": [
+              85,
+              85,
+              853,
+              184
+            ],
+            "bestSource": "source-assets/figma/luma/012-matter-lkup-rgb-night1.png",
+            "sourceSize": [
+              1024,
+              355
+            ],
+            "sha256": "2e9bb988fcce8ca0701b7da542d71d6dfba5802f4cf36bd23db77434bc327923",
+            "alsoIn": [],
+            "note": ""
+          }
+        ],
+        "alt": "Phone lighting controls beside a Luma wall dial with a Matter mark below.",
+        "web": {
+          "base": "/assets/luma/native/configure",
+          "widths": [
+            480,
+            768,
+            1080,
+            1920
+          ],
+          "sizes": "72.92vw",
+          "width": 1920,
+          "height": 1151
+        }
+      }
+    ],
+    "links": [],
+    "alt": "Phone lighting controls beside a Luma wall dial with a Matter mark below. Panel text: Configure Luma's different faces on your phone, and now anyone can access controls within your space",
+    "doubts": []
+  },
+  {
+    "id": "kitchen",
+    "slide": "68cc8872a4537dbe30757092_22.webp",
+    "ground": "picture",
+    "kind": "full picture",
+    "height": 882.1875,
+    "text": [],
+    "pictures": [
+      {
+        "box": [
+          0,
+          0,
+          1440,
+          882.1875
+        ],
+        "crop": [
+          0,
+          0,
+          2351,
+          1440
+        ],
+        "bestSource": "source-assets/figma/luma/013-kitchen1.png",
+        "sourceSize": [
+          2560,
+          1440
+        ],
+        "sha256": "ad1825aa5eb0163b10977eac2e7d3e0a81e43a8f7c5567433f831a2319b5339b",
+        "alsoIn": [
+          "keyshot/250918 e ink/kitchen.png"
+        ],
+        "note": "",
+        "alt": "A person at a kitchen counter with a Luma control on the adjacent wall.",
+        "web": {
+          "base": "/assets/luma/native/kitchen",
+          "widths": [
+            480,
+            768,
+            1080,
+            1440,
+            1920,
+            2351
+          ],
+          "sizes": "100vw",
+          "width": 2351,
+          "height": 1440
+        }
+      }
+    ],
+    "links": [],
+    "alt": "A person at a kitchen counter with a Luma control on the adjacent wall.",
+    "doubts": []
+  }
+]
