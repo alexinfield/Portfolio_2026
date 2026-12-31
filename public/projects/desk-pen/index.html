@@ -63,6 +63,7 @@
 })();
 
 </script>
+<link rel="stylesheet" href="../../assets/bar/bar.css?v=179a28de">
 <style>
 @font-face{font-family:"Funktional Grotesk";src:url("../../assets/home/media/6709e4711141238c6075e88b_FunktionalGrotesk-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:block}
 @font-face{font-family:"Funktional Grotesk";src:url("../../assets/home/media/6709e4713af7da131946bb76_FunktionalGrotesk-Medium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:block}
@@ -116,12 +117,11 @@ footer option { color:var(--text); background:var(--surface) }
   .motion, footer select { display:none!important }
 }
 
-:root { --screen:100vh; --step:100vh; --head:64px }
-@supports (height:100svh) { :root { --step:100svh; --screen:100dvh } }
+:root { --screen:calc(100*var(--vd)); --step:calc(100*var(--v)); --head:64px }
 .sequence { position:relative }
 .stage { color:white; pointer-events:none }
 .frame { position:relative; isolation:isolate; overflow:hidden; height:var(--screen); background:black }
-.reel .stage { position:sticky; top:0; height:var(--screen); z-index:2; overflow:hidden }
+.reel .stage { position:sticky; top:var(--bar); height:var(--screen); z-index:2; overflow:hidden }
 .reel .frames, .reel .frame { position:absolute; inset:0; height:100% }
 .reel + .after { margin-top:calc(-1 * var(--screen)) }
 html:has(.reel) { scroll-snap-type:y mandatory }
@@ -142,7 +142,7 @@ html:has(.reel) { scroll-snap-type:y mandatory }
 .materials { --focal:47% 50% }
 @media(min-width:760px) {
   .point { --focal:25% 33% }
-  .duo { grid-template-columns:min(42%,72dvh) minmax(0,1fr) }
+  .duo { grid-template-columns:min(42%,calc(72*var(--vd))) minmax(0,1fr) }
 }
 @media(min-aspect-ratio:8/5) {
   .cut.original { --focal:50% 30% }
@@ -164,7 +164,7 @@ html:has(.reel) { scroll-snap-type:y mandatory }
   display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0 var(--inline);
   position:absolute; left:0; right:0; z-index:2; padding-inline:var(--edge); pointer-events:none;
 }
-.head { top:0; padding-top:max(var(--inline),env(safe-area-inset-top)); padding-bottom:52px;
+.head { top:0; padding-top:var(--inline); padding-bottom:52px;
   background:linear-gradient(180deg,rgba(0,0,0,.61) 0%,rgba(0,0,0,.51) 36%,transparent) }
 .base { bottom:0; padding-bottom:max(12px,env(safe-area-inset-bottom)); padding-top:56px;
   background:linear-gradient(0deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.5) 36%,transparent) }
@@ -225,11 +225,10 @@ svg.d { display:block; width:100%; height:auto }
 .wipe:focus-within { outline:3px solid #141516; outline-offset:-4px }
 .wipe:has(input:focus:not(:focus-visible)) { outline:none }
 dialog {
-  position:fixed; inset:0; margin:auto; width:100vw; height:100dvh; max-width:none; max-height:none;
+  position:fixed; inset:var(--bar) 0 auto; z-index:50; margin:0; width:auto; height:calc(100*var(--vd)); max-width:none; max-height:none;
   background:var(--canvas); color:var(--text); padding:0; border:none;
 }
 dialog[open] { display:grid; grid-template-rows:auto minmax(0,1fr) }
-dialog::backdrop { background:var(--canvas) }
 body:has(dialog[open]) { overflow:hidden }
 .bar { align-items:center }
 .bar .close { text-align:right }
@@ -238,17 +237,16 @@ body:has(dialog[open]) { overflow:hidden }
 
 .paper { display:flex; align-items:flex-start }
 .paper .art { flex-shrink:0 }
-.bar { padding-top:env(safe-area-inset-top) }
 footer { padding-top:var(--section) }
 @media (min-width:760px), (min-width:560px) and (min-aspect-ratio:6/5) {
-  .sheets,footer { max-width:clamp(960px,calc(152svh - 200px),1600px) }
+  .sheets,footer { max-width:clamp(960px,calc(152*var(--v) - 200px),1600px) }
   .sheets, .study { column-gap:var(--edge) }
   /* At equal heights, these are the relative widths of the two original pages. */
   .sheets { padding-inline:max(var(--edge),env(safe-area-inset-left)) max(var(--edge),env(safe-area-inset-right)); grid-template-columns:minmax(0,1.1003fr) minmax(0,1fr) }
   .study { grid-column:1/-1; align-content:start; grid-template-columns:repeat(2,minmax(0,1fr)) }
   .reel + .after .study { padding-top:calc(var(--head) + 16px); min-height:0; grid-template-rows:auto }
   .slot { flex:none; aspect-ratio:4/3; min-height:0 }
-  .book { grid-column:1/-1; justify-self:center; width:min(100%,calc(58svh + 24px)) }
+  .book { grid-column:1/-1; justify-self:center; width:min(100%,calc(58*var(--v) + 24px)) }
   figcaption { padding:0 }
   .stage.paper-head .head { color:var(--text)!important; background:none }
   .dark .stage.turning .head { color:white!important; mix-blend-mode:difference; background:none }
@@ -272,7 +270,10 @@ footer { padding-top:var(--section) }
 </style>
 </head>
 <body id="top">
-<main>
+<a class="portfolio-skip-link" href="#main-content">Skip to content</a>
+<header class="portfolio-header"><div class="portfolio-header-content"><a class="portfolio-wordmark" href="../../">Alex Infield</a><nav class="portfolio-nav" aria-label="Primary"><a href="../../">Work</a><a href="../../personal/">Practice</a><button type="button" data-unavailable-toggle="true" aria-disabled="true" aria-describedby="unavailable-status" aria-expanded="false">Professional</button><a href="../../info/">Info</a></nav></div></header>
+<span id="unavailable-status" class="portfolio-unavailable-message" role="tooltip" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="16" r="1"></circle><rect x="3" y="10" width="18" height="12" rx="2"></rect><path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg>Professional work available upon request</span>
+<main id="main-content" tabindex="-1">
   <article class="sequence" aria-label="Desk Pen in motion">
     <div class="stage">
       <div class="frames" role="group" aria-label="Scroll or use the arrow keys to change scenes. Tap or press Enter to zoom." tabindex="0">
@@ -458,13 +459,13 @@ window.addEventListener('pageshow', () => { shown = !document.hidden; sync() });
 const reel = $('.sequence'), stage = $('.stage'), track = $('.frames');
 const shots = all('.frame'), last = shots.length - 1;
 const fit = $('.fit'), motion = $('.motion'), nav = $('.base');
-const heading = $('.head');
+const heading = $('.head'), page = $('main'), topbar = $('.portfolio-header');
 const sheets = $('.sheets'), slot = $('.slot'), end = shots[last];
 const input = $('#split'), wipe = $('.wipe'), modal = $('dialog'), paper = $('.paper');
 const clamp = (v, low = 0, high = 1) => Math.min(high, Math.max(low, v));
 const digits = n => String(n).padStart(2,'0');
 const px = n => n.toFixed(3) + 'px';
-let step = 1, current = -1, painted = [], ticking = false, open = 0;
+let step = 1, inset = 0, current = -1, painted = [], ticking = false, open = 0;
 let target, zoom, drag, moved;
 const scale = 2.2;
 eligible = film => !modal.open && painted.some(i => shots[i].contains(film));
@@ -548,13 +549,13 @@ function unfold(t) {
   end.style.width = px(mix(target.width,target.w));
   end.style.height = px(bottom - target.y*t);
   // Move the caption with the bottom of the live picture until it lands.
-  const lift = reduced.matches ? -Math.max(0, $('.after').getBoundingClientRect().top) :
+  const lift = reduced.matches ? -Math.max(0, $('.after').getBoundingClientRect().top - inset) :
     bottom-target.bottom-(1-t)*step;
   sheets.style.transform = Math.abs(lift)>.1 ? 'translateY('+px(lift)+')' : '';
 }
 function show(force = false) {
   ticking = false;
-  const scroll = -reel.getBoundingClientRect().top / step;
+  const scroll = (inset - reel.getBoundingClientRect().top) / step;
   const value = clamp(scroll,0,last), next = Math.round(value);
   const start = Math.floor(value);
   let progress = clamp((value-start-.1)/.8), t = clamp(scroll-last);
@@ -593,6 +594,7 @@ function measure() {
   // svh makes the stops stable while the phone's toolbar changes height.
   reel.style.height = 'calc(' + shots.length + ' * var(--step) + var(--screen))';
   const screen = stage.clientHeight;
+  inset = topbar.offsetHeight;
   step = (reel.offsetHeight-screen)/shots.length;
   stops.forEach((stop,i) => {stop.style.top = px(i*step)});
   const head = heading.offsetHeight - parseFloat(getComputedStyle(heading).paddingBottom);
@@ -705,7 +707,9 @@ modal.addEventListener('close', () => {
   paper.replaceChildren();
   sync();
 });
-$('.close',modal).addEventListener('click',()=>modal.close());
+function shut() { page.inert = false; modal.close() }
+$('.close',modal).addEventListener('click',shut);
+document.addEventListener('keydown',e=>{ if (e.key==='Escape' && modal.open) shut() });
 for (const figure of all('.apart,.book')) {
   function view(e) {
     const original = $('.art',figure);
@@ -717,7 +721,8 @@ for (const figure of all('.apart,.book')) {
     photo.width = original.naturalWidth; photo.height = original.naturalHeight;
     paper.replaceChildren(photo);
     $('.bar span',modal).textContent = $('figcaption',figure).firstChild.textContent;
-    modal.showModal();
+    modal.show();
+    page.inert = true;
     paper.scrollLeft = u * paper.scrollWidth - paper.clientWidth/2;
     paper.scrollTop = v * paper.scrollHeight - paper.clientHeight/2;
     sync();
@@ -725,10 +730,11 @@ for (const figure of all('.apart,.book')) {
   $('.enlarge',figure).addEventListener('click', view);
   $('.look',figure).addEventListener('click', view);
 }
-paper.addEventListener('click',e=>{ if (e.target.tagName==='IMG') modal.close() });
+paper.addEventListener('click',e=>{ if (e.target.tagName==='IMG') shut() });
 
 })();
 </script>
+<script src="../../assets/bar/bar.js?v=b59a3e39" defer></script>
 <script src="../../portfolio-analytics.js?v=c44cc6af" data-ga-id="G-C6H8Q9R5B5" data-clarity-id="xz6mz3a8cb" defer></script>
 </body>
 </html>

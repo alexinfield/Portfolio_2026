@@ -525,3 +525,18 @@ test("Desk Pen and Glass Tree ship as whole pages with local media, a way back a
   assert.doesNotMatch(tree,/I wanted a little Christmas tree/);
   for(const path of await files())assert.doesNotMatch(path,/personal\/media\/desk-pen-0[1-7]/,path);
 });
+
+test("every project page has the site's top bar with the same links, standalone pages too",async()=>{
+  const bar=html=>{const nav=/<nav\b[^>]*aria-label="Primary"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1];return nav&&[...nav.matchAll(/<(a|button)\b([^>]*)>([\s\S]*?)<\/\1>/g)].map(match=>[text(match[3]),/href="([^"]+)"/.exec(match[2])?.[1]??null]);};
+  const same=bar(await exported("projects/ping/index.html"));assert.equal(same.length,4);
+  const all=(await files()).filter(path=>/^projects\/[^/]+\/index\.html$/.test(path));assert.ok(all.length>=8);
+  for(const path of all){
+    const html=await exported(path);if(/http-equiv="refresh"/i.test(html))continue;
+    assert.deepEqual(bar(html),same,path);assert.match(html,/<header class="portfolio-header">/,path);assert.match(html,/id="unavailable-status"[^>]*role="tooltip"/,path);assert.match(html,/<main\b[^>]*id="main-content"[^>]*tabindex="-1"/,path);
+  }
+  for(const slug of ["desk-pen","glass-tree"]){
+    const html=await exported(`projects/${slug}/index.html`);
+    for(const name of ["bar.css","bar.js"]){assert.match(html,new RegExp(`assets/bar/${name.replace(".","\\.")}\\?v=[0-9a-f]{8}`));await access(new URL(`../gh-pages/assets/bar/${name}`,import.meta.url));}
+  }
+  assert.match(await exported("projects/desk-pen/index.html"),/inside-shot ink">(?:(?!<figure)[\s\S])*<\/figure>\s*<\/div>\s*<div class="head">/);
+});
