@@ -35,11 +35,11 @@ export const projectDefinitions = [
   },
   {
     title: "Hyphae Light",
-    coverAlt: "A branching light sculpture with small lights at its tips in blue light.",
+    coverAlt: "Hyphae Light, a branching pendant lamp, hanging in a misty forest.",
     slug: "hyphae",
-    cover: "/assets/home/media/673e50477b24902040693b05_15-hero.jpg",
-    coverWidth: 5760,
-    coverHeight: 3817,
+    cover: "/assets/home/media/hyphae-forest.jpg",
+    coverWidth: 1920,
+    coverHeight: 1079,
   },
   {
     title: "Folio",
