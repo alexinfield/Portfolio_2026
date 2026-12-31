@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { secureHtml } from './meta-security.mjs';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const blocked = /professional|_professional-preview|__portfolio(?:-storage)?\/|portfolio[-_]private[-_]canary|(?:"|')audience(?:"|')\s*:\s*(?:"|')private/i;
-const routes = ['index.html','etc/index.html','personal/index.html','info/index.html', ...['ping','molekule-go','luma','niche','hyphae','mode','pillar','furniture'].map(x=>`projects/${x}/index.html`),'play/index.html','404.html'];
+const routes = ['index.html','etc/index.html','personal/index.html','info/index.html', ...['ping','molekule-go','luma','niche','hyphae','mode','pillar','furniture','folio'].map(x=>`projects/${x}/index.html`),'play/index.html','practice/index.html','404.html'];
 // The approved unavailable navigation disclosure is UI, not a content record.
 // Only its exact label/message are masked; attributes and every other byte
 // still face the marker gate, including any URL added to the button.

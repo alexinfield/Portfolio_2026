@@ -34,6 +34,8 @@ const redirects = [
   { route: "/play", target: "/personal", relativeTarget: "../personal/" },
   { route: "/projects/pillar", target: "/projects/niche", relativeTarget: "../niche/" },
   { route: "/projects/furniture", target: "/projects/mode", relativeTarget: "../mode/" },
+  { route: "/practice", target: "/personal", relativeTarget: "../personal/" },
+  { route: "/projects/folio", target: "/projects/mode", relativeTarget: "../mode/" },
 ];
 
 const workerUrl = new URL(`../dist/server/index.js?export=${Date.now()}`, import.meta.url);
@@ -149,6 +151,7 @@ function staticHtml(html, route) {
     .replaceAll('"/assets/', `"${base}assets/`)
     .replaceAll('"/portfolio-runtime.js', `"${base}portfolio-runtime.js`)
     .replaceAll('"/tab-icon.png', `"${base}tab-icon.png`)
+    .replaceAll('"/apple-touch-icon.png', `"${base}apple-touch-icon.png`)
     .replace(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi, "")
     .replace(/<link rel="canonical" href="[^\"]*"\/>/gi, "");
 
