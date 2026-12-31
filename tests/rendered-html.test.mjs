@@ -302,10 +302,15 @@ test("share metadata resolves to retained covers and Folio everywhere displayed"
   assert.doesNotMatch(documentOnly(await exported("projects/mode/index.html")),/>Mode<|content="Mode"/);
 });
 
-test("favicon restores the earlier owner monogram bytes",async()=>{
- const data=await readFile(new URL("../public/favicon.png",import.meta.url));
- assert.equal(data.readUInt32BE(16),32);assert.equal(data.readUInt32BE(20),32);
- assert.equal(data.length,648);
+test("every page uses the one black square tab icon",async()=>{
+  const size=async name=>{const data=await readFile(new URL(`../gh-pages/${name}`,import.meta.url));return [data.readUInt32BE(16),data.readUInt32BE(20)];};
+  assert.deepEqual(await size("tab-icon.png"),[64,64]);assert.deepEqual(await size("favicon.png"),[32,32]);
+  for(const path of (await files()).filter(name=>name.endsWith(".html"))){
+    const html=await exported(path);if(/http-equiv="refresh"/i.test(html))continue;
+    const icons=[...documentOnly(html).matchAll(/<link\b[^>]*rel="[^"]*icon[^"]*"[^>]*href="([^"]+)"/g)].map(match=>match[1]);
+    assert.equal(icons.length,1,path);assert.match(icons[0],/^(?:\.\.?\/)*tab-icon\.png$|^\/tab-icon\.png$/,path);
+    assert.doesNotMatch(html,/favicon/,path);
+  }
 });
 
 test("analytics identity is preserved on content pages, with no duplicate tags",async()=>{

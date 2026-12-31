@@ -148,7 +148,7 @@ function staticHtml(html, route) {
     .replaceAll('import("/assets/', `import("${base}assets/`)
     .replaceAll('"/assets/', `"${base}assets/`)
     .replaceAll('"/portfolio-runtime.js', `"${base}portfolio-runtime.js`)
-    .replaceAll('"/favicon.png', `"${base}favicon.png`)
+    .replaceAll('"/tab-icon.png', `"${base}tab-icon.png`)
     .replace(/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*>/gi, "")
     .replace(/<link rel="canonical" href="[^\"]*"\/>/gi, "");
 

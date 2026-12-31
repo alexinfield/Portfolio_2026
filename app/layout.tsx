@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" data-theme="dark" style={{ colorScheme: "dark" }} suppressHydrationWarning>
       <head>
-        <link rel="icon" type="image/png" sizes="32x32" href={withBasePath("/favicon.png")} />
+        <link rel="icon" type="image/png" sizes="64x64" href={withBasePath("/tab-icon.png")} />
         <meta name="referrer" content="strict-origin-when-cross-origin" />
 
       </head>
