@@ -54,7 +54,7 @@ test("home has exactly the four approved name-only captions in order",async()=>{
   const html=documentOnly(await exported("index.html"));
   const captions=[...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map(match=>text(match[1]));
   assert.deepEqual(captions,["Molekule Go","Ping","Hyphae Light","Luma"]);
-  assert.equal((html.match(/>Personal work →<\/a>/g)||[]).length,1);
+  assert.equal((html.match(/>Practice →<\/a>/g)||[]).length,1);
   assert.match(html,/href="\.\/personal\/"/);
   assert.doesNotMatch(html,/mailto:/);
   assert.doesNotMatch(html,/I'm Alex|I&#x27;m Alex|ASCII|Grow a flower|portfolio-gallery/);
@@ -68,7 +68,7 @@ test("every real page has the same Compass nav, disabled Professional and landma
     const nav=/<nav\b[^>]*aria-label="Primary"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1];
     assert.ok(nav,path);
     const items=[...nav.matchAll(/<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(match=>text(match[2]));
-    assert.deepEqual(items,["Work","Personal","Professional","Info"],path);
+    assert.deepEqual(items,["Work","Practice","Professional","Info"],path);
     assert.match(nav,/<button\b(?=[^>]*data-unavailable-toggle="true")(?=[^>]*aria-disabled="true")(?=[^>]*data-slot="button")[^>]*>Professional<\/button>/);
     const unavailable=nav.match(/<button\b[^>]*>Professional<\/button>/)[0];
     assert.doesNotMatch(unavailable,/\sdisabled=""|\shref=/);
@@ -101,7 +101,8 @@ test("Info contains the exact approved text, artwork and one secondary Contact m
 test("Personal exports exactly the package order, owner titles and existing case links",async()=>{
   const html=documentOnly(await exported("personal/index.html"));
   const ids=[...html.matchAll(/data-personal-id="([^"]+)"/g)].map(match=>match[1]);
-  assert.equal(ids.length,15);
+  assert.equal(ids.length,16);
+  assert.deepEqual(ids.slice(0,2),["desk-pen","glass-tree"]);
   assert.deepEqual(ids,visibleItems.map(item=>item.id));
   assert.equal(ids.indexOf("p025-warp-paper-light-and-shadow-relief")+1,ids.indexOf("mycelium"));
   const headings=[...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map(match=>text(match[1]));
@@ -292,7 +293,7 @@ test("only public Compass exports are consumed and the tarball is pinned",async(
 });
 
 test("share metadata resolves to retained covers and Folio everywhere displayed",async()=>{
-  for(const [path,title] of [["index.html","Alex Infield"],["info/index.html","Info"],["personal/index.html","Personal"],...slugs.map((slug,index)=>[`projects/${slug}/index.html`,titles[index]])]){
+  for(const [path,title] of [["index.html","Alex Infield"],["info/index.html","Info"],["personal/index.html","Practice"],...slugs.map((slug,index)=>[`projects/${slug}/index.html`,titles[index]])]){
     const html=await exported(path);assert.ok(html.includes(`<title>${title}</title>`));assert.ok(html.includes(`property="og:title" content="${title}"`));assert.match(html,/name="twitter:card" content="summary_large_image"/);
     assert.ok(html.includes(`name="description" content="${title}"`));
     assert.doesNotMatch(html.match(/<meta[^>]+>/g).join(""),/—/);
@@ -314,7 +315,7 @@ test("analytics identity is preserved on content pages, with no duplicate tags",
 
 test("Personal frames carry reviewed positions and background-matched padding metadata",async()=>{
   for(const item of packageData.items){assert.match(item.framing.object_position,/^\d+% \d+%$/);assert.ok(["cover","pad"].includes(item.framing.fit));assert.ok(item.framing.background);}
-  assert.equal(packageData.items.find(item=>item.id==="desk-pen").framing.background,"#F8F8F8");
+  assert.equal(packageData.items.find(item=>item.id==="desk-pen").framing.fit,"cover");
   assert.equal(packageData.items.find(item=>item.id.includes("neighborhood")).framing.fit,"pad");
   const html=await exported("personal/index.html");assert.match(html,/property="og:image" content="https:\/\/alexinfield.com\/assets\/share\/mode/);
   const telefoni=html.match(/<video\b[^>]*data-original-source="[^"]*telefoni[^"]*"[^>]*>/)[0];assert.match(telefoni,/data-original-source="[^"]*p041-telefoni-01-audio\.mp4"/);assert.match(telefoni,/data-start-muted="true"/);assert.match(telefoni,/data-demand-only="true"/);assert.doesNotMatch(telefoni,/data-autoplay-video/);assert.match(telefoni,/preload="none"/);
@@ -324,7 +325,7 @@ test("approved 1.1.0 package and unchanged 1.0.0 rollback tarball are retained",
   const hash=async name=>createHash("sha256").update(await readFile(new URL(`../vendor/${name}`,import.meta.url))).digest("hex");
   assert.equal(await hash("alex-infield-compass-augmentation-1.1.0.tgz"),"dfb9a8e55fe4fcf476ca78bd9a296729bf55a3620df86515a562f2839f3a473c");
   assert.equal(await hash("alex-infield-compass-augmentation-1.0.0.tgz"),"58b382220404bfd2cc637110128899428a7bef936367f7d34999c4a50edc3151");
-  for(const item of packageData.items.filter(item=>item.id==="desk-pen"||item.id.includes("neighborhood")))assert.equal(item.framing.fill,"edge-extend");
+  for(const item of packageData.items.filter(item=>item.id.includes("neighborhood")))assert.equal(item.framing.fill,"edge-extend");
 });
 
 test("no export document prints a raw email address",async()=>{
@@ -416,9 +417,10 @@ test("every exported page references the runtime and analytics scripts by their 
       assert.equal(match[2],`?v=${match[1]==="runtime"?runtime:analytics}`,`${path}: ${match[0]}`);
       if(match[1]==="runtime")runtimeRefs++;
     }
+    if(/^projects\/(?:desk-pen|glass-tree)\//.test(path)){assert.ok(body.includes(`portfolio-analytics.js?v=${analytics}`),path);continue;}
     assert.match(body,new RegExp(`portfolio-runtime\\.js\\?v=${runtime}`),path);
   }
-  assert.ok(runtimeRefs>=html.length);
+  assert.ok(runtimeRefs>=html.length-2);
 });
 
 // PR #14 ships with no blurred loading placeholders (Alex, Nov 2: "ship #14 first, blur
@@ -506,4 +508,20 @@ test("framed media carry Extend fields: none missing, none on Video 2018 or tran
   const css=await exported("assets/eb/extend.css");
   assert.match(css,/eb-drift 9s/);assert.match(css,/opacity \.5s/);assert.match(css,/prefers-reduced-motion: no-preference/);
   assert.doesNotMatch(css+await exported("assets/eb/extend.js"),/radial-gradient|draft-review|slow/i);
+});
+
+test("Desk Pen and Glass Tree ship as whole pages with local media, a way back and no draft marks",async()=>{
+  const sitemap=await exported("sitemap.xml");
+  for(const [slug,title] of [["desk-pen","Desk Pen"],["glass-tree","Glass Tree"]]){
+    const path=`projects/${slug}/index.html`,html=await exported(path);
+    assert.ok(html.includes(`<title>${title}</title>`));assert.match(html,/href="\.\.\/\.\.\/personal\/">Practice</);assert.match(html,/portfolio-analytics\.js/);
+    assert.doesNotMatch(html,/draft|noindex|data:(?:font|video)/i);
+    assert.ok(sitemap.includes(`https://alexinfield.com/projects/${slug}/</loc>`));
+    for(const [,url] of html.matchAll(/\s(?:src|poster|data-src|data-tall|data-tall-poster)="([^"]+)"/g))await access(new URL(`../gh-pages/projects/${slug}/${url.split("?")[0]}`,import.meta.url));
+    assert.match(await exported("personal/index.html"),new RegExp(`href="\\.\\./projects/${slug}/\\?from=personal"`));
+  }
+  const tree=await exported("projects/glass-tree/index.html"),count=JSON.parse(tree.match(/id="sequence">([^<]+)</)[1]).count;
+  for(let i=0;i<count;i++)await access(new URL(`../gh-pages/projects/glass-tree/frames/${String(i).padStart(3,"0")}.webp`,import.meta.url));
+  assert.doesNotMatch(tree,/I wanted a little Christmas tree/);
+  for(const path of await files())assert.doesNotMatch(path,/personal\/media\/desk-pen-0[1-7]/,path);
 });

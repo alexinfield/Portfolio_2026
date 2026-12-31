@@ -27,6 +27,8 @@ const routes = [
   "/info",
   ...projectSlugs.map((slug) => `/projects/${slug}`),
 ];
+// Self-contained pages kept whole in public/projects/; only the sitemap needs their addresses.
+const standalone = ["/projects/desk-pen", "/projects/glass-tree"];
 const redirects = [
   { route: "/etc", target: "/personal", relativeTarget: "../personal/" },
   { route: "/play", target: "/personal", relativeTarget: "../personal/" },
@@ -268,7 +270,7 @@ await writeFile(join(output, "404.html"), missingHtml);
 // destination and explanatory copy change; no second handmade UI system.
 for (const { route, target, relativeTarget } of redirects) {
   const path = join(output, route.slice(1), "index.html");
-  const label = target === "/personal" || target === "/etc" ? "Personal" : target.endsWith("mode") ? "Folio" : "Niche";
+  const label = target === "/personal" || target === "/etc" ? "Practice" : target.endsWith("mode") ? "Folio" : "Niche";
   const html = missingHtml
     .replaceAll("Page not found", "Page moved")
     .replace(">404</p>", `>Continue to ${label}.</p>`)
@@ -284,7 +286,7 @@ await writeFile(join(output, ".nojekyll"), "");
 await writeFile(join(root, "dist/extend-blur.json"), JSON.stringify(extendReport, null, 1));
 if (!basePath) await writeFile(
   join(output, "sitemap.xml"),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${routes
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...routes, ...standalone]
     .map((route) => `  <url><loc>${siteOrigin}${route === "/" ? "/" : route + "/"}</loc></url>`)
     .join("\n")}\n</urlset>\n`,
 );

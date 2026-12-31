@@ -7,7 +7,6 @@ export const PERSONAL_GUTTER=20;
 export const PERSONAL_GALLERY_ASPECTS:Record<string,number>={
   "server-rack":4/3,
   stool:1,
-  "desk-pen":9/16,
   "p025-warp-paper-light-and-shadow-relief":1,
   mycelium:3/4,
   "reusable-wall-hooks":16/9,

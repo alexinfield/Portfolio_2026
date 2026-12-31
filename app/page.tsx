@@ -14,6 +14,6 @@ export default function Home() {
             fetchPriority={index === 0 ? "high" : "auto"} decoding={index === 0 ? "sync" : "async"} />
         </ProjectCard></article>)}
     </div>
-    <div className="portfolio-personal-link"><Button asChild variant="secondary" data-plain=""><a href="./personal/">Personal work →</a></Button></div>
+    <div className="portfolio-personal-link"><Button asChild variant="secondary" data-plain=""><a href="./personal/">Practice →</a></Button></div>
   </SiteShell>;
 }
