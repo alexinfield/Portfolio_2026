@@ -2,6 +2,9 @@ import type {CSSProperties} from "react";
 import type {PersonalProject} from "./personal-media";
 
 export const PERSONAL_GUTTER=20;
+export const CAPTION_HEIGHT=44;
+// The line under the picture (20) and the row with the name, count and arrows (36).
+export const SLIDESHOW_HEIGHT=56;
 // Owner chose hand-set gallery frames. Tweak each gallery here; slide framing
 // still preserves padded media and the ratio stays fixed while swiping.
 export const PERSONAL_GALLERY_ASPECTS:Record<string,number>={
@@ -22,6 +25,7 @@ export function personalAspect(project:PersonalProject){
   if(project.link)return project.cover.width/project.cover.height;
   return PERSONAL_GALLERY_ASPECTS[project.id]??project.cover.width/project.cover.height;
 }
+export function isSlideshow(project:PersonalProject){return !project.link&&project.gallery.length>1;}
 type Item={id:string;aspect:number;caption:number};
 type Cell={column:number;media:number;pixels:number};
 export function masonry(items:Item[]){

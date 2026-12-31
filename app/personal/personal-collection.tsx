@@ -4,7 +4,7 @@ import { Button, Card, Select, SelectTrigger, SelectValue, SelectContent, Select
 import { type PersonalProject } from "@/lib/personal-media";
 import ProjectCard from "../project-card";
 import PersonalGallery, { PersonalImage } from "./personal-gallery";
-import {personalAspect,masonry} from "@/lib/personal-layout";
+import {personalAspect,masonry,isSlideshow,CAPTION_HEIGHT,SLIDESHOW_HEIGHT} from "@/lib/personal-layout";
 
 const subscribe = () => () => {};
 // The approved filter data and AND logic stay available behind one UI flag.
@@ -19,12 +19,11 @@ export default function PersonalCollection({ projects }: {projects: PersonalProj
   const count = projects.filter(matches).length;
   const reset = () => {setYear("all"); setCategory("all");};
   const shown=projects.filter(matches);
-  const entries=shown.map(item=>({id:item.id,aspect:personalAspect(item),}));
-  const ordered=entries.map(e=>({id:e.id,aspect:e.aspect,caption:44}));
-  const layout=masonry(ordered);
+  const entries=shown.map(item=>({id:item.id,aspect:personalAspect(item),caption:isSlideshow(item)?SLIDESHOW_HEIGHT:CAPTION_HEIGHT}));
+  const layout=masonry(entries);
   const renderProject = (item: PersonalProject, index: number) => {
     const entry=entries[index],aspect=entry.aspect;
-    return <article className="portfolio-project masonry-card" id={item.id} data-personal-id={item.id} data-frame-aspect={aspect}
+    return <article className="portfolio-project masonry-card" id={item.id} data-personal-id={item.id} data-frame-aspect={aspect} data-slideshow={isSlideshow(item)||undefined}
     style={{...layout.cells.get(item.id),"--personal-aspect":aspect} as CSSProperties} data-year={item.year ?? undefined} data-category={item.category ?? undefined} key={item.id}>
     {item.link ? <ProjectCard href={`..${item.link}/`} title={item.title} collection="personal"><PersonalImage media={item.cover} eager={index<2} priority={index===0} retry={false} framing={item.framing} aspect={aspect} /></ProjectCard>
       : <Card className="portfolio-personal-card"><PersonalGallery media={item.gallery.length ? item.gallery : [item.cover]} title={item.title} visible framing={item.framing} aspect={aspect} id={item.id} /></Card>}

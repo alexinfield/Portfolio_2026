@@ -540,3 +540,18 @@ test("every project page has the site's top bar with the same links, standalone 
   }
   assert.match(await exported("projects/desk-pen/index.html"),/inside-shot ink">(?:(?!<figure)[\s\S])*<\/figure>\s*<\/div>\s*<div class="head">/);
 });
+
+test("every Practice slideshow has the line, count and arrows, and single pictures have none",async()=>{
+  const html=documentOnly(await exported("personal/index.html"));
+  const cards=html.split(/(?=<article\b)/).slice(1);
+  for(const item of visibleItems){
+    const card=cards.find(part=>part.includes(`data-personal-id="${item.id}"`)),many=!item.link&&item.gallery.length>1;
+    assert.equal(/<article\b[^>]*data-slideshow="true"/.test(card),many,item.id);
+    assert.equal((card.match(/class="slideshow-line"/g)||[]).length,many?1:0,item.id);
+    if(!many)continue;
+    assert.equal((/class="slideshow-rail">(.*?)<\/span>/.exec(card)[1].match(/<i>/g)||[]).length,item.gallery.length,item.id);
+    assert.match(text(card),new RegExp(`1 / ${item.gallery.length}`),item.id);
+    assert.match(card,/aria-label="Previous image for /);assert.match(card,/aria-label="Next image for /);
+    assert.doesNotMatch(card,/ac-carousel-dots/);
+  }
+});
