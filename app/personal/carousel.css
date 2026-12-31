@@ -12,14 +12,6 @@
 .personal-masonry .compass-personal-gallery [data-slot="carousel-slide"] > .portfolio-image,
 .compass-personal-gallery [data-slot="carousel-slide"] > .personal-video {width:100%;height:100%;aspect-ratio:auto}
 .compass-personal-gallery .portfolio-image img,.compass-personal-gallery .personal-video video {width:100%;height:100%}
-.compass-personal-gallery .personal-carousel-controls {position:absolute;left:var(--inline);right:var(--inline);bottom:var(--inline);z-index:5;justify-content:space-between;pointer-events:none}
-.compass-personal-gallery .personal-carousel-controls > :not(button) {pointer-events:auto;background:var(--canvas);border-radius:var(--radius)}
-.compass-personal-gallery .ac-carousel-dots {margin:0 auto}
-/* Compass's original 12 px dot pitch and 44 px extended hit area. */
-.compass-personal-gallery .ac-carousel-dots [data-slot="button"] {width:12px;height:12px;min-width:12px;min-height:12px;padding:0;border-radius:50%}
-.compass-personal-gallery .personal-carousel-controls > button {opacity:0;pointer-events:none;transition:opacity .12s}
-.compass-personal-gallery:is(:hover,:focus-within) .personal-carousel-controls > button {opacity:1;pointer-events:auto}
-.compass-personal-gallery:has(.ac-carousel-viewport:not([data-enhanced])) .personal-carousel-controls {visibility:hidden}
 @media (min-width:768px) {
  .personal-masonry {height:max(calc(var(--m2-h0-media) * ((100cqw - 20px) / 2) + var(--m2-h0-pixels) * 1px),calc(var(--m2-h1-media) * ((100cqw - 20px) / 2) + var(--m2-h1-pixels) * 1px))}
  .personal-masonry > .masonry-card {position:absolute;width:calc((100% - 20px) / 2);left:calc(var(--m2-column) * ((100% + 20px) / 2));top:calc(var(--m2-media) * ((100cqw - 20px) / 2) + var(--m2-pixels) * 1px);margin:0}
@@ -28,19 +20,57 @@
  .personal-masonry {height:max(calc(var(--m3-h0-media) * ((100cqw - 40px) / 3) + var(--m3-h0-pixels) * 1px),calc(var(--m3-h1-media) * ((100cqw - 40px) / 3) + var(--m3-h1-pixels) * 1px),calc(var(--m3-h2-media) * ((100cqw - 40px) / 3) + var(--m3-h2-pixels) * 1px))}
  .personal-masonry > .masonry-card {position:absolute;width:calc((100% - 40px) / 3);left:calc(var(--m3-column) * ((100% + 20px) / 3));top:calc(var(--m3-media) * ((100cqw - 40px) / 3) + var(--m3-pixels) * 1px);margin:0}
 }
-@media (hover:none) {.compass-personal-gallery .personal-carousel-controls > button {opacity:1;pointer-events:auto}}
 @media (scripting:none) {
- .compass-personal-gallery .personal-carousel-controls {display:none!important}
  .compass-personal-gallery .personal-video .media-controls,.compass-personal-gallery .native-film-start {display:none!important}
 }
-@media (prefers-reduced-motion:reduce) {.compass-personal-gallery .personal-carousel-controls {transition:none}}
 
 .personal-masonry > .masonry-card {container-type:inline-size}
 .personal-masonry .portfolio-gallery-boundary {height:calc(100cqw / var(--personal-aspect));flex:none;overflow:clip}
 .personal-masonry .portfolio-gallery-boundary > .compass-personal-gallery {height:100%}
 
-.compass-personal-gallery .personal-carousel-controls {height:44px;align-items:center}
-.personal-carousel-pagination {display:flex;align-items:center;justify-content:center;gap:8px;padding:4px 8px;width:160px;flex-shrink:0;height:44px;min-height:44px}
-.personal-carousel-position {font-size:12px;line-height:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.personal-carousel-dot-space {display:flex;align-items:center;justify-content:center;flex:0 0 96px;width:96px;height:44px;overflow:clip}
-.personal-carousel-position {flex:0 0 32px;width:32px;text-align:center}
+/* Slideshows: the picture, a line that follows it, then the name, count and arrows. */
+.masonry-card[data-slideshow] {--line:20px}
+.masonry-card[data-slideshow] .portfolio-personal-card {overflow:visible}
+.masonry-card[data-slideshow] .portfolio-gallery-boundary {height:calc(100cqw / var(--personal-aspect) + var(--line) + 36px);aspect-ratio:auto;overflow:visible}
+.masonry-card[data-slideshow] .compass-personal-gallery {aspect-ratio:auto}
+.masonry-card[data-slideshow] .ac-carousel {gap:0}
+.masonry-card[data-slideshow] .portfolio-card-label {display:block;position:relative;height:36px;min-height:36px;margin-top:-36px;padding-right:120px;line-height:36px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.slideshow-stage {position:absolute;inset:0 0 auto;z-index:5;aspect-ratio:var(--personal-aspect);border-radius:var(--radius);overflow:hidden;pointer-events:none}
+.ac-carousel:focus-visible > .slideshow-stage {outline:var(--focus-width) solid var(--focus);outline-offset:3px}
+.compass-personal-gallery .ac-carousel-viewport[data-held] > .ac-carousel-track {transform:translateX(var(--slideshow-at))!important}
+.slideshow-puck {position:absolute;left:0;top:0;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff;color:var(--text);display:grid;place-items:center;opacity:0;scale:.8;transition:opacity .14s ease-out,scale .14s ease-out;box-shadow:0 2px 12px #00000038}
+.slideshow-puck.on {opacity:1;scale:1}
+.slideshow-puck.on.press {scale:.88}
+.slideshow-puck svg {width:22px;height:22px;transition:rotate .18s cubic-bezier(.2,.7,.2,1)}
+.slideshow-puck.back svg {rotate:-180deg}
+.slideshow-line {position:relative;flex:none;height:var(--line);touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.slideshow-line::before {content:"";position:absolute;inset:-8px 0;z-index:6}
+.slideshow-rail,.slideshow-now {position:absolute;top:50%;height:3px;margin-top:-1.5px;border-radius:3px;transition:height .14s ease-out,margin .14s ease-out}
+.slideshow-rail {left:0;right:0;display:flex;gap:4px}
+.slideshow-rail i {flex:1;border-radius:3px;background:#D0D0D0}
+.slideshow-now {left:0;background:var(--text)}
+.slideshow-now.quick {transition:transform .12s ease-out,height .14s ease-out,margin .14s ease-out}
+.slideshow-line.live :is(.slideshow-rail,.slideshow-now) {height:7px;margin-top:-3.5px}
+.ac-carousel-controls.slideshow-steps {align-self:flex-end;flex:none;gap:0;height:36px;min-height:36px;margin-right:-12px;color:var(--secondary)}
+.portfolio-root .slideshow-steps > button {width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:var(--radius);background:transparent;color:inherit;cursor:pointer;box-shadow:none;transition:color .12s,background .12s}
+.portfolio-root .slideshow-steps > button svg {width:20px;height:20px}
+.portfolio-root .slideshow-steps > button:focus-visible {outline-offset:-2px}
+.personal-carousel-position {min-width:36px;text-align:center;font-size:14px;line-height:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (any-hover:hover) and (any-pointer:fine) {
+ .masonry-card[data-slideshow] .ac-carousel-viewport[data-enhanced] {cursor:none}
+ .masonry-card[data-slideshow] .ac-carousel-viewport :is(button,a) {cursor:pointer}
+}
+@media (hover:hover) {
+ .masonry-card[data-slideshow]:hover .slideshow-steps {color:var(--text)}
+ .portfolio-root .slideshow-steps > button:hover {background:var(--raised)}
+}
+/* A phone has no arrow buttons: swipe, or tap a side of the picture. */
+@media (max-width:767px) and (hover:none) {
+ .masonry-card[data-slideshow] {--line:24px}
+ .masonry-card[data-slideshow] .portfolio-card-label {padding-right:56px}
+ .ac-carousel-controls.slideshow-steps {margin-right:0}
+ .portfolio-root .slideshow-steps > button {display:none}
+ .personal-carousel-position {min-width:0;text-align:right}
+}
+@media (scripting:none) {.slideshow-stage,.slideshow-line > *,.ac-carousel-controls.slideshow-steps {display:none}}
+@media (prefers-reduced-motion:reduce) {.slideshow-puck,.slideshow-puck svg,.slideshow-line > *,.portfolio-root .slideshow-steps > button {transition:none!important}}

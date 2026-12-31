@@ -3,8 +3,9 @@ import { memo, useCallback, useEffect, useRef, useState } from "react";
 import { createRoot, hydrateRoot, type Root } from "react-dom/client";
 import { flushSync } from "react-dom";
 
-import { Button, Carousel, CarouselContent, CarouselSlide, CarouselControls, CarouselPrevious, CarouselNext, CarouselDots, useCarousel } from "../compass";
+import { Button, Carousel, CarouselContent, CarouselSlide } from "../compass";
 import DeferredVideo from "../deferred-video";
+import Slideshow from "./slideshow";
 import { personalAsset, personalMediaStyle, type PersonalMedia, type PersonalFraming } from "@/lib/personal-media";
 
 export function PersonalImage({media, eager=false, priority=false, retry=true, framing, aspect=4/3, sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 33vw"}: {media: PersonalMedia; eager?: boolean; priority?: boolean; retry?: boolean; framing?: PersonalFraming; aspect?:number; sizes?: string}) {
@@ -75,13 +76,10 @@ function DeferredGallery(props:GalleryProps) {
 }
 export default memo(DeferredGallery,(a,b)=>a.id===b.id&&a.title===b.title&&a.visible===b.visible&&a.framing===b.framing&&a.aspect===b.aspect&&a.media.length===b.media.length&&a.media.every((item,index)=>item===b.media[index]));
 
-function GalleryPosition(){
-  const {index,count}=useCarousel();
-  return <span className="personal-carousel-position" aria-hidden="true">{index+1} / {count}</span>;
-}
-// Compass owns gestures, focus, pagination and the native scroll fallback.
+// Compass owns gestures, focus and the native scroll fallback. Once a gallery is
+// in use, all its pictures load, since the line can jump to any of them.
 function Gallery({media,title,visible,framing,aspect,id}:GalleryProps) {
-  const [onscreen,setOnscreen]=useState(false);const host=useRef<HTMLDivElement>(null);
+  const [onscreen,setOnscreen]=useState(false);const [used,setUsed]=useState(false);const host=useRef<HTMLDivElement>(null);
   useEffect(()=>{
     const root=host.current;if(!root)return;
     const frame=root.querySelector<HTMLElement>(".ac-carousel-viewport");
@@ -90,15 +88,15 @@ function Gallery({media,title,visible,framing,aspect,id}:GalleryProps) {
     const mutation=new MutationObserver(focus);if(frame)mutation.observe(frame,{attributes:true,attributeFilter:["data-enhanced"]});
     return()=>{intersection.disconnect();mutation.disconnect();};
   },[]);
-  return <div ref={host} className="portfolio-gallery compass-personal-gallery" data-media-reveal>
+  return <div ref={host} className="portfolio-gallery compass-personal-gallery" data-media-reveal onPointerEnter={()=>setUsed(true)} onFocus={()=>setUsed(true)}>
     <Carousel label={`${title} images`} gap={0} aspectRatio={aspect} tabIndex={-1}>
       <CarouselContent tabIndex={0} aria-label={`${title} images`}>
         {media.map((item,index)=><CarouselSlide key={item.id} style={{background:(item.framing??framing).background}}>
           {({active,near,inView,enhanced:mounted})=>item.kind==="video"?<DeferredVideo className="personal-video" source={personalAsset(item.src)} poster={item.poster?personalAsset(item.poster.src):undefined}
-            label={item.alt} width={item.width} height={item.height} active={visible&&onscreen&&inView&&active} controls={!mounted} nativeFallback loop longFilm={(item.duration_seconds??0)>=60} durationSeconds={item.duration_seconds} mediaStyle={personalMediaStyle(item,item.framing??framing,aspect)} frameBackground={(item.framing??framing).background} edgeFill={(item.framing??framing).fill==="edge-extend"} startMuted={item.has_audio===true}/>:<PersonalImage media={item} framing={item.framing??framing} aspect={aspect} eager={(index===0&&["stool","desk-pen"].includes(id))||(near&&onscreen&&mounted)} />}
+            label={item.alt} width={item.width} height={item.height} active={visible&&onscreen&&inView&&active} controls={!mounted} nativeFallback loop longFilm={(item.duration_seconds??0)>=60} durationSeconds={item.duration_seconds} mediaStyle={personalMediaStyle(item,item.framing??framing,aspect)} frameBackground={(item.framing??framing).background} edgeFill={(item.framing??framing).fill==="edge-extend"} startMuted={item.has_audio===true}/>:<PersonalImage media={item} framing={item.framing??framing} aspect={aspect} eager={(index===0&&["stool","desk-pen"].includes(id))||((near||used)&&onscreen&&mounted)} />}
         </CarouselSlide>)}
       </CarouselContent>
-      {media.length>1&&<CarouselControls className="personal-carousel-controls"><CarouselPrevious aria-label={`Previous image for ${title}`}/><div className="personal-carousel-pagination"><div className="personal-carousel-dot-space">{onscreen&&<CarouselDots inert aria-hidden="true"/>}</div><GalleryPosition/></div><CarouselNext aria-label={`Next image for ${title}`}/></CarouselControls>}
+      {media.length>1&&<Slideshow title={title} total={media.length}/>}
     </Carousel>
   </div>;
 }
