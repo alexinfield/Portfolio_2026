@@ -1,0 +1,27 @@
+/* The site's top bar for standalone pages. Same look as app/live-header.tsx; the pages bring the color tokens and the font. */
+:root{--bar:calc(60px + env(safe-area-inset-top,0px));--v:calc((100vh - var(--bar))/100);--vd:var(--v)}
+@supports(height:100svh){:root{--v:calc((100svh - var(--bar))/100);--vd:calc((100dvh - var(--bar))/100)}}
+html{scroll-padding-top:var(--bar)}
+html body{padding-top:var(--bar)}
+.portfolio-header{font-size:1rem;position:fixed;inset:0 0 auto;z-index:100;height:var(--bar);padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-padding-inline:6px;background:#000000d9;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);color:var(--text)}
+html[data-theme=light] .portfolio-header{background:#fffc}
+.portfolio-header-content{display:flex;align-items:center;gap:8px;width:100%;min-width:max-content;padding:8px 20px;font:500 .875rem/1.3125rem var(--font),-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.portfolio-nav{display:flex;align-items:center;gap:8px;margin-left:auto}
+.portfolio-header :is(a,button){display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;box-sizing:border-box;min-width:44px;min-height:44px;margin:0;padding:4px 12px;border:1px solid transparent;border-radius:5px;background:none;color:var(--text);font:inherit;text-decoration:none;white-space:nowrap;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.portfolio-header button{color:var(--secondary);cursor:default}
+.portfolio-header a:is(:hover,:active){background:var(--soft);opacity:1}
+.portfolio-header button:active{opacity:1}
+.portfolio-header :focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.portfolio-unavailable-message{position:fixed;z-index:101;top:calc(var(--bar) + 8px);right:18px;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 20px);padding:10px 12px;border-radius:5px;background:var(--surface);color:var(--text);font:400 .875rem/1.5 var(--font),-apple-system,BlinkMacSystemFont,system-ui,sans-serif;box-shadow:0 4px 16px #0003}
+.portfolio-unavailable-message[hidden]{display:none}
+.portfolio-unavailable-message svg{flex-shrink:0;width:16px;height:16px}
+.portfolio-skip-link.portfolio-skip-link{position:fixed;z-index:102;top:8px;left:8px;padding:10px 12px;border-radius:5px;background:var(--surface);color:var(--text);font:500 .875rem/1.5 var(--font),system-ui,sans-serif;text-decoration:none}
+.portfolio-skip-link:not(:focus){clip-path:inset(50%);pointer-events:none}
+#main-content:focus{outline:none}
+@media(max-width:767px){
+ .portfolio-header-content{gap:4px;padding-inline:10px;font-size:.75rem;line-height:1.125rem}
+ .portfolio-nav{gap:4px}
+ .portfolio-header :is(a,button){padding-inline:6px}
+ .portfolio-header .portfolio-wordmark{padding-inline:4px}
+}
+@media print{.portfolio-header{position:static}html body{padding-top:0}}

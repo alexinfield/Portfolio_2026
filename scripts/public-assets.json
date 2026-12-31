@@ -2423,7 +2423,7 @@
     "projects/desk-pen/cap.webp": "278760d62ba196a40c43389a7bdc9c43572686e9de16a2e411aab0bbaff5fd03",
     "projects/desk-pen/cut.mp4": "139cd07dd65de7fad83436d29c46b83c15b380402a7cfe4a8292cb157b7ca7e4",
     "projects/desk-pen/cut.webp": "d0f2a197e1903201e247a20babbe2523f8539a9d0336d737f7f292b24b7b180d",
-    "projects/desk-pen/index.html": "3c67e43c82837cb05e91621e7d1b24e17e6d5a4797d1bf0dc213bf70803ec037",
+    "projects/desk-pen/index.html": "4feedfcfd447a5f9500535000eb6057cb46853818859b8de042163875e1d3fb0",
     "projects/desk-pen/inside.mp4": "00ad0fee2097c1515fc5b1ed31bf7e95a0579ef480b6196522746b920c6171d8",
     "projects/desk-pen/inside.webp": "88fce8a80c325fd58865f2eac6d8e30c3d1541e9a3ef5296a59cdf1f20944d8e",
     "projects/desk-pen/materials-tall.mp4": "e718534413eb1de814b469fe19d334e85993d6c88e24724a79cda4519d7a896b",
@@ -2535,8 +2535,10 @@
     "projects/glass-tree/frames/094.webp": "a41b57ac175c0f67c17e99a90c892dbebc94e1e4b9be648c2fc3603b2882f376",
     "projects/glass-tree/frames/095.webp": "d0f9941f8c1c7747b5ce8b6a3890a9f46bdef0880afa3de6fd7f6b56eb92022e",
     "projects/glass-tree/frames/096.webp": "69aceadddc34573823dbf260639f55230bd42e0eec67d669c69467e4e08e49f9",
-    "projects/glass-tree/index.html": "7c469ac62e20d13f6acad0aea41fd6c65206c9adca75e6dc90716cfa29bc2c9c",
+    "projects/glass-tree/index.html": "eeb1520c2dd5be7d34a8bcca9a94f19bb5aabf7a7020debdbe9cc19d02411a3a",
     "projects/glass-tree/poster.webp": "69aceadddc34573823dbf260639f55230bd42e0eec67d669c69467e4e08e49f9",
-    "projects/glass-tree/walnut.webp": "0e1d56ad812b4f7f92a3b4264c99ea7c4367ea803ad50d5ff29e400868ba0e88"
+    "projects/glass-tree/walnut.webp": "0e1d56ad812b4f7f92a3b4264c99ea7c4367ea803ad50d5ff29e400868ba0e88",
+    "assets/bar/bar.css": "179a28de939f22d3e2641bada8c3648a0977f69c2f3b56674db439f5d35f537f",
+    "assets/bar/bar.js": "b59a3e393f1cf643b3ac7aa1c66de6dbd8637ae25787b69d9e857d2d3ed26973"
   }
 }
