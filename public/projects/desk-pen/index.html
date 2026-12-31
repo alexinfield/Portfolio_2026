@@ -466,8 +466,9 @@ const input = $('#split'), wipe = $('.wipe'), modal = $('dialog'), paper = $('.p
 const clamp = (v, low = 0, high = 1) => Math.min(high, Math.max(low, v));
 const digits = n => String(n).padStart(2,'0');
 const px = n => n.toFixed(3) + 'px';
+let spot = 0, wide = 0, goal = null, resting, spin = null, turned = 0, still = 0;
 let step = 1, inset = 0, current = -1, painted = [], ticking = false, open = 0;
-let target, zoom, drag, moved;
+let target, zoom, drag, moved, down;
 const scale = 2.2;
 eligible = film => !modal.open && painted.some(i => shots[i].contains(film));
 function updateMotion() {
@@ -497,8 +498,10 @@ function exitZoom() {
 }
 function closer(art,cx,cy) {
   if (zoom) return exitZoom();
+  art.style.transition = 'none';
   const box = art.parentElement.getBoundingClientRect();
   const r = art.getBoundingClientRect();
+  art.style.transition = '';
   zoom = {art,box,w:r.width,h:r.height,left:r.left-box.left,top:r.top-box.top,
           x:box.width/2 - (cx-r.left)*scale, y:box.height/2 - (cy-r.top)*scale};
   track.classList.add('zoom');
@@ -557,6 +560,9 @@ function unfold(t) {
 function show(force = false) {
   ticking = false;
   const scroll = (inset - reel.getBoundingClientRect().top) / step;
+  if (document.documentElement.clientWidth === wide) spot = scroll;
+  if (scroll>shots.length+.02) still = null;
+  else if (Math.abs(scroll-Math.round(scroll))<.004) still = Math.round(scroll);
   const value = clamp(scroll,0,last), next = Math.round(value);
   const start = Math.floor(value);
   let progress = clamp((value-start-.1)/.8), t = clamp(scroll-last);
@@ -583,15 +589,19 @@ function show(force = false) {
   }
   if (layers.length>1) shots[start+1].style.setProperty('--cut', (107-progress*114)+'%');
 }
-reel.classList.add('reel');
-const stops = shots.map(() => {
+// Every stop has its place before snapping starts, or the browser may open on the last one.
+reel.style.height = 'calc(' + shots.length + ' * var(--step) + var(--screen))';
+const stops = shots.map((_,i) => {
   const stop = document.createElement('div');
   stop.className = 'stop';
+  stop.style.top = 'calc(' + i + ' * var(--step))';
   stop.setAttribute('aria-hidden','true');
   reel.append(stop);
   return stop;
 });
+reel.classList.add('reel');
 function measure() {
+  const keep = spot, before = step;
   // svh makes the stops stable while the phone's toolbar changes height.
   reel.style.height = 'calc(' + shots.length + ' * var(--step) + var(--screen))';
   const screen = stage.clientHeight;
@@ -605,13 +615,67 @@ function measure() {
   target = {screen,width:stage.clientWidth,head,x:r.left,w:r.width,y:r.top-origin.top,divider,
             bottom:r.bottom-origin.top,gutter:origin.left};
   exitZoom();
+  // A turned phone changes the length of every step. Stay on the same screen.
+  if (wide && Math.abs(step-before)>1 && keep>.02)
+    window.scrollTo({top:(keep<shots.length ? Math.round(keep) : keep)*step,behavior:'instant'});
+  wide = document.documentElement.clientWidth;
   show(true);
+}
+const snap = document.documentElement.style;
+const where = () => (inset-reel.getBoundingClientRect().top)/step;
+let again = false;
+function release() { clearTimeout(resting); goal = null; again = false; snap.scrollSnapType = '' }
+function arrive() {
+  // Something else can cut a move short. Finish it once, then let go.
+  if (goal!==null && !again && Math.abs(where()-goal)>.02) { again = true; run() }
+  else release();
+}
+function rest() { clearTimeout(resting); resting = setTimeout(arrive,260) }
+function run() {
+  snap.scrollSnapType = 'none';
+  rest();
+  window.scrollTo({top:goal*step,behavior:reduced.matches ? 'instant' : 'smooth'});
 }
 function go(index) {
   exitZoom();
-  window.scrollTo({top:clamp(index,0,shots.length)*step,behavior:reduced.matches ? 'instant' : 'smooth'});
+  goal = clamp(index,0,shots.length);
+  again = false;
+  run();
 }
-$('.next').addEventListener('click', () => go(current+1));
+// Quick presses add up instead of getting lost while the page is still moving.
+const from = () => goal ?? current;
+$('.next').addEventListener('click', () => go(from()+1));
+// One notch of a mouse wheel is shorter than half a screen, so Chrome slides back.
+// Give each notch one screen. A trackpad starts small and keeps the browser's own
+// snapping; only a light swipe that would slide back is finished here.
+function land() {
+  const {start,way,sum} = spin;
+  spin = null;
+  if (start!==null && goal===null && sum>=30 && Math.abs(where()-start)<.5) go(start+way);
+}
+window.addEventListener('wheel', e => {
+  if (e.ctrlKey || modal.open || Math.abs(e.deltaX)>=Math.abs(e.deltaY)) return;
+  const way = Math.sign(e.deltaY), size = Math.abs(e.deltaY) * [1,16,window.innerHeight][e.deltaMode];
+  const gap = e.timeStamp-turned, fresh = gap>200 || spin?.way===-way;
+  turned = e.timeStamp;
+  if (fresh || !spin) {
+    clearTimeout(spin?.timer);
+    const at = goal ?? still, to = at+way;
+    const start = at!==null && to>=0 && to<=shots.length ? at : null;
+    spin = {way,sum:0,start:fresh ? start : null,notch:fresh && start!==null && size>=50,last:-1e4};
+  }
+  if (spin.notch) {
+    const to = (goal ?? still ?? spin.start)+way;
+    if (to>=0 && to<=shots.length) {
+      e.preventDefault();
+      if (e.timeStamp-spin.last>250 && (!spin.sum || gap>100)) { spin.last = e.timeStamp; go(to) }
+    }
+  }
+  spin.sum += size;
+  clearTimeout(spin.timer);
+  spin.timer = setTimeout(land,spin.notch ? 200 : 80);
+}, {passive:false});
+window.addEventListener('touchstart', release, {passive:true});
 fit.addEventListener('click', () => {
   if (zoom) return exitZoom();
   const full = stage.classList.toggle('interlude');
@@ -619,6 +683,7 @@ fit.addEventListener('click', () => {
 });
 track.addEventListener('pointerdown', e => {
   moved = false;
+  down = {x:e.clientX,y:e.clientY};
   if (!zoom || !e.isPrimary) return;
   drag = {x:zoom.x,y:zoom.y,left:e.clientX,top:e.clientY};
   track.setPointerCapture(e.pointerId);
@@ -636,6 +701,7 @@ for (const type of ['pointerup','pointercancel','lostpointercapture'])
   track.addEventListener(type, () => { drag=null; track.classList.remove('pan') });
 track.addEventListener('click', e => {
   if (moved || open || painted.length>1) return;
+  if (!zoom && down && Math.hypot(e.clientX-down.x,e.clientY-down.y)>6) return;
   const art = $('.art',e.target.closest('.turn,.upright,.frame') || shots[current]);
   if (art) closer(art,e.clientX,e.clientY);
 });
@@ -652,17 +718,30 @@ track.addEventListener('keydown', e => {
       if (e.key==='ArrowUp'||e.key==='ArrowDown') zoom.y-=keys[e.key]*64;
       else zoom.x-=keys[e.key]*64;
       pan();
-    } else go(current+keys[e.key]);
+    } else if (!e.repeat || goal===null) go(from()+keys[e.key]);
   } else return;
   e.preventDefault();
 });
 window.addEventListener('scroll', () => {
+  if (goal!==null) rest();
   if (!ticking) {ticking=true;requestAnimationFrame(()=>show())}
 }, {passive:true});
 window.addEventListener('resize',measure);
 reduced.addEventListener('change',measure);
 document.fonts.ready.then(measure);
 measure();
+let noting;
+const note = () => { try { history.replaceState({...history.state,place:spot},'') } catch { /* The page works without it. */ } };
+window.addEventListener('scroll', () => { clearTimeout(noting); noting = setTimeout(note,300) }, {passive:true});
+window.addEventListener('pagehide', note);
+history.scrollRestoration = 'manual';
+const before = history.state?.place;
+if (before>.02 && !location.hash) {
+  spot = before;
+  const back = () => { window.scrollTo({top:(before<shots.length ? Math.round(before) : before)*step,behavior:'instant'}); show(true) };
+  back();
+  if (document.readyState!=='complete') window.addEventListener('load', () => { if (spot===before || spot<.02) back() }, {once:true});
+}
 
 // Leave vertical scrolling and pinch zoom to the browser. The native range
 // still handles keyboard and assistive-technology adjustments.
