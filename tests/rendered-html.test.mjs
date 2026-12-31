@@ -560,3 +560,12 @@ test("every Practice slideshow has the line, count and arrows, and single pictur
     assert.doesNotMatch(card,/ac-carousel-dots/);
   }
 });
+
+test("the Hyphae Light card shows the lamp in the forest and its own page keeps its picture",async()=>{
+  const home=documentOnly(await exported("index.html"));
+  const card=/<a\b[^>]*aria-label="Hyphae Light"[\s\S]*?<\/a>/.exec(home)[0];
+  assert.match(card,/alt="Hyphae Light, a branching pendant lamp, hanging in a misty forest\."/);
+  assert.match(card,/assets\/home\/media\/hyphae-forest-w1600\.webp 1600w/);
+  assert.doesNotMatch(await exported("projects/hyphae/index.html"),/hyphae-forest/);
+  await access(new URL("../public/assets/home/media/673e50477b24902040693b05_15-hero.jpg",import.meta.url));
+});
