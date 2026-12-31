@@ -2,6 +2,100 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "desk-pen",
+      "title": "Desk Pen",
+      "year": 2025,
+      "category": "Product design",
+      "link": "/projects/desk-pen",
+      "cover": {
+        "kind": "image",
+        "id": "desk-pen-08",
+        "src": "media/desk-pen-08-w1280.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "A polished steel pen lying in front of its rounded oak holder on a pale gray surface.",
+        "variants": [
+          {
+            "src": "media/desk-pen-08-w640.webp",
+            "width": 640,
+            "height": 360,
+            "bytes": 7528
+          },
+          {
+            "src": "media/desk-pen-08-w1280.webp",
+            "width": 1280,
+            "height": 720,
+            "bytes": 19300
+          },
+          {
+            "src": "media/desk-pen-08-w1920.webp",
+            "width": 1920,
+            "height": 1080,
+            "bytes": 35842
+          }
+        ],
+        "framing": {
+          "fit": "cover",
+          "object_position": "50% 50%",
+          "background": "#BDBCBA"
+        }
+      },
+      "gallery": [],
+      "short_text": null,
+      "framing": {
+        "fit": "cover",
+        "object_position": "50% 50%",
+        "background": "#BDBCBA"
+      }
+    },
+    {
+      "id": "glass-tree",
+      "title": "Glass Tree",
+      "year": 2026,
+      "category": "Product design",
+      "link": "/projects/glass-tree",
+      "cover": {
+        "kind": "image",
+        "id": "glass-tree-01",
+        "src": "media/glass-tree-01-w1280.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "A small tree of six colored glass rings on an aluminum stem, standing on a wooden desk beside two books.",
+        "variants": [
+          {
+            "src": "media/glass-tree-01-w640.webp",
+            "width": 640,
+            "height": 360,
+            "bytes": 15990
+          },
+          {
+            "src": "media/glass-tree-01-w1280.webp",
+            "width": 1280,
+            "height": 720,
+            "bytes": 43916
+          },
+          {
+            "src": "media/glass-tree-01-w1600.webp",
+            "width": 1600,
+            "height": 900,
+            "bytes": 67346
+          }
+        ],
+        "framing": {
+          "fit": "cover",
+          "object_position": "50% 50%",
+          "background": "#D3C8BD"
+        }
+      },
+      "gallery": [],
+      "short_text": null,
+      "framing": {
+        "fit": "cover",
+        "object_position": "50% 50%",
+        "background": "#D3C8BD"
+      }
+    },
+    {
       "id": "folio",
       "title": "Folio",
       "year": 2023,
@@ -424,298 +518,6 @@
         "fit": "pad",
         "object_position": "50% 50%",
         "background": "#090B0F",
-        "fill": "edge-extend"
-      }
-    },
-    {
-      "id": "desk-pen",
-      "title": "Desk Pen",
-      "year": 2025,
-      "category": "Product design",
-      "link": null,
-      "cover": {
-        "kind": "image",
-        "id": "desk-pen-01",
-        "src": "media/desk-pen-01-w1280.webp",
-        "width": 1280,
-        "height": 2276,
-        "alt": "A slim dark pen-shaped form standing vertically against a light background.",
-        "variants": [
-          {
-            "src": "media/desk-pen-01-w640.webp",
-            "width": 640,
-            "height": 1138,
-            "bytes": 2920
-          },
-          {
-            "src": "media/desk-pen-01-w1280.webp",
-            "width": 1280,
-            "height": 2276,
-            "bytes": 8814
-          },
-          {
-            "src": "media/desk-pen-01-w1920.webp",
-            "width": 1920,
-            "height": 3414,
-            "bytes": 17350
-          }
-        ],
-        "framing": {
-          "fit": "pad",
-          "object_position": "50% 50%",
-          "background": "#F8F8F8",
-          "fill": "edge-extend"
-        }
-      },
-      "gallery": [
-        {
-          "kind": "image",
-          "id": "desk-pen-01",
-          "src": "media/desk-pen-01-w1280.webp",
-          "width": 1280,
-          "height": 2276,
-          "alt": "A slim dark pen-shaped form standing vertically against a light background.",
-          "variants": [
-            {
-              "src": "media/desk-pen-01-w640.webp",
-              "width": 640,
-              "height": 1138,
-              "bytes": 2920
-            },
-            {
-              "src": "media/desk-pen-01-w1280.webp",
-              "width": 1280,
-              "height": 2276,
-              "bytes": 8814
-            },
-            {
-              "src": "media/desk-pen-01-w1920.webp",
-              "width": 1920,
-              "height": 3414,
-              "bytes": 17350
-            }
-          ],
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#F8F8F8",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "image",
-          "id": "desk-pen-07",
-          "src": "media/desk-pen-07-w1280.webp",
-          "width": 1280,
-          "height": 1600,
-          "alt": "A close rendered view of a slim sage-green pen standing in its rounded green base against a soft gray background.",
-          "variants": [
-            {
-              "src": "media/desk-pen-07-w640.webp",
-              "width": 640,
-              "height": 800,
-              "bytes": 9086
-            },
-            {
-              "src": "media/desk-pen-07-w1280.webp",
-              "width": 1280,
-              "height": 1600,
-              "bytes": 21840
-            },
-            {
-              "src": "media/desk-pen-07-w1600.webp",
-              "width": 1600,
-              "height": 2000,
-              "bytes": 29916
-            }
-          ],
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#A8AAA4",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "video",
-          "id": "desk-pen-02",
-          "src": "media/desk-pen-02.mp4",
-          "width": 1280,
-          "height": 1280,
-          "duration_seconds": 3.033333,
-          "has_audio": false,
-          "alt": "A digitally rendered pen-shaped form lifts above and returns toward a rounded base.",
-          "poster": {
-            "kind": "image",
-            "id": "desk-pen-02-poster",
-            "src": "media/desk-pen-02-poster-w720.webp",
-            "width": 720,
-            "height": 720,
-            "alt": "A rendered dark pen-shaped form positioned above a rounded base on a black background.",
-            "variants": [
-              {
-                "src": "media/desk-pen-02-poster-w640.webp",
-                "width": 640,
-                "height": 640,
-                "bytes": 1660
-              },
-              {
-                "src": "media/desk-pen-02-poster-w720.webp",
-                "width": 720,
-                "height": 720,
-                "bytes": 1980
-              }
-            ]
-          },
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#010101",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "video",
-          "id": "desk-pen-03",
-          "src": "media/desk-pen-03.mp4",
-          "width": 1280,
-          "height": 1280,
-          "duration_seconds": 6.033333,
-          "has_audio": false,
-          "alt": "A close digital view moves along a slim dark pen-shaped form.",
-          "poster": {
-            "kind": "image",
-            "id": "desk-pen-03-poster",
-            "src": "media/desk-pen-03-poster-w720.webp",
-            "width": 720,
-            "height": 720,
-            "alt": "A close rendered view of a slim dark pen-shaped form on a black background.",
-            "variants": [
-              {
-                "src": "media/desk-pen-03-poster-w640.webp",
-                "width": 640,
-                "height": 640,
-                "bytes": 1528
-              },
-              {
-                "src": "media/desk-pen-03-poster-w720.webp",
-                "width": 720,
-                "height": 720,
-                "bytes": 1822
-              }
-            ]
-          },
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#010101",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "video",
-          "id": "desk-pen-04",
-          "src": "media/desk-pen-04.mp4",
-          "width": 1280,
-          "height": 720,
-          "duration_seconds": 9.5,
-          "has_audio": false,
-          "alt": "A cylindrical workpiece turns between the chuck and tailstock of a workshop lathe.",
-          "poster": {
-            "kind": "image",
-            "id": "desk-pen-04-poster",
-            "src": "media/desk-pen-04-poster-w1280.webp",
-            "width": 1280,
-            "height": 720,
-            "alt": "A cylindrical workpiece held between the chuck and tailstock of a workshop lathe.",
-            "variants": [
-              {
-                "src": "media/desk-pen-04-poster-w640.webp",
-                "width": 640,
-                "height": 360,
-                "bytes": 33104
-              },
-              {
-                "src": "media/desk-pen-04-poster-w1280.webp",
-                "width": 1280,
-                "height": 720,
-                "bytes": 72226
-              }
-            ]
-          },
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#AEAEAE",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "image",
-          "id": "desk-pen-05",
-          "src": "media/desk-pen-05-w404.webp",
-          "width": 404,
-          "height": 720,
-          "alt": "A slim reflective pen-shaped object stands in a rounded base beside a workshop machine.",
-          "variants": [
-            {
-              "src": "media/desk-pen-05-w404.webp",
-              "width": 404,
-              "height": 720,
-              "bytes": 17872
-            }
-          ],
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#7B7B7B",
-            "fill": "edge-extend"
-          }
-        },
-        {
-          "kind": "video",
-          "id": "desk-pen-06",
-          "src": "media/desk-pen-06.mp4",
-          "width": 720,
-          "height": 1280,
-          "duration_seconds": 9.733008,
-          "has_audio": false,
-          "alt": "A hand lifts a reflective pen-shaped object out of a rounded base and returns it.",
-          "poster": {
-            "kind": "image",
-            "id": "desk-pen-06-poster",
-            "src": "media/desk-pen-06-poster-w720.webp",
-            "width": 720,
-            "height": 1280,
-            "alt": "A reflective pen-shaped object standing in a rounded base beside a workshop machine.",
-            "variants": [
-              {
-                "src": "media/desk-pen-06-poster-w640.webp",
-                "width": 640,
-                "height": 1138,
-                "bytes": 27988
-              },
-              {
-                "src": "media/desk-pen-06-poster-w720.webp",
-                "width": 720,
-                "height": 1280,
-                "bytes": 32046
-              }
-            ]
-          },
-          "framing": {
-            "fit": "pad",
-            "object_position": "50% 50%",
-            "background": "#818181",
-            "fill": "edge-extend"
-          }
-        }
-      ],
-      "short_text": "Desk Pen explores a simple pen form through sketches, digital studies and a physical prototype.",
-      "framing": {
-        "fit": "pad",
-        "object_position": "50% 50%",
-        "background": "#F8F8F8",
         "fill": "edge-extend"
       }
     },
@@ -1915,6 +1717,32 @@
   "retired_media": [
     "media/p041-telefoni-01-poster-w1280.webp",
     "media/p041-telefoni-01-poster-w640.webp",
-    "media/p041-telefoni-01.mp4"
+    "media/p041-telefoni-01.mp4",
+    "media/desk-pen-01-w1280.webp",
+    "media/desk-pen-01-w640.webp",
+    "media/desk-pen-01-w1280.webp",
+    "media/desk-pen-01-w1920.webp",
+    "media/desk-pen-07-w1280.webp",
+    "media/desk-pen-07-w640.webp",
+    "media/desk-pen-07-w1280.webp",
+    "media/desk-pen-07-w1600.webp",
+    "media/desk-pen-02.mp4",
+    "media/desk-pen-02-poster-w720.webp",
+    "media/desk-pen-02-poster-w640.webp",
+    "media/desk-pen-02-poster-w720.webp",
+    "media/desk-pen-03.mp4",
+    "media/desk-pen-03-poster-w720.webp",
+    "media/desk-pen-03-poster-w640.webp",
+    "media/desk-pen-03-poster-w720.webp",
+    "media/desk-pen-04.mp4",
+    "media/desk-pen-04-poster-w1280.webp",
+    "media/desk-pen-04-poster-w640.webp",
+    "media/desk-pen-04-poster-w1280.webp",
+    "media/desk-pen-05-w404.webp",
+    "media/desk-pen-05-w404.webp",
+    "media/desk-pen-06.mp4",
+    "media/desk-pen-06-poster-w720.webp",
+    "media/desk-pen-06-poster-w640.webp",
+    "media/desk-pen-06-poster-w720.webp"
   ]
 }

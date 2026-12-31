@@ -9,7 +9,7 @@ export default function LiveHeader({ current, base = "/" }: { current?: "work" |
         <Button asChild size="sm" variant="secondary" data-plain="" className="portfolio-wordmark"><a href={withBasePath(base)}>Alex Infield</a></Button>
         <nav className="portfolio-nav" aria-label="Primary">
           <Button asChild size="sm" variant="secondary" className="portfolio-nav-item" data-plain={current === "work" ? undefined : ""}><a href={withBasePath(base)} aria-current={current === "work" ? "page" : undefined}>Work</a></Button>
-          <Button asChild size="sm" variant="secondary" className="portfolio-nav-item" data-plain={current === "personal" ? undefined : ""}><a href={withBasePath(`${base}personal/`)} aria-current={current === "personal" ? "page" : undefined}>Personal</a></Button>
+          <Button asChild size="sm" variant="secondary" className="portfolio-nav-item" data-plain={current === "personal" ? undefined : ""}><a href={withBasePath(`${base}personal/`)} aria-current={current === "personal" ? "page" : undefined}>Practice</a></Button>
           <Button type="button" size="sm" variant="secondary" data-plain="" data-unavailable-toggle
             aria-disabled="true" aria-describedby="unavailable-status" aria-expanded="false">Professional</Button>
           <Button asChild size="sm" variant="secondary" className="portfolio-nav-item" data-plain={current === "info" ? undefined : ""}><a href={withBasePath(`${base}info/`)} aria-current={current === "info" ? "page" : undefined}>Info</a></Button>
