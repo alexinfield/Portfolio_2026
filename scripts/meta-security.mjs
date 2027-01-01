@@ -11,7 +11,11 @@ export function secureHtml(html) {
   const hashes = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
     .filter(([,attrs,body]) => !/\bsrc\s*=/i.test(attrs) && body)
     .map(([, ,body]) => `'sha256-${createHash('sha256').update(body).digest('base64')}'`);
-  const policy = [
+  // The locked page shows pictures it unlocked itself (blob:) and loads nothing from any other site.
+  const policy = /<html\b[^>]*\sdata-locked-page\b/i.test(html) ? [
+    "default-src 'self'", `script-src 'self' ${[...new Set(hashes)].join(' ')}`, "connect-src 'self'", "img-src 'self' data: blob:",
+    "style-src 'self' 'unsafe-inline'", "font-src 'self'", "media-src 'none'", "worker-src 'none'", "frame-src 'none'", "object-src 'none'", "base-uri 'none'", "form-action 'none'", "upgrade-insecure-requests",
+  ].join('; ') : [
     "default-src 'self'",
     `script-src 'self' ${[...new Set(hashes)].join(' ')} https://www.googletagmanager.com https://*.clarity.ms`,
     "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com",

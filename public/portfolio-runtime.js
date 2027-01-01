@@ -12,31 +12,6 @@
   document.fonts?.ready.then(measureHeader);
   if (header && "ResizeObserver" in window) new ResizeObserver(measureHeader).observe(header);
 
-  // A focusable unavailable action discloses its state, without a content route.
-  const unavailableAction = document.querySelector("[data-unavailable-toggle]");
-  const unavailable = document.getElementById("unavailable-status");
-  let pinnedUnavailable = false;
-  let hoveringUnavailable = false;
-  function discloseUnavailable(open) {
-    if (!unavailableAction || !unavailable) return;
-    unavailable.hidden = !open;
-    unavailableAction.setAttribute("aria-expanded", String(open));
-  }
-  unavailableAction?.addEventListener("pointerenter", event => { if (event.pointerType !== "touch") { hoveringUnavailable = true; discloseUnavailable(true); } });
-  unavailableAction?.addEventListener("pointerleave", () => { hoveringUnavailable = false; if (!pinnedUnavailable && document.activeElement !== unavailableAction) discloseUnavailable(false); });
-  unavailableAction?.addEventListener("focus", () => { if (unavailableAction.matches(":focus-visible")) discloseUnavailable(true); });
-  unavailableAction?.addEventListener("blur", () => { pinnedUnavailable = false; discloseUnavailable(false); });
-  unavailableAction?.addEventListener("click", event => {
-    pinnedUnavailable = hoveringUnavailable && event.detail > 0 ? true : unavailable.hidden;
-    discloseUnavailable(pinnedUnavailable);
-  });
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape") { pinnedUnavailable = false; discloseUnavailable(false); }
-  });
-  document.addEventListener("pointerdown", event => {
-    if (event.target !== unavailableAction && !unavailable?.contains(event.target)) { pinnedUnavailable = false; discloseUnavailable(false); }
-  });
-
   // Explicit origin survives static document navigation. A pending entry is
   // consumed once, and only that exact case entry is eligible for history.back.
   const entryKey = "portfolio:collection-entry";

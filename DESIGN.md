@@ -12,7 +12,7 @@ consent and metadata notes below.
 
 Alex's November 4 answers govern this candidate: 10px phone and 20px
 desktop margins, 20px project gutters, 24px above and below the Personal
-link, and “Professional work available upon request” in its status message.
+link. Professional opens a password screen (1 January 2027); see below.
 Personal has 16px titles and no descriptions (answer 25 overrides 17–24;
 description sizing and wrapping are moot). Every gallery has an authored,
 fixed ratio in `lib/personal-layout.ts`; padded media keeps its full image.
@@ -59,10 +59,11 @@ The supplied case-study image panels retain their content.
 - Navigation uses the same Compass component, size, padding, weight and selected
   fill for Work, Personal and Info. The header is fixed, with production's
   #000000d9 / 24 px blur / z-index 100 treatment (#fffc on Personal), opaque
-  fallback and measured content/anchor offset. Professional stays unavailable:
-  a focusable aria-disabled Compass Button discloses a lock/status on hover,
-  focus and tap; Escape dismisses it. Its small static status adapter avoids
-  adding a React tooltip runtime to every exported document.
+  fallback and measured content/anchor offset. Professional
+  is a link to public/professional/: a static password screen whose work is
+  only stored encrypted (AES-GCM, key from the password with PBKDF2) and is
+  unlocked in the browser until the tab closes. It is not indexed, carries no
+  analytics, and check-public-boundary.mjs refuses unencrypted files there.
 - Short silent loops reveal one Compass play/pause icon on hover, tap or focus.
   Long films reveal play/pause, Compass slider, mute and fullscreen on desktop.
   Small coarse-pointer screens show one poster Play button first, away from the
@@ -94,11 +95,11 @@ The supplied case-study image panels retain their content.
   Normal document navigation is retained; route palettes are set before first
   paint. No routing hook, animation delay or transition library is introduced.
 - `/play` and `/etc` each lead directly to Personal. Case panels stay images;
-  semantic text, lightboxes, new cases and Professional content remain deferred.
+  semantic text, lightboxes, and new cases remain deferred.
 
 The pinned kit is consumed through public exports and styles.css only. No
 component source is forked. Source-owned CSS supplies composition, image framing,
-visibility and the specified accessibility minimums. Professional material,
+visibility and the specified accessibility minimums. Unencrypted Professional material,
 garden/flower and semantic case text remain excluded.
 
 The browser gate combines the critique checks with the restored ce35959

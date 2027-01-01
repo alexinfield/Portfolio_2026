@@ -44,37 +44,13 @@ export async function runBrowserRegressions(browser,baseURL,{artifacts,include}=
         const bounds=await page.evaluate(()=>({header:document.querySelector("header").getBoundingClientRect().bottom,first:document.querySelector(".portfolio-personal-front").getBoundingClientRect().top}));
         assert.ok(Math.abs(bounds.header-bounds.first)<.6);
       });
-      await check("Professional discloses a lock through hover, keyboard focus and tap, without navigation",async()=>{
-        await goto("/");
-        const button=page.getByRole("button",{name:"Professional",exact:true}),tip=page.locator("#unavailable-status");let url=page.url();assert.equal(await tip.textContent(),"Professional work available upon request");
-        assert.equal(await button.getAttribute("aria-disabled"),"true");assert.equal(await button.evaluate(element=>element.disabled),false);
-        if(device==="desktop"){
-          await button.hover();await tip.waitFor({state:"visible"});assert.equal(await tip.locator("svg").count(),1);
-          await button.click({force:true});assert.equal(await tip.isVisible(),true,'Click while hovered must pin the disclosure');
-          await page.mouse.move(0,0);assert.equal(await tip.isVisible(),true);
-          await page.keyboard.press("Escape");await tip.waitFor({state:"hidden"});
-        }
-        // Start keyboard traversal in a fresh document after the hover/click
-        // probe; blur alone preserves the browser's sequential focus origin.
-        await page.mouse.move(0,0);await goto('/?professional=keyboard');url=page.url();
-        await page.keyboard.press("Tab");
-        for(let i=0;i<8&&await button.evaluate(element=>element!==document.activeElement);i++)await page.keyboard.press("Tab");
-        assert.ok(await button.evaluate(element=>element===document.activeElement));await tip.waitFor({state:"visible"});
-        await page.keyboard.press("Escape");await tip.waitFor({state:"hidden"});
-        await page.keyboard.press('Enter');await tip.waitFor({state:'visible'});
-        await page.keyboard.press('Enter');await tip.waitFor({state:'hidden'});
-        await page.keyboard.press(' ');await tip.waitFor({state:'visible'});
-        await page.keyboard.press('Escape');await tip.waitFor({state:'hidden'});
-        await page.evaluate(()=>document.activeElement?.blur());
-        if(device==="phone")await button.tap({force:true});else {await button.hover();await page.keyboard.press("Escape");await button.click({force:true});}
-        await tip.waitFor({state:"visible"});assert.equal(page.url(),url);assert.equal(await button.getAttribute("href"),null);
-        if(device==='phone'){
-          await button.tap({force:true});await tip.waitFor({state:'hidden'});
-          await button.tap({force:true});await tip.waitFor({state:'visible'});
-          const outside=await page.evaluate(()=>{const r=document.querySelector('header').getBoundingClientRect();for(const y of [r.bottom-2,r.height/2])for(let x=2;x<innerWidth-2;x+=4){const hit=document.elementFromPoint(x,y);if(hit&&!hit.closest('a,button,#unavailable-status'))return{x,y};}throw Error('No noninteractive header point');});
-          await page.touchscreen.tap(outside.x,outside.y);await tip.waitFor({state:'hidden'});assert.equal(page.url(),url);
-        }
-        await page.keyboard.press("Escape");
+      await check("Professional opens the password screen, by pointer and by keyboard",async()=>{
+        await goto("/");const link=page.getByRole("link",{name:"Professional",exact:true});
+        if(device==="phone")await link.tap();else await link.click();
+        await page.waitForURL(/\/professional\/$/);await page.getByLabel("Password",{exact:true}).waitFor({state:"visible"});
+        assert.equal(await page.getByRole("link",{name:"Professional",exact:true}).getAttribute("aria-current"),"page");
+        await page.goBack();await link.focus();await page.keyboard.press("Enter");await page.waitForURL(/\/professional\/$/);
+        assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth),0);
       });
       await check("Personal has fifteen reserved natural frames, hidden filters and no permanent About labels",async()=>{
         await goto("/personal/");assert.equal(await page.locator("[data-personal-id]").count(),15);
