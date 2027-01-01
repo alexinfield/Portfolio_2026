@@ -19,10 +19,10 @@ test('3840 candidates are restricted to the detailed board allowlist',async()=>{
  let count=0;
  for(const [slug,items]of Object.entries(media)){
   const html=(await read('gh-pages/projects/'+slug+'/index.html')).split('</html>')[0];
-  if(html.includes('class="nc-stage"'))continue; // native pages carry their own pictures
+  if(/class="(?:nc-stage|hy)"/.test(html))continue; // native pages carry their own pictures
   for(const item of items.filter(m=>m.kind==='image')){
    const candidate=item.source.replace(/\.[^.]+$/,'-w3840.webp');assert.equal(html.includes(candidate),approved.includes(item.source),item.source);if(approved.includes(item.source))count++;
   }
  }
- assert.equal(count,approved.filter(source=>/^\/assets\/(?:niche|hyphae)\//.test(source)).length);assert.ok(count>0);
+ assert.equal(count,approved.filter(source=>/^\/assets\/niche\//.test(source)).length);assert.ok(count>0);
 });
