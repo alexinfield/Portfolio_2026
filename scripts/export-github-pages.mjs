@@ -129,7 +129,7 @@ function staticHtml(html, route) {
   const canonicalPath = route === "/" ? "/" : route + "/";
   // Only the interactive shell pages hydrate. Cases/404 use the small static
   // appearance/media controller and retain native links without shipping React.
-  const hydratedRoutes = new Set(["/personal", "/projects/hyphae"]);
+  const hydratedRoutes = new Set(native ? ["/personal"] : ["/personal", "/projects/hyphae"]);
   let result = hydratedRoutes.has(route.replace(/\/+$/, "") || "/")
     ? html
     : html
@@ -257,7 +257,7 @@ async function renderRoute(route) {
 
 for (const route of routes) {
   const html = await renderRoute(route);
-  if (native && html.includes('class="nc-stage"')) {
+  if (native && /class="(?:nc-stage|hy)"/.test(html)) {
     const slug = route.split("/").at(-1);
     await cp(join(root, "preview", slug), join(output, "assets", slug, "native"), { recursive: true });
   }

@@ -15,7 +15,7 @@ export default defineConfig(async () => {
   const { cloudflare } = await import("@cloudflare/vite-plugin");
 
   return {
-    // The four text pages are native. PORTFOLIO_NATIVE=false builds the old slide pages again.
+    // The five text pages are native. PORTFOLIO_NATIVE=false builds the old slide pages again.
     define: { "process.env.PORTFOLIO_NATIVE": JSON.stringify(process.env.PORTFOLIO_NATIVE ?? "true") },
     cacheDir: ".vite-cache",
     build: { copyPublicDir: process.env.PORTFOLIO_DRAFT_LINK_MEDIA !== "true" },

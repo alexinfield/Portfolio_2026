@@ -8,7 +8,7 @@ export const projectDescriptions: Record<string, string> = {
   "molekule-go": "A portable air purifier designed for the Molekule brand.",
   "luma": "Luma is a dial designed to bring smart home controls into physical space, rather than depending on voice or phones.",
   "niche": "Niche is a furniture system for the workplace.",
-  "hyphae": "The Hyphae light is a fixture concept modeled on the microscopic growth patterns of mycelium, introducing the future material to users through form.",
+  "hyphae": "A light modeled on the microscopic growth patterns of mycelium, introducing the material to people through its form.",
   "mode": "Folio is a bedside table designed for the routines of modern life.",
 };
 

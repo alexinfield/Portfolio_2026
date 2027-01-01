@@ -15,7 +15,7 @@ const exported = path => read(`gh-pages/${path}`);
 const documentOnly = html => html.slice(0,html.indexOf("</html>")+7);
 // The words on a page, whatever lines and tags they are split into.
 const shown = html => html.replace(/<head[\s\S]*?<\/head>/,"").replace(/<[^>]+>/g," ").replace(/\s+/g," ");
-const nativeSlugs = ["ping","molekule-go","luma","mode"]; // real text; see the *-native tests
+const nativeSlugs = ["ping","molekule-go","luma","mode","hyphae"]; // real text; see the *-native tests
 const text = html => html.replace(/<[^>]+>/g,"").trim();
 // Scroll sequences carry their own poster, still and placeholder (scroll-sequence.js).
 const withoutSequences = html => html.replace(/<section class="ss[\s\S]*?<\/section>/g,"");
@@ -179,7 +179,7 @@ test("all cases expose authored summaries, dates and research captions",async()=
     "molekule-go":["2025","This is a student project and is not affiliated with Molekule."],
     luma:["2024","I visited 2 smart homes to see the problems for myself."],
     niche:["2024","Quotes from interviews with 2 employers, 3 employees, and a 10-person survey."],
-    hyphae:["2023","Extracting form from nature"],
+    hyphae:["A light modeled on the microscopic growth patterns of mycelium","Growth algorithm: David Moore, cyberfungi"],
     mode:["2023","Folio is a bedside table designed for the routines of modern life."],
   };
   for(const [index,slug] of slugs.entries()){
@@ -193,7 +193,7 @@ test("video preserves preload none, posters, no autoplay and MP4 first; long fil
     const html=documentOnly(await exported(path));
     for(const [video] of html.matchAll(/<video\b[\s\S]*?<\/video>/g)){
       assert.match(video,/preload="none"/);
-      assert.match(video,/poster="[^"]+"/);
+      if(!video.includes("data-once"))assert.match(video,/poster="[^"]+"/);
       assert.doesNotMatch(video,/<video[^>]*\sautoplay/i);
       if(video.includes('data-demand-only="true"') || video.includes('data-native-fallback="true"')){
         for(const [source] of video.matchAll(/<source\b[^>]*>/g)){
@@ -214,13 +214,13 @@ test("video preserves preload none, posters, no autoplay and MP4 first; long fil
 test("all video players use Compass icons; long films add timeline, mute and fullscreen",async()=>{
   for(const slug of slugs){
     const html=documentOnly(await exported(`projects/${slug}/index.html`));
+    if(slug==="hyphae"){assert.equal((html.match(/<video\b/g)||[]).length,1);assert.match(html,/<video\b[^>]*data-once/);assert.doesNotMatch(html,/<video\b[^>]*\sloop/);continue;}
     assert.equal((html.match(/data-video-toggle="true"/g)||[]).length,(html.match(/<video\b/g)||[]).length,slug);
     for(const [video] of html.matchAll(/<video\b[^>]*>/g)){
       assert.doesNotMatch(video,/\scontrols=""/);
     }
     if(html.includes("<video"))assert.match(html,/data-button-kind="icon"/);
     assert.doesNotMatch(html,/portfolio-video-controls|carousel-controls/);
-    if(slug==="hyphae"){assert.match(html,/data-film-controls/);assert.match(html,/data-native-film-play/);assert.match(html,/Mute Hyphae Light film/);assert.match(html,/Enter fullscreen: Hyphae Light film/);assert.match(html,/data-slot="slider"/);}
   }
 });
 
@@ -251,9 +251,9 @@ test("redirects and aliases have real targets and Compass fallback controls",asy
   }
 });
 
-test("Personal and Hyphae keep Compass hydration; indexing follows export flag",async()=>{
-  for(const path of ["personal/index.html","projects/hyphae/index.html"]){const html=await exported(path);assert.match(html,/__VINEXT_RSC_|id="_R_"/);}
-  for(const path of ["index.html","info/index.html",...slugs.filter(slug=>slug!=="hyphae").map(slug=>`projects/${slug}/index.html`),"404.html"]){assert.doesNotMatch(await exported(path),/__VINEXT_RSC_|id="_R_"/);}
+test("Personal keeps Compass hydration; indexing follows export flag",async()=>{
+  for(const path of ["personal/index.html"]){const html=await exported(path);assert.match(html,/__VINEXT_RSC_|id="_R_"/);}
+  for(const path of ["index.html","info/index.html",...slugs.map(slug=>`projects/${slug}/index.html`),"404.html"]){assert.doesNotMatch(await exported(path),/__VINEXT_RSC_|id="_R_"/);}
   for(const path of pages)assert.equal(/name="robots" content="noindex,nofollow"/.test(await exported(path)),process.env.PORTFOLIO_ALLOW_INDEXING !== "true");
   assert.equal(await exported("robots.txt"),process.env.PORTFOLIO_ALLOW_INDEXING === "true" ? "User-agent: *\nAllow: /\nSitemap: https://alexinfield.com/sitemap.xml\n" : "User-agent: *\nDisallow: /\n");
   const sitemap=await exported("sitemap.xml");assert.match(sitemap,/<loc>https:\/\/alexinfield.com\/personal\/<\/loc>/);assert.doesNotMatch(sitemap,/\/etc|\/play|\/professional/);
@@ -549,6 +549,15 @@ test("every Practice slideshow has the line, count and arrows, and single pictur
     assert.match(card,/aria-label="Previous image for /);assert.match(card,/aria-label="Next image for /);
     assert.doesNotMatch(card,/ac-carousel-dots/);
   }
+});
+
+test("the Hyphae Light page has its slides, clean pictures and no draft marks",async()=>{
+  const html=documentOnly(await exported("projects/hyphae/index.html"));
+  assert.equal((html.match(/<section class="b /g)||[]).length,21);assert.equal((html.match(/<h1\b/g)||[]).length,1);
+  assert.doesNotMatch(html,/draft|placeholder|cabinet|noindex/i);
+  const names=[...html.matchAll(/assets\/hyphae\/native\/([\w.-]+)/g)].map(match=>match[1]);assert.ok(names.length>40);
+  for(const name of names)await access(new URL(`../gh-pages/assets/hyphae/native/${name}`,import.meta.url));
+  for(const tag of html.matchAll(/<img\b[^>]*>/g))assert.match(tag[0],/\salt="/);
 });
 
 test("the Hyphae Light card shows the lamp in the forest and its own page keeps its picture",async()=>{
