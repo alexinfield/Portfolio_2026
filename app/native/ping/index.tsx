@@ -4,6 +4,7 @@ import DeferredVideo from "@/app/deferred-video";
 import { getProjectMedia } from "@/lib/portfolio";
 import content from "@/content/ping.json";
 import { CaseBlock, CaseColumns, CasePicture, CaseText, type Photo, type Slide, type Words } from "../blocks";
+import PingProcess from "./process";
 import "./ping.css";
 
 type Run = Pick<Words, "words" | "weight" | "color" | "stroke" | "tracking">;
@@ -177,5 +178,5 @@ export default function Ping() {
     if (media[i].source.split("/").pop() !== slide.slide) throw new Error("Ping panel order changed at " + slide.id);
     return <NativePanel key={slide.id} slide={slide} />;
   });
-  return <CasePresentation slug="ping" presentation={presentation} />;
+  return <CasePresentation slug="ping" presentation={[...presentation, <PingProcess key="process" />]} />;
 }
