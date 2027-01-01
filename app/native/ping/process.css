@@ -1,0 +1,104 @@
+/* Ping's process section. Sizes follow the 1440 frame but never drop below a readable
+   minimum, and the parts stack below 600px instead of shrinking with the page. */
+.portfolio-case-stack .pp {
+  --u: calc(100cqw / 1440);
+  --inset: calc(112 * var(--u));
+  --space: max(48px, calc(96 * var(--u)));
+  --gap: max(24px, calc(48 * var(--u)));
+  box-sizing: border-box; position: relative; min-width: 0; margin: 0;
+  padding: var(--space) var(--inset);
+  background: #000; color: #fff;
+  font: 500 max(16px, calc(18 * var(--u)))/1.4 "Funktional Grotesk", sans-serif; letter-spacing: 0;
+  -webkit-text-size-adjust: none; text-size-adjust: none;
+}
+.portfolio-case-stack .pp[data-ground] {background: #fff; color: #000;}
+.portfolio-case-stack .pp[data-ground="gray"] {background: #e6e6e6;}
+.pp *, .pp *::after {box-sizing: border-box;}
+.pp :is(h2, h3, h4, p, figure, figcaption) {margin: 0; padding: 0; color: inherit; font: inherit; letter-spacing: inherit; max-width: none;}
+.pp p {text-wrap: pretty;}
+.portfolio-case-stack .pp img {display: block; width: 100%; height: auto;}
+
+.pp h2 {font-size: max(40px, calc(84 * var(--u))); letter-spacing: .025em; line-height: 1.1;}
+.pp :is(h3, .pp-lead) {font-size: max(21px, calc(28.08 * var(--u))); line-height: 1.35; text-wrap: balance;}
+.pp .pp-count {font-size: max(44px, calc(84 * var(--u))); line-height: 1; font-variant-numeric: tabular-nums;}
+.pp .pp-item {font-size: max(18px, calc(21 * var(--u))); line-height: 1.28;}
+.pp figcaption {margin-top: 12px; font-size: max(15px, calc(17 * var(--u))); text-align: center; color: #595959;}
+.pp :is(.pp-soft, .pp-label) {color: #aaa;}
+
+.pp-row {display: grid; grid-template-columns: 1fr 1fr; gap: calc(80 * var(--u)); align-items: center;}
+.pp-row[data-wide="right"] {grid-template-columns: 5fr 7fr;}
+.pp-row[data-wide="left"] {grid-template-columns: 7fr 5fr;}
+.pp-row > *, .pp-cols > * {min-width: 0;}
+.pp .pp-row :is(h3, p) + p {margin-top: .85em;}
+.pp-cols {display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap);}
+.pp-two {grid-template-columns: 1fr 1fr;}
+.pp .pp-cols :is(h4, p) + p {margin-top: .5em;}
+
+.portfolio-case-stack .pp-intro {padding-bottom: 0;}
+.pp-intro .pp-lead {max-width: 34em !important; margin: var(--gap) 0 !important;}
+.pp-intro .pp-cols {max-width: 52em;}
+.pp.pp-intro .pp-label {font-size: .85em;}
+:is(.pp-interviews, .pp-findings) .pp-cols {margin-top: var(--gap);}
+.pp.pp-interviews .pp-cols .pp-item {margin-top: .35em;}
+.pp.pp-interviews .pp-cols .pp-soft {margin-top: .35em; font-size: max(15px, .92em);}
+.pp.pp-findings .pp-cols + .pp-lead {margin: calc(var(--gap) * 1.4) 0 8px;}
+.portfolio-case-stack .pp-joined {padding-top: 0;}
+.pp.pp-joined > p {margin-top: 20px;}
+.pp-studies, .pp-faces {display: grid; grid-template-columns: repeat(3, 1fr);}
+.pp-studies {margin: var(--gap) 0; align-items: center;}
+.portfolio-case-stack .pp-studies img {height: calc(365 * var(--u)); object-fit: contain;}
+.pp-boards {align-items: start; margin-top: var(--gap);}
+.portfolio-case-stack .pp-boards img {max-height: calc(610 * var(--u)); object-fit: contain; object-position: left top;}
+.portfolio-case-stack .pp-compare {padding-top: 0;}
+.pp-compare .pp-cols {align-items: center; gap: 0; margin: var(--gap) 0;}
+.portfolio-case-stack .pp-compare img {height: calc(445 * var(--u)); object-fit: contain;}
+.portfolio-case-stack .pp-compare img + img {height: calc(320 * var(--u));}
+
+.portfolio-case-stack .pp-full {padding: 0;}
+.pp-over {position: absolute; left: var(--inset); right: var(--inset); top: calc(56 * var(--u));}
+.pp .pp-over h3 {max-width: 22em;}
+.pp-test .pp-over {inset: auto 0 0; padding: 9% var(--inset) 5%; background: linear-gradient(transparent, #000b);}
+.pp-shells .pp-over {top: calc(42 * var(--u));}
+
+.pp-film {position: relative;}
+.portfolio-case-stack .pp-film video {height: auto;}
+
+.pp table {width: 100%; border-collapse: collapse; table-layout: fixed; font-size: inherit; line-height: inherit;}
+.pp :is(td, th) {overflow-wrap: normal; word-break: normal; padding: .85em 1em .85em 0; border: 0; border-top: 1px solid #ddd; text-align: left; vertical-align: top; font-weight: 500; text-wrap: pretty;}
+.pp thead th {border: 0; color: #595959;}
+.pp th:first-child {width: 26%;}
+.pp :is(td, th):last-child {padding-right: 0;}
+
+@container (max-width: 800px) {
+  .pp-captioned .pp-over {top: calc(38 * var(--u));}
+  .pp.pp-captioned .pp-over h3 {font-size: 20px;}
+  .pp-intro .pp-cols {gap: 20px;}
+}
+@container (max-width: 600px) {
+  .portfolio-case-stack .pp {--inset: 20px; --gap: 24px;}
+  .pp-row, .pp-row[data-wide], .pp-cols:not(.pp-two) {grid-template-columns: minmax(0, 1fr); gap: 28px;}
+  .pp-two {gap: 14px;}
+  .pp-compare .pp-cols {gap: 14px;}
+  .pp-intro .pp-cols {gap: 16px;}
+  .pp.pp-intro .pp-cols p + p {margin-top: 5px; text-wrap: balance;}
+  .pp-interviews .pp-cols > div {display: grid; grid-template-columns: 48px 1fr; column-gap: 12px;}
+  .pp-interviews .pp-count {grid-row: 1 / 4;}
+  .pp.pp-interviews .pp-cols .pp-item {margin-top: 2px;}
+  .pp-redesign .article-slideshow {--slideshow-ratio: 1.15;}
+  .pp-captioned {display: flex; flex-direction: column-reverse;}
+  .pp-captioned .pp-over {position: static; padding: 0 var(--inset) 22px;}
+  .pp-shells .pp-over {padding-top: 36px;}
+  .pp-test .pp-over {position: static; padding: 30px var(--inset) 0; background: none;}
+  .pp-second {order: 2;}
+  .portfolio-case-stack .pp-boards img {max-height: none;}
+  .portfolio-case-stack .pp-studies img {height: 31cqw;}
+  .portfolio-case-stack .pp-compare img {height: 39cqw;}
+  .portfolio-case-stack .pp-compare img + img {height: 26cqw;}
+  .pp table {font-size: 15px; line-height: 1.35;}
+  .pp th:first-child {width: 28%;}
+  .pp :is(td, th) {padding: .8em .8em .8em 0;}
+}
+@container (max-width: 360px) {
+  .pp table {table-layout: auto; font-size: 14px;}
+  .pp :is(td, th) {overflow-wrap: anywhere;}
+}

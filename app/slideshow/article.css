@@ -1,0 +1,30 @@
+/* The Practice slideshow inside an article. The control itself is styled in personal/carousel.css. */
+.article-slideshow {
+  --personal-aspect:var(--slideshow-ratio,1.3333);
+  --text:#181818;--secondary:#595959;--raised:#E8E8E8;--focus:#181818;--radius:5px;--focus-width:2px;
+  min-width:0;color:var(--text);text-align:left;
+}
+.article-slideshow[data-ground="dark"] {--text:#F5F5F5;--secondary:#BCBCBC;--raised:#383838;--focus:#FFFFFF}
+.article-slideshow[data-ground="dark"] .slideshow-puck {color:#181818}
+.article-slideshow[data-ground="dark"] .slideshow-rail i {background:#4A4A4A}
+
+.article-slideshow.article-slideshow > .compass-scope {min-height:0;background:none;color:inherit;font:inherit}
+.article-slideshow.article-slideshow .ac-carousel {--carousel-ratio:var(--personal-aspect);--carousel-radius:var(--radius);--compass-ring:var(--focus);margin:0;padding:0;border:0;background:none;max-width:none;min-height:0}
+.article-slideshow.article-slideshow .ac-carousel-slide {margin:0;padding:0;background:none}
+.article-slideshow.article-slideshow .ac-carousel-slide > img {display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;aspect-ratio:auto;object-fit:var(--slideshow-fit,contain);border-radius:0}
+
+/* One caption shows; the tallest keeps the height, so nothing below moves. */
+.article-slideshow.article-slideshow .article-slideshow-captions {display:grid;color:var(--text);min-height:36px;margin-top:-36px;padding:8px 128px 0 0;box-sizing:border-box;font-size:16px;line-height:20px;letter-spacing:0;text-wrap:pretty;pointer-events:none}
+.article-slideshow-captions > span {grid-area:1/1;visibility:hidden}
+.article-slideshow-captions > span[data-on] {visibility:visible}
+
+/* Before the script runs, or without it: a plain swipe list with the same height. */
+.article-slideshow:not([data-ready]) {display:flex;overflow:auto hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.article-slideshow:not([data-ready]):focus-visible {outline:var(--focus-width) solid var(--focus);outline-offset:3px}
+.article-slideshow.article-slideshow:not([data-ready]) > figure {flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
+.article-slideshow.article-slideshow:not([data-ready]) > figure > img {display:block;width:100%;height:auto;max-height:none;margin:0;aspect-ratio:var(--personal-aspect);object-fit:var(--slideshow-fit,contain);border-radius:var(--radius)}
+.article-slideshow.article-slideshow:not([data-ready]) > figure > figcaption {box-sizing:border-box;min-height:56px;margin:0;padding:28px 128px 0 0;color:inherit;font-size:16px;line-height:20px;letter-spacing:0;text-align:left;text-wrap:pretty}
+@media (max-width:767px) and (hover:none) {
+  .article-slideshow.article-slideshow .article-slideshow-captions {padding-right:56px}
+  .article-slideshow.article-slideshow:not([data-ready]) > figure > figcaption {min-height:60px;padding:32px 56px 0 0}
+}
