@@ -65,18 +65,15 @@ test("home has exactly the four approved name-only captions in order",async()=>{
   assert.match(html,/sizes="\(max-width: 767px\) 100vw, 50vw"/);
 });
 
-test("every real page has the same Compass nav, disabled Professional and landmarks",async()=>{
+test("every real page has the same Compass nav, Professional link and landmarks",async()=>{
   for(const path of [...pages,"404.html"]) {
     const html=documentOnly(await exported(path));
     const nav=/<nav\b[^>]*aria-label="Primary"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1];
     assert.ok(nav,path);
     const items=[...nav.matchAll(/<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(match=>text(match[2]));
     assert.deepEqual(items,["Work","Practice","Professional","Info"],path);
-    assert.match(nav,/<button\b(?=[^>]*data-unavailable-toggle="true")(?=[^>]*aria-disabled="true")(?=[^>]*data-slot="button")[^>]*>Professional<\/button>/);
-    const unavailable=nav.match(/<button\b[^>]*>Professional<\/button>/)[0];
-    assert.doesNotMatch(unavailable,/\sdisabled=""|\shref=/);
-    assert.match(html,/id="unavailable-status"[^>]*role="tooltip"/);
-    assert.doesNotMatch(nav,/href="[^"]*professional|tabindex="0"[^>]*>Professional/);
+    assert.match(nav,/<a\b(?=[^>]*data-slot="button")(?=[^>]*href="(?:\.\/|\.\.\/|\.\.\/\.\.\/|\/)professional\/")[^>]*>Professional<\/a>/,path);
+    assert.doesNotMatch(html,/data-unavailable-toggle|unavailable-status|available upon request/,path);
     assert.match(html,/href="#main-content"[^>]*>Skip to content/);
     assert.match(html,/<main\b[^>]*id="main-content"[^>]*tabindex="-1"/);
     assert.equal((html.match(/<h1\b/g)||[]).length,1,path);
@@ -262,8 +259,9 @@ test("Personal keeps Compass hydration; indexing follows export flag",async()=>{
 
 test("Professional material, legacy UI and discarded extras are absent from the build",async()=>{
   const all=await files();
-  assert.ok(!all.some(path=>/professional|protected|garden|delight|flower|portfolio-source\.min\.css|google-fonts\.css/i.test(path)));
-  for(const path of pages){const html=await exported(path);assert.doesNotMatch(html,/\/api\/|\/professional\/|Grow a flower|ASCII garden|w-layout|w-background-video|portfolio-source\.min\.css/);}
+  const locked=/^professional\/(?:index\.html|lock\.css|lock\.js|[0-9a-f]{32}\.bin)$/;
+  assert.ok(!all.some(path=>/professional|protected|garden|delight|flower|portfolio-source\.min\.css|google-fonts\.css/i.test(path)&&!locked.test(path)));
+  for(const path of pages){const html=(await exported(path)).replace(/<a\b[^>]*href="[./]*professional\/"[^>]*>Professional<\/a>/,"").replace(/\{[^{}]*\/professional\/[^{}]*"children[\\]*":[\\]*"Professional[\\]*"\}/g,"");assert.doesNotMatch(html,/\/api\/|\/professional\/|Grow a flower|ASCII garden|w-layout|w-background-video|portfolio-source\.min\.css/);}
   for(const path of all.filter(path=>/\.js$/.test(path))){assert.doesNotMatch(await exported(path),/api\/professional|professional-content|protected-media|PersonalGarden|InfoFlower/);}
   let bytes=0;for(const path of all)bytes+=(await stat(new URL(`../gh-pages/${path}`,import.meta.url))).size;
   assert.ok(bytes<1_000_000_000);
@@ -402,7 +400,7 @@ test("Video 2018 ships with its sound track and starts muted with mute and full-
 test("every exported page references the runtime and analytics scripts by their current content hash",async()=>{
   const version=async name=>createHash("sha256").update(await readFile(new URL(`../gh-pages/${name}`,import.meta.url))).digest("hex").slice(0,8);
   const runtime=await version("portfolio-runtime.js"),analytics=await version("portfolio-analytics.js");
-  const html=(await files()).filter(path=>path.endsWith(".html")&&!path.startsWith("beats/"));
+  const html=(await files()).filter(path=>path.endsWith(".html")&&!path.startsWith("beats/")&&!path.startsWith("professional/"));
   assert.ok(html.length>=12);
   let runtimeRefs=0;
   for(const path of html){
@@ -526,7 +524,7 @@ test("every project page has the site's top bar with the same links, standalone 
   const all=(await files()).filter(path=>/^projects\/[^/]+\/index\.html$/.test(path));assert.ok(all.length>=8);
   for(const path of all){
     const html=await exported(path);if(/http-equiv="refresh"/i.test(html))continue;
-    assert.deepEqual(bar(html),same,path);assert.match(html,/<header class="portfolio-header">/,path);assert.match(html,/id="unavailable-status"[^>]*role="tooltip"/,path);assert.match(html,/<main\b[^>]*id="main-content"[^>]*tabindex="-1"/,path);
+    assert.deepEqual(bar(html),same,path);assert.match(html,/<header class="portfolio-header">/,path);assert.doesNotMatch(html,/unavailable-status/,path);assert.match(html,/<main\b[^>]*id="main-content"[^>]*tabindex="-1"/,path);
   }
   for(const slug of ["desk-pen","glass-tree"]){
     const html=await exported(`projects/${slug}/index.html`);
@@ -567,4 +565,18 @@ test("the Hyphae Light card shows the lamp in the forest and its own page keeps 
   assert.match(card,/assets\/home\/media\/hyphae-forest-w1600\.webp 1600w/);
   assert.doesNotMatch(await exported("projects/hyphae/index.html"),/hyphae-forest/);
   await access(new URL("../public/assets/home/media/673e50477b24902040693b05_15-hero.jpg",import.meta.url));
+});
+
+test("The locked page is a password screen and encrypted files, with no analytics and no index",async()=>{
+  const html=await exported("professional/index.html"),all=(await files()).filter(path=>path.startsWith("professional/"));
+  assert.match(html,/<meta name="robots" content="noindex,nofollow,noarchive">/);
+  assert.doesNotMatch(html,/clarity|googletagmanager|portfolio-analytics|portfolio-runtime|<img|<figure/);
+  assert.match(html,/Content-Security-Policy" content="[^"]*img-src 'self' data: blob:;/);
+  assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.match(html,/<label [^>]*for="lock-word">Password<\/label>/);assert.match(html,/type="password"/);
+  const rounds=Number(/data-rounds="(\d+)"/.exec(html)[1]),salt=Buffer.from(/data-salt="([^"]+)"/.exec(html)[1],"base64"),main=/data-file="([0-9a-f]{32})"/.exec(html)[1];
+  assert.ok(rounds>=1_000_000);assert.equal(salt.length,16);assert.ok(all.includes(`professional/${main}.bin`));
+  const visible=documentOnly(html).replace(/<(script|style)\b[\s\S]*?<\/\1>/g,"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+  assert.equal(visible,"Professional Skip to content Alex Infield Work Practice Professional Info Professional Enter the password to see this work. Password Open This page needs JavaScript to open.");
+  for(const path of all.filter(path=>!/\.(?:html|css|js)$/.test(path)))assert.match(path,/^professional\/[0-9a-f]{32}\.bin$/);
+  for(const path of (await files()).filter(path=>path.endsWith(".html")&&!path.startsWith("professional/")))assert.doesNotMatch(await exported(path),/img-src[^;]*blob:/,path);
 });

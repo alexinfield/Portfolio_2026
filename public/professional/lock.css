@@ -1,0 +1,24 @@
+/* The password screen. Colors, type and the top bar are the site's own. */
+@font-face{font-family:"Funktional Grotesk";src:url("../assets/home/media/6709e4711141238c6075e88b_FunktionalGrotesk-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:block}
+@font-face{font-family:"Funktional Grotesk";src:url("../assets/home/media/6709e4713af7da131946bb76_FunktionalGrotesk-Medium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:block}
+:root{--surface:#1C1C1C;--soft:#2C2C2C;--text:#F5F5F5;--secondary:#BCBCBC;--action:#F5F5F5;--inverse:#181818;--focus:#FFFFFF;--error:#F0ADB2;--font:"Funktional Grotesk";color-scheme:dark}
+*,::before,::after{box-sizing:border-box}
+html{background:#000;color:var(--text);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+body{margin:0;font:500 1rem/1.5rem var(--font),-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.portfolio-header a[aria-current]{background:#383838}
+.lock{box-sizing:border-box;width:100%;max-width:426px;padding:72px 33px 96px}
+.lock h1{margin:0;font-size:2.125rem;font-weight:500;line-height:2.5625rem;letter-spacing:-.012em}
+.lock p{margin:8px 0 0;color:var(--secondary);font-weight:400}
+.lock-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lock-row{display:flex;gap:8px;margin-top:28px}
+.lock :is(input,button){box-sizing:border-box;height:48px;margin:0;border:0;border-radius:5px;font:500 1rem/1.5rem var(--font),system-ui,sans-serif}
+.lock input{flex:1;min-width:0;padding:0 14px;background:var(--soft);color:var(--text);-webkit-appearance:none;appearance:none}
+.lock button{min-width:88px;padding:0 20px;background:var(--action);color:var(--inverse);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.lock button[aria-disabled=true]{background:var(--soft);color:var(--secondary);cursor:default}
+.lock :is(input,button):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.lock .lock-error{min-height:1.5rem;margin-top:12px;color:var(--error)}
+/* A slideshow still waiting for its pictures. */
+[hidden]{display:none!important}
+/* Already opened in this tab: no flash of the form while the work loads again. */
+html[data-open] .lock{visibility:hidden}
+@media(max-width:767px){.lock{max-width:none;padding:48px 15px 72px}}

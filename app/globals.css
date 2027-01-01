@@ -26,9 +26,6 @@ html[data-theme="light"] .portfolio-header {background: #fffffff5;}
    Keep the existing button motion without interpolating the outline. */
 .portfolio-header [data-slot="button"] {transition-property: background-color, color, border-color, transform;}
 .portfolio-header [disabled] {color: var(--disabled); opacity: 1; cursor: default;}
-.portfolio-header [data-unavailable-toggle] {color: var(--secondary); cursor: default;}
-.portfolio-unavailable-message {position: fixed; z-index: 101; top: calc(var(--portfolio-header-height) + 8px); right: 18px; max-width: calc(100vw - 20px); display: flex; align-items: center; gap: var(--inline); padding: 10px 12px; border-radius: var(--radius); background: var(--surface); color: var(--text); font-size: .875rem; box-shadow: 0 4px 16px #0003;}
-.portfolio-unavailable-message svg {width: 16px; height: 16px; flex-shrink: 0;}
 .portfolio-boundary [data-button-kind] {min-width: 44px; min-height: 44px;}
 .portfolio-boundary [data-button-kind="icon"] {width: 44px; height: 44px;}
 .portfolio-root [data-slot="button"], .portfolio-root [data-slot="select-trigger"], .portfolio-root [data-slot="toggle-group-item"] {border-radius: var(--radius);}
