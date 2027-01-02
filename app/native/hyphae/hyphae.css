@@ -4,6 +4,10 @@
 .hy ol {list-style:none}
 .hy {background:#000;color:#fff;font:500 18px/1.35 "Funktional Grotesk",sans-serif;-webkit-font-smoothing:antialiased;font-synthesis:none;-webkit-text-size-adjust:none;text-size-adjust:none}
 .hy img, .hy svg, .hy video {display:block}
+.hy .tap {border:0;padding:0;background:#000;cursor:pointer;overflow:hidden;position:relative}
+.hy .tap img {width:100%;height:100%;object-fit:cover}
+.hy .tap svg {position:absolute;left:50%;top:50%;width:clamp(64px,6.2vw,96px);translate:-50% -50%}
+.hy .tapped {background:#000;object-fit:contain!important}
 .hy a {color:inherit;text-decoration:none}
 .hy :focus-visible {outline:2px solid currentColor;outline-offset:4px}
 .hy .b {background:#000;color:#fff;overflow:clip}
@@ -40,6 +44,7 @@
 .hy .p {display:block;width:100%}
 .hy .p img {height:auto}
 .hy video.p {width:100%;aspect-ratio:710/800;object-fit:cover}
+.hy video.wide {aspect-ratio:4/3}
 .hy .tile {display:grid;aspect-ratio:1}
 .hy .t br {display:none}
 .hy .t {font-size:17px;line-height:1.4;text-align:left!important;color:inherit;text-wrap:pretty}
@@ -94,11 +99,19 @@
 .hy .open3 .big1 {font-size:32px;padding-bottom:0!important}
 .hy .open3 .big2 {font-size:32px;padding-top:4px!important;padding-bottom:12px!important}
 .hy .open3 .cap+.d {margin-top:0!important;font-size:17px!important;color:#bbb!important}
+.hy .tap, .hy .tapped {aspect-ratio:16/9!important}
+.hy .tap img {height:100%!important}
 .hy .room+.b {margin-top:6px}
 .hy .loopmark {aspect-ratio:1}
 }
 @media(prefers-reduced-motion:reduce) {
 .hy * {scroll-behavior:auto!important}
+}
+.hy .again {position:absolute;z-index:2;translate:calc(-100% - 12px) calc(-100% - 12px);min-width:84px;min-height:44px;padding:0 16px;border:0;border-radius:5px;background:#1c1c1cd9;color:#f5f5f5;font-family:inherit;font-size:15px;font-weight:500;line-height:1;cursor:pointer;opacity:0;transition:opacity .15s;touch-action:manipulation}
+.hy video[data-once]:hover~.again, .hy .again:hover, .hy .again:focus-visible {opacity:1}
+.hy .again:active {opacity:.7}
+@media(hover:none) {
+.hy .again {opacity:1}
 }
 .hy .half[data-ground=film] .st::after {content:"";position:absolute;pointer-events:none;left:50%;top:0;width:5%;height:100%;background:linear-gradient(90deg,#eee,#eee0)}
 @media(max-width:767px) {

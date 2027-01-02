@@ -211,7 +211,7 @@ test("video preserves preload none, posters, no autoplay and MP4 first; long fil
 test("all video players use Compass icons; long films add timeline, mute and fullscreen",async()=>{
   for(const slug of slugs){
     const html=documentOnly(await exported(`projects/${slug}/index.html`));
-    if(slug==="hyphae"){assert.equal((html.match(/<video\b/g)||[]).length,1);assert.match(html,/<video\b[^>]*data-once/);assert.doesNotMatch(html,/<video\b[^>]*\sloop/);continue;}
+    if(slug==="hyphae"){assert.equal((html.match(/<video\b/g)||[]).length,2);assert.equal((html.match(/<video\b[^>]*preload="none"[^>]*data-late[^>]*data-once/g)||[]).length,2);assert.match(html,/<button class="p tap"[^>]*aria-label="Play [^"]*film[^"]*"[^>]*data-big="[^"]+21-film\.mp4" data-small="[^"]+21-film-phone\.mp4"/);assert.doesNotMatch(html,/<(?:video|source)\b[^>]*\ssrc="/);assert.doesNotMatch(html,/<video\b[^>]*\sloop/);continue;}
     assert.equal((html.match(/data-video-toggle="true"/g)||[]).length,(html.match(/<video\b/g)||[]).length,slug);
     for(const [video] of html.matchAll(/<video\b[^>]*>/g)){
       assert.doesNotMatch(video,/\scontrols=""/);
@@ -551,7 +551,7 @@ test("every Practice slideshow has the line, count and arrows, and single pictur
 
 test("the Hyphae Light page has its slides, clean pictures and no draft marks",async()=>{
   const html=documentOnly(await exported("projects/hyphae/index.html"));
-  assert.equal((html.match(/<section class="b /g)||[]).length,21);assert.equal((html.match(/<h1\b/g)||[]).length,1);
+  assert.equal((html.match(/<section class="b /g)||[]).length,22);assert.equal((html.match(/<h1\b/g)||[]).length,1);
   assert.doesNotMatch(html,/draft|placeholder|cabinet|noindex/i);
   const names=[...html.matchAll(/assets\/hyphae\/native\/([\w.-]+)/g)].map(match=>match[1]);assert.ok(names.length>40);
   for(const name of names)await access(new URL(`../gh-pages/assets/hyphae/native/${name}`,import.meta.url));
