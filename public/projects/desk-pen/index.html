@@ -22,6 +22,7 @@
 <meta name="twitter:title" content="Desk Pen">
 <meta name="twitter:description" content="Desk Pen">
 <meta name="twitter:image" content="https://alexinfield.com/assets/share/desk-pen.webp">
+<link rel="preload" as="image" href="point-once.webp?v=a71bee9c" fetchpriority="high">
 <link rel="stylesheet" href="../../assets/bar/bar.css?v=45efc45d">
 <style>
 @font-face{font-family:"Funktional Grotesk";src:url("../../assets/home/media/6709e4711141238c6075e88b_FunktionalGrotesk-Regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:block}
@@ -52,6 +53,7 @@ img,video{object-position:var(--at,50% 50%)}
 
 .pair{display:grid;grid-template-columns:4fr 6.6667fr;gap:calc(24 * var(--u));padding:calc(40 * var(--u)) calc(96 * var(--u)) calc(110 * var(--u))}
 .pair>*{aspect-ratio:4/5}
+.pair>picture{display:block}
 .pair>.film{aspect-ratio:4/3}
 
 .below{padding:calc(100 * var(--u)) calc(216 * var(--u)) calc(84 * var(--u))}
@@ -173,21 +175,21 @@ footer a{display:inline-flex;align-items:center;min-height:44px;color:#f5f5f5;te
 <header class="portfolio-header"><div class="portfolio-header-content"><a class="portfolio-wordmark" href="../../">Alex Infield</a><nav class="portfolio-nav" aria-label="Primary"><a href="../../">Work</a><a href="../../personal/">Practice</a><a href="../../professional/">Professional</a><a href="../../info/">Info</a></nav></div></header>
 <main id="main-content" tabindex="-1">
   <div class="opening">
-    <div class="film opener"><video width="1280" height="960" style="--at:50% 34%" aria-label="The point of the pen in close-up" muted playsinline disablepictureinpicture preload="auto" poster="point-once.webp?v=4bde1fa3" data-end="point-once-end.webp?v=0e577ff5" src="point-once.mp4?v=853e6a8d"></video><button type="button">Pause</button></div>
+    <div class="film opener"><video width="1280" height="960" style="--at:50% 34%" aria-label="The point of the pen in close-up" muted playsinline disablepictureinpicture preload="auto" poster="point-once.webp?v=a71bee9c" data-end="point-once-end.webp?v=0e577ff5"><source src="point-once-av1.mp4?v=c7cdf98c" type='video/mp4; codecs="av01.0.08M.10"'><source src="point-once-hevc.mp4?v=2dbe4200" type='video/mp4; codecs="hvc1.1.6.L120.90"'><source src="point-once.mp4?v=853e6a8d" type="video/mp4"></video><button type="button">Pause</button></div>
     <div class="rise">
   <section class="block title" aria-label="Desk Pen">
     <h1>Desk Pen</h1>
     <dl class="small"><dt class="soft">DATE</dt><dd>2025</dd></dl>
   </section>
   <div class="block pair">
-    <img src="upright.jpg?v=7f7693fe" width="1440" height="1800" alt="The pen upright in its stand" decoding="async">
-    <div class="film on-dark"><video width="1920" height="1440" style="--at:50% 50%" aria-label="A curl of metal lifts from the taper" muted playsinline disablepictureinpicture preload="metadata" poster="cut-once.webp?v=9f13e9a2" data-end="cut-once-end.webp?v=84890148" src="cut-once.mp4?v=011350a4"></video><button type="button">Pause</button></div>
+    <picture><source type="image/avif" srcset="upright-480.avif?v=74550203 480w, upright-828.avif?v=a73c7487 828w, upright-1080.avif?v=726653cd 1080w, upright-1440.avif?v=aca01205 1440w" sizes="(max-width:600px) calc(100vw - 40px), 32vw"><img src="upright.jpg?v=7f7693fe" width="1440" height="1800" alt="The pen upright in its stand" loading="lazy" decoding="async"></picture>
+    <div class="film on-dark"><video width="1920" height="1440" style="--at:50% 50%" aria-label="A curl of metal lifts from the taper" muted playsinline disablepictureinpicture preload="none" data-start="cut-once.webp?v=9f13e9a2" data-end="cut-once-end.webp?v=84890148" data-src="cut-once.mp4?v=011350a4"></video><button type="button">Pause</button></div>
   </div>
     </div>
   </div>
   <div class="pin" style="--long:2.5"><div class="hold">
-    <div class="scene"><div class="film"><video width="1920" height="1080" style="--at:42% 50%" aria-label="The shadow of the holder moves across to the pen" muted playsinline disablepictureinpicture preload="metadata" poster="shadow-once.webp?v=8bad56b8" data-tall="shadow-tall-once.mp4?v=b3edb880" data-tall-start="shadow-tall-once.webp?v=302de7bd" data-tall-end="shadow-tall-once-end.webp?v=c079637b" data-end="shadow-once-end.webp?v=4d9fe683" src="shadow-once.mp4?v=b4309d3b"></video><button type="button">Pause</button></div></div>
-    <figure class="scene"><div class="film"><video width="1920" height="1080" style="--at:47% 50%" aria-label="The pen and holder in steel, aluminum, plastic and wood" muted playsinline disablepictureinpicture preload="metadata" poster="materials-once.webp?v=a1ff4ab7" data-tall="materials-tall-once.mp4?v=cd4d8181" data-tall-start="materials-tall-once.webp?v=c4dfbdd7" data-tall-end="materials-tall-once-end.webp?v=b3b20b02" data-end="materials-once-end.webp?v=6c81358e" src="materials-once.mp4?v=3b5ef275"></video><button type="button">Pause</button></div>
+    <div class="scene"><div class="film"><video width="1920" height="1080" style="--at:42% 50%" aria-label="The shadow of the holder moves across to the pen" muted playsinline disablepictureinpicture preload="none" data-start="shadow-once.webp?v=8bad56b8" data-tall="shadow-tall-once.mp4?v=b3edb880" data-tall-start="shadow-tall-once.webp?v=302de7bd" data-tall-end="shadow-tall-once-end.webp?v=c079637b" data-end="shadow-once-end.webp?v=4d9fe683" data-src="shadow-once.mp4?v=b4309d3b"></video><button type="button">Pause</button></div></div>
+    <figure class="scene"><div class="film"><video width="1920" height="1080" style="--at:47% 50%" aria-label="The pen and holder in steel, aluminum, plastic and wood" muted playsinline disablepictureinpicture preload="none" data-start="materials-once.webp?v=a1ff4ab7" data-tall="materials-tall-once.mp4?v=cd4d8181" data-tall-start="materials-tall-once.webp?v=c4dfbdd7" data-tall-end="materials-tall-once-end.webp?v=b3b20b02" data-end="materials-once-end.webp?v=6c81358e" data-src="materials-once.mp4?v=3b5ef275"></video><button type="button">Pause</button></div>
       <figcaption class="line">Steel, aluminum, plastic and wood</figcaption></figure>
   </div></div>
   <figure class="block book">
@@ -196,7 +198,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;color:#f5f5f5;te
   </figure>
   <div class="block full lathe"><div class="film"><video width="2560" height="1440" style="--at:50% 50%" aria-label="A cylindrical workpiece turns between the chuck and tailstock of a workshop lathe" muted playsinline disablepictureinpicture preload="none" data-start="lathe-once.webp?v=20b8274b" data-tall="lathe-tall-once.mp4?v=dda7c41a" data-tall-start="lathe-tall-once.webp?v=b6d5f006" data-tall-end="lathe-tall-once-end.webp?v=7804bdfa" data-end="lathe-once-end.webp?v=9380714c" data-src="lathe-once.mp4?v=7132a7f4"></video><button type="button">Pause</button></div></div>
   <div class="pin block white" style="--long:2.35"><div class="hold"><div class="study">
-    <figure><div class="slot"><div class="film"><video width="1920" height="1440" style="--at:80% 50%" aria-label="A view through the end cap" muted playsinline disablepictureinpicture preload="metadata" poster="inside-once.webp?v=1ae1ea53" data-end="inside-once-end.webp?v=6b7102e5" src="inside-once.mp4?v=708074ea"></video><button type="button">Pause</button></div></div>
+    <figure><div class="slot"><div class="film"><video width="1920" height="1440" style="--at:80% 50%" aria-label="A view through the end cap" muted playsinline disablepictureinpicture preload="none" data-start="inside-once.webp?v=1ae1ea53" data-end="inside-once-end.webp?v=6b7102e5" data-src="inside-once.mp4?v=708074ea"></video><button type="button">Pause</button></div></div>
       <figcaption class="small">The cap unscrews for the refill</figcaption></figure>
     <figure class="other"><div class="wipe">
       <img src="cap.webp?v=278760d6" alt="Photo of the cap end of the pen on a table" draggable="false" loading="lazy" decoding="async">
@@ -302,7 +304,7 @@ for (const f of films.filter(f => f.video.dataset.tall)) {
   upright.addEventListener('change', () => { choose(); run(f) });
 }
 
-// The recording loads once it is two screens away.
+// A clip below the first screen loads once it is near.
 const near = new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
@@ -314,7 +316,7 @@ const near = new IntersectionObserver(entries => {
     f.video.src = f.video.dataset.src;
     run(f);
   }
-}, {rootMargin:'200% 0px'});
+}, {rootMargin:'125% 0px'});
 for (const f of films) if (f.late) near.observe(f.box);
 
 // Two parts of the page hold still while you scroll. Lengths are in screens.
