@@ -202,16 +202,16 @@
         "note": "",
         "alt": "A white Luma wall control displaying a light icon.",
         "web": {
-          "base": "/assets/luma/native/lit",
+          "base": "/assets/luma/native/v2/pair",
           "widths": [
             160,
             320,
             560,
-            705
+            840
           ],
           "sizes": "20.68vw",
-          "width": 705,
-          "height": 1082
+          "width": 840,
+          "height": 1292
         }
       }
     ],
@@ -252,18 +252,19 @@
         "note": "",
         "alt": "A hand touching the face of a Luma dial on a sunlit wall.",
         "web": {
-          "base": "/assets/luma/native/touch",
+          "base": "/assets/luma/native/v2/hand",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2560,
-          "height": 1441
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -1524,14 +1525,19 @@
         "note": "Blurred room available only in the two slide exports. Used their unobscured pixels and locally averaged adjacent background where both have lettering.",
         "alt": "A blurred home interior behind the Luma design question.",
         "web": {
-          "base": "/assets/luma/native/question",
+          "base": "/assets/luma/native/v2/question",
           "widths": [
-            720,
-            1440
+            480,
+            768,
+            1290,
+            1440,
+            1920,
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 1440,
-          "height": 810
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -1774,18 +1780,19 @@
         "note": "",
         "alt": "Rows of white dial and wall-plate form studies in a clay render.",
         "web": {
-          "base": "/assets/luma/native/clay",
+          "base": "/assets/luma/native/v2/clay",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2560,
-          "height": 1472
+          "width": 3456,
+          "height": 1987
         }
       }
     ],
@@ -1826,18 +1833,19 @@
         "note": "Full-frame colour-corrected photo export. The earlier JPEG is a warmer grade of the same photograph.",
         "alt": "Five physical round control prototypes arranged in a row.",
         "web": {
-          "base": "/assets/luma/native/prints",
+          "base": "/assets/luma/native/v2/prints",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2560,
-          "height": 1441
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -1876,17 +1884,17 @@
         "note": "",
         "alt": "A mounted dial prototype.",
         "web": {
-          "base": "/assets/luma/native/mounted",
+          "base": "/assets/luma/native/v2/mounted",
           "widths": [
             280,
             480,
-            720,
-            1080,
-            1400
+            768,
+            1290,
+            1700
           ],
           "sizes": "46.3vw",
-          "width": 1400,
-          "height": 1050
+          "width": 1700,
+          "height": 1275
         }
       },
       {
@@ -1912,17 +1920,17 @@
         "note": "",
         "alt": "A hand holding the removable face.",
         "web": {
-          "base": "/assets/luma/native/holding",
+          "base": "/assets/luma/native/v2/holding",
           "widths": [
             280,
             480,
-            720,
-            1080,
-            1400
+            768,
+            1290,
+            1700
           ],
           "sizes": "46.3vw",
-          "width": 1400,
-          "height": 1050
+          "width": 1700,
+          "height": 1275
         }
       }
     ],
@@ -1990,18 +1998,19 @@
         "note": "",
         "alt": "A Luma wall dial in sunlight beside the project name and caption.",
         "web": {
-          "base": "/assets/luma/native/sunlight",
+          "base": "/assets/luma/native/v2/title",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2560,
-          "height": 1440
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -2056,18 +2065,19 @@
         "note": "",
         "alt": "A finger touching a wall-mounted Luma dial.",
         "web": {
-          "base": "/assets/luma/native/touch",
+          "base": "/assets/luma/native/v2/hand",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "90.19vw",
-          "width": 2560,
-          "height": 1441
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -2122,18 +2132,19 @@
         "note": "",
         "alt": "A wall-mounted Luma dial showing a blue fan icon.",
         "web": {
-          "base": "/assets/luma/native/fan",
+          "base": "/assets/luma/native/v2/fan",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2560
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2560,
-          "height": 1440
+          "width": 3456,
+          "height": 1944
         }
       }
     ],
@@ -2143,7 +2154,7 @@
   },
   {
     "id": "faces-film",
-    "slide": "screen-change-transcode.mp4",
+    "slide": "luma-color.mp4",
     "ground": "picture",
     "kind": "film",
     "height": 810.0,
@@ -2162,7 +2173,7 @@
           1280,
           720
         ],
-        "bestSource": "public/assets/luma/media/screen-change-transcode.mp4",
+        "bestSource": "public/assets/luma/media/luma-color.mp4",
         "sourceSize": [
           1280,
           720
@@ -2259,9 +2270,8 @@
         "note": "",
         "alt": "A dial with a colour wheel.",
         "web": {
-          "base": "/assets/luma/native/colour",
+          "base": "/assets/luma/native/v2/color",
           "widths": [
-            100,
             192,
             384,
             640
@@ -2296,9 +2306,8 @@
         "note": "",
         "alt": "A dial displaying a lock.",
         "web": {
-          "base": "/assets/luma/native/lock",
+          "base": "/assets/luma/native/v2/lock",
           "widths": [
-            100,
             192,
             384,
             640
@@ -2333,9 +2342,8 @@
         "note": "",
         "alt": "A dial displaying the temperature.",
         "web": {
-          "base": "/assets/luma/native/temperature",
+          "base": "/assets/luma/native/v2/temp",
           "widths": [
-            100,
             192,
             384,
             640
@@ -2445,16 +2453,17 @@
         ],
         "alt": "Phone lighting controls beside a Luma wall dial with a Matter mark below.",
         "web": {
-          "base": "/assets/luma/native/configure",
+          "base": "/assets/luma/native/v2/phone",
           "widths": [
             480,
             768,
-            1080,
-            1920
+            1290,
+            1920,
+            2560
           ],
           "sizes": "72.92vw",
-          "width": 1920,
-          "height": 1151
+          "width": 2560,
+          "height": 1534
         }
       }
     ],
@@ -2495,18 +2504,19 @@
         "note": "",
         "alt": "A person at a kitchen counter with a Luma control on the adjacent wall.",
         "web": {
-          "base": "/assets/luma/native/kitchen",
+          "base": "/assets/luma/native/v2/kitchen",
           "widths": [
             480,
             768,
-            1080,
+            1290,
             1440,
             1920,
-            2351
+            2560,
+            3456
           ],
           "sizes": "100vw",
-          "width": 2351,
-          "height": 1440
+          "width": 3456,
+          "height": 2117
         }
       }
     ],

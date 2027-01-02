@@ -3,6 +3,7 @@ import { getProjectMedia } from "@/lib/portfolio";
 import content from "@/content/luma.json";
 import { CaseBlock, CaseColumns, CasePicture, CaseSplit, CaseStatement, CaseText } from "../blocks";
 import { Plan, SymbolArt, type LumaSlide } from "./plan";
+import { Closeup, Cutaway, startDials, WorkingDial } from "./added";
 import "./luma.css";
 
 function Intro({ slide }: { slide: LumaSlide }) {
@@ -92,7 +93,7 @@ function NativePanel({ slide }: { slide: LumaSlide }) {
 
 export default function Luma() {
   const media = getProjectMedia("luma");
-  const presentation = content.map((slide, i) => {
+  const panels = content.map((slide, i) => {
     const item = media[i];
     if (item.source.split("/").pop() !== slide.slide) throw new Error(`Luma panel order changed at ${slide.id}`);
     return item.kind === "image" ? (
@@ -102,6 +103,23 @@ export default function Luma() {
         <ProjectMedia item={item} slug="luma" index={i} />
       </div>
     );
+  });
+  // The slides added to the original page sit beside the ones they belong to.
+  const presentation = content.flatMap(({ id }, i) => {
+    if (id === "swipe") return [<WorkingDial key="live" name="live" />, panels[i]];
+    if (id === "configure") return [
+      <div key="opens" className="case-scroll-track"><div className="case-pin-strip">
+        <WorkingDial name="feel" />
+        {panels[i]}
+        <Closeup />
+        <div className="case-panel" data-slide="opens">
+          <ProjectMedia item={{ kind: "sequence", source: "sequence:luma-opens", sequence: "luma-opens", width: 1440, height: 810 }} slug="luma" index={i} />
+        </div>
+      </div></div>,
+    ];
+    if (id === "kitchen") return [<Cutaway key="inside" name="inside" />, <Cutaway key="wall" name="wall" />, panels[i],
+      <script key="dials" dangerouslySetInnerHTML={{ __html: startDials }} />];
+    return [panels[i]];
   });
   return <CasePresentation slug="luma" className="luma-case" presentation={presentation} />;
 }

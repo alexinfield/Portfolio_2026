@@ -31,3 +31,13 @@
   text-shadow: 0 calc(2 * var(--unit)) calc(5 * var(--unit)) #0005;
 }
 .luma-case .nc-block .luma-map {width: calc(var(--nw) * var(--unit));}
+
+/* The working dials and the labeled cutaways. */
+.luma-case .lx-live iframe{display:block;width:100%;border:0;background:transparent}.luma-case .lx-live[data-ground=white]{background:#fff}
+.luma-case .nc-block.lx-lab{background:var(--lx);color:#000}.luma-case .lx-lab section{position:relative;margin:-1px 0}.luma-case .lx-crop{overflow:hidden}.luma-case .lx-art{position:relative}.luma-case .lx-art img{display:block;width:100%;height:auto}
+.luma-case .lx-art i{position:absolute;width:calc(28*var(--unit));height:calc(28*var(--unit));margin:calc(-14*var(--unit)) 0 0 calc(-14*var(--unit));border-radius:50%;background:#000;color:#fff;font:500 calc(15*var(--unit))/calc(28*var(--unit)) Funktional Grotesk,sans-serif;text-align:center;box-shadow:0 0 0 calc(2*var(--unit)) #fff}
+.luma-case .lx-words{position:absolute;left:calc(104*var(--unit));top:0;bottom:0;width:calc(470*var(--unit));display:flex;flex-direction:column;justify-content:center}
+.luma-case .lx-words h2{font:500 calc(38.16*var(--unit))/1.15 Funktional Grotesk,sans-serif;margin:0}.luma-case .lx-words p{font:500 calc(20.74*var(--unit))/1.35 Funktional Grotesk,sans-serif;margin:calc(14*var(--unit)) 0 calc(44*var(--unit))}
+.luma-case .lx-words ol{columns:2;column-gap:calc(20*var(--unit));max-width:calc(430*var(--unit))}.luma-case .lx-words li{display:flex;gap:calc(12*var(--unit));font:500 calc(18*var(--unit))/1.3 Funktional Grotesk,sans-serif;padding:calc(5*var(--unit)) 0;break-inside:avoid}.luma-case .lx-words b{font-weight:500;min-width:calc(12*var(--unit));color:#5c5c5a}.luma-case .lx-words small{font:500 calc(16*var(--unit))/1.3 Funktional Grotesk,sans-serif;color:#5c5c5a;margin-top:calc(40*var(--unit))}
+@media(max-width:700px){.luma-case .lx-lab[data-slide=inside] .lx-art{width:133.4%;margin-left:-33.4%}.luma-case .lx-lab[data-slide=wall] .lx-art{width:150%;margin-left:-47%}
+.luma-case .lx-art i{width:20px;height:20px;margin:-10px 0 0 -10px;font-size:11px;line-height:20px;box-shadow:0 0 0 1.5px #fff}.luma-case .lx-words{position:static;width:auto;padding:22px 20px 34px}.luma-case .lx-words h2{font-size:24px}.luma-case .lx-words p{font-size:16px;margin:8px 0 20px}.luma-case .lx-words ol{max-width:none;column-gap:16px}.luma-case .lx-words li{font-size:15px;gap:10px;padding:4px 0}.luma-case .lx-words b{min-width:12px}.luma-case .lx-words small{font-size:13px;margin-top:20px}}

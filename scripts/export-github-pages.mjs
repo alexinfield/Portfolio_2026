@@ -182,10 +182,10 @@ function staticHtml(html, route) {
   if (native && route === "/projects/luma") {
     // Start the dial before the two font preloads so it can paint without waiting for the reveal.
     // The reduced-motion poster uses the last frame instead.
-    const frame = result.match(/<source type="image\/avif" srcset="([^"]+\/001\.avif)"/)?.[1];
+    const frame = result.match(/<source type="image\/avif" srcset="([^"]+\/001\.avif[^"]*)"/)?.[1];
     if (!frame) throw new Error("Missing opening Luma frame");
-    result = result.replace(/<head>\s*<meta[^>]*charset[^>]*>/i,
-      `$&<link rel="preload" as="image" type="image/avif" href="${frame}" media="(prefers-reduced-motion: no-preference)" fetchpriority="high"/>`);
+    result = result.replace(/<meta name="viewport"[^>]*>/i, // after it, so a phone measures its own width
+      `$&<link rel="preload" as="image" type="image/avif" imagesrcset="${frame}" imagesizes="100vw" media="(prefers-reduced-motion: no-preference)" fetchpriority="high"/>`);
   }
 
   if (route === "/projects/molekule-go") {
