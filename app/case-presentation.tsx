@@ -27,6 +27,7 @@ function ProjectVideo({
     <DeferredVideo
       className="case-video"
       source={item.source}
+      phoneSource={item.phone}
       poster={item.poster}
       label={casePanel(item.source)?.alt ?? "Project video"}
       loop={!(slug === "luma" && index === 0)}

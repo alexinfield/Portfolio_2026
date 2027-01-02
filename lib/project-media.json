@@ -336,11 +336,11 @@
     },
     {
       "kind": "video",
-      "source": "/assets/luma/media/screen-change-transcode.mp4",
-      "poster": "/assets/luma/media/671901563197d5d830944eed_screen-change-poster-00001.jpg",
+      "source": "/assets/luma/media/luma-color.mp4", "phone": "/assets/luma/media/luma-color-1280.mp4",
+      "poster": "/assets/luma/media/luma-color.webp",
       "contentType": "video/mp4",
-      "width": 1280,
-      "height": 720
+      "width": 2560,
+      "height": 1440
     },
     {
       "kind": "image",

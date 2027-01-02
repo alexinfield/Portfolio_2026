@@ -292,7 +292,7 @@ test("share metadata resolves to retained covers and Folio everywhere displayed"
 test("every page uses the one black square tab icon",async()=>{
   const size=async name=>{const data=await readFile(new URL(`../gh-pages/${name}`,import.meta.url));return [data.readUInt32BE(16),data.readUInt32BE(20)];};
   assert.deepEqual(await size("tab-icon.png"),[64,64]);assert.deepEqual(await size("favicon.png"),[32,32]);assert.deepEqual(await size("apple-touch-icon.png"),[180,180]);await access(new URL("../gh-pages/favicon.ico",import.meta.url));
-  for(const path of (await files()).filter(name=>name.endsWith(".html"))){
+  for(const path of (await files()).filter(name=>name.endsWith(".html")&&!name.startsWith("assets/luma/dials/"))){
     const html=await exported(path);if(/http-equiv="refresh"/i.test(html))continue;
     const icons=[...documentOnly(html).matchAll(/<link\b[^>]*rel="[^"]*icon[^"]*"[^>]*href="([^"]+)"/g)].map(match=>match[1]);
     assert.equal(icons.length,2,path);assert.match(icons[0],/^(?:\.\.?\/)*tab-icon\.png$|^\/tab-icon\.png$/,path);assert.equal(icons[1],icons[0].replace("tab-icon","apple-touch-icon"),path);
@@ -400,7 +400,7 @@ test("Video 2018 ships with its sound track and starts muted with mute and full-
 test("every exported page references the runtime and analytics scripts by their current content hash",async()=>{
   const version=async name=>createHash("sha256").update(await readFile(new URL(`../gh-pages/${name}`,import.meta.url))).digest("hex").slice(0,8);
   const runtime=await version("portfolio-runtime.js"),analytics=await version("portfolio-analytics.js");
-  const html=(await files()).filter(path=>path.endsWith(".html")&&!path.startsWith("beats/")&&!path.startsWith("professional/"));
+  const html=(await files()).filter(path=>path.endsWith(".html")&&!path.startsWith("beats/")&&!path.startsWith("professional/")&&!path.startsWith("assets/luma/dials/"));
   assert.ok(html.length>=12);
   let runtimeRefs=0;
   for(const path of html){
@@ -438,11 +438,11 @@ test("Luma opens and Molekule Go panel 19 plays as scroll sequences with version
   for(const [slug,stackIndex] of [["luma",0],["molekule-go",null]]){
     const html=documentOnly(await exported(`projects/${slug}/index.html`));
     const sections=[...html.matchAll(/<div class="case-sequence"><section class="ss[^"]*"[\s\S]*?<\/section><\/div>/g)].map(m=>m[0]);
-    assert.equal(sections.length,1,slug);
+    assert.equal(sections.length,slug==="luma"?2:1,slug);
     const section=sections[0];
     if(stackIndex===0)assert.match(html,/<div class="portfolio-case-stack luma-case"><div class="case-scroll-track"><div class="case-pin-strip"><div class="case-panel" data-slide="sequence"><div class="case-sequence">/);
     assert.match(section,/role="img" aria-label="[^"]{30,}"/);
-    assert.match(section,/<img\b[^>]*\ssrc="[^"]*sequence-[0-9a-f]{8}\/landscape\/jpg\/001\.jpg"/);
+    assert.match(section,/<img\b[^>]*\ssrc="[^"]*sequence-[0-9a-f]{8}\/landscape\/(jpg|webp)\/001\.\1"/);
     assert.match(section,slug === "luma" ? /fetchpriority="high"/ : /loading="lazy" fetchpriority="low"/);
     assert.match(section,/<noscript><picture\b[^>]*\sclass="ss-still"/);
     assert.doesNotMatch(section,/--ss-lqip|class="ss-lqip"/);
@@ -451,8 +451,8 @@ test("Luma opens and Molekule Go panel 19 plays as scroll sequences with version
     assert.match(html,new RegExp(`scroll-sequence\\.js\\?v=${js}`));assert.match(html,new RegExp(`scroll-sequence\\.css\\?v=${css}`));
     const config=JSON.parse(section.match(/<script type="application\/json" class="ss-config">([\s\S]*?)<\/script>/)[1]);
     assert.equal(config.count,90);
-    // Three 16:9 sets by width; the player picks by the frame's device pixels (phones get 720).
-    assert.deepEqual(Object.entries(config.sets).map(([name,set])=>[name,set.w]).sort((a,b)=>a[1]-b[1]),[["landscape-720",720],["landscape-1080",1080],["landscape",1440]]);
+    // Three 16:9 sets by width; the player picks by the frame's device pixels.
+    assert.deepEqual(Object.entries(config.sets).map(([name,set])=>[name,set.w]).sort((a,b)=>a[1]-b[1]),slug==="luma"?[["landscape-1080",1080],["landscape",1440],["landscape-2560",2560]]:[["landscape-720",720],["landscape-1080",1080],["landscape",1440]]);
     for(const set of Object.values(config.sets))assert.ok(Math.abs(set.w/set.h-16/9)<.005,JSON.stringify(set));
     for(const set of Object.values(config.sets)){
       const dir=set.path.replace(/^(\.\.\/)+/,"");

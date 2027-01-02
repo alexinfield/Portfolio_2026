@@ -59,6 +59,8 @@ export type ProjectMedia = {
   /** Scroll-sequence name in lib/sequences.ts (kind "sequence"). */
   sequence?: string;
   poster?: string;
+  /** A smaller video file for phones. */
+  phone?: string;
   contentType?: string;
   width: number;
   height: number;

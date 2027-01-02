@@ -1,0 +1,209 @@
+{
+ "live": {
+  "id": "live",
+  "page": "live",
+  "ground": "black",
+  "title": "A working Luma dial. Turn the ring, swipe or tap the face.",
+  "height": 810
+ },
+ "feel": {
+  "id": "feel",
+  "page": "feel",
+  "ground": "white",
+  "title": "Five Luma faces you can turn. Each one pushes back in its own way.",
+  "height": 660
+ },
+ "closeup": {
+  "alt": "The Luma dial up close: white front with a fan lit through it, dimpled ring around it.",
+  "web": {
+   "base": "/assets/luma/native/v2/closeup",
+   "widths": [
+    480,
+    768,
+    1290,
+    1440,
+    1920,
+    2560,
+    3456
+   ],
+   "sizes": "100vw",
+   "width": 3456,
+   "height": 1944
+  }
+ },
+ "inside": {
+  "id": "inside",
+  "alt": "The Luma dial cut in half, showing the screen, motor, bearing and boards.",
+  "heading": "The ring is the motor",
+  "line": "Coils push on magnets in the ring, so each face can have its own clicks and stops.",
+  "note": "The internals are a concept.",
+  "labels": [
+   {
+    "words": "White plastic front",
+    "at": [
+     53.75,
+     18.02
+    ]
+   },
+   {
+    "words": "Screen",
+    "at": [
+     54.58,
+     34.02
+    ]
+   },
+   {
+    "words": "Magnets",
+    "at": [
+     59.44,
+     83.6
+    ]
+   },
+   {
+    "words": "Coils",
+    "at": [
+     59.72,
+     23.94
+    ]
+   },
+   {
+    "words": "Encoder",
+    "at": [
+     63.0,
+     23.11
+    ]
+   },
+   {
+    "words": "Bearing",
+    "at": [
+     65.69,
+     81.57
+    ]
+   },
+   {
+    "words": "Radio",
+    "at": [
+     71.46,
+     41.87
+    ]
+   },
+   {
+    "words": "Contact plug",
+    "at": [
+     78.11,
+     47.66
+    ]
+   },
+   {
+    "words": "Power board",
+    "at": [
+     88.38,
+     44.66
+    ]
+   }
+  ],
+  "web": {
+   "base": "/assets/luma/native/v2/cutdial",
+   "widths": [
+    480,
+    768,
+    1290,
+    1440,
+    1920,
+    2560,
+    3456
+   ],
+   "sizes": "(max-width:700px) 150vw, 100vw",
+   "width": 3456,
+   "height": 1944
+  }
+ },
+ "wall": {
+  "id": "wall",
+  "alt": "Luma cut in half in a wall box: dial, plate, steel strap, power board and house wires.",
+  "heading": "Made for a US wall box",
+  "line": "Everything on house power stays in the wall.",
+  "note": "",
+  "labels": [
+   {
+    "words": "Dial",
+    "at": [
+     57.25,
+     39.84
+    ]
+   },
+   {
+    "words": "Wall plate",
+    "at": [
+     58.89,
+     24.96
+    ]
+   },
+   {
+    "words": "Steel strap",
+    "at": [
+     63.04,
+     24.16
+    ]
+   },
+   {
+    "words": "Power board",
+    "at": [
+     69.15,
+     73.02
+    ]
+   },
+   {
+    "words": "5 V supply",
+    "at": [
+     72.86,
+     52.99
+    ]
+   },
+   {
+    "words": "Surge guards",
+    "at": [
+     71.38,
+     65.12
+    ]
+   },
+   {
+    "words": "Noise filter",
+    "at": [
+     72.11,
+     37.79
+    ]
+   },
+   {
+    "words": "Wall box",
+    "at": [
+     77.53,
+     20.94
+    ]
+   },
+   {
+    "words": "House wires",
+    "at": [
+     78.44,
+     64.15
+    ]
+   }
+  ],
+  "web": {
+   "base": "/assets/luma/native/v2/cut",
+   "widths": [
+    480,
+    768,
+    1290,
+    1440,
+    1920,
+    2560,
+    3456
+   ],
+   "sizes": "(max-width:700px) 150vw, 100vw",
+   "width": 3456,
+   "height": 1944
+  }
+ },
+ "background": "#dfdfdd"
+}
