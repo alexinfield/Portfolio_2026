@@ -37,9 +37,9 @@ export const projectDefinitions = [
     title: "Hyphae Light",
     coverAlt: "Hyphae Light, a branching pendant lamp, hanging in a misty forest.",
     slug: "hyphae",
-    cover: "/assets/home/media/hyphae-forest.jpg",
-    coverWidth: 1920,
-    coverHeight: 1079,
+    cover: "/assets/home/media/hyphae-forest-2.jpg",
+    coverWidth: 2913,
+    coverHeight: 1639,
   },
   {
     title: "Folio",
