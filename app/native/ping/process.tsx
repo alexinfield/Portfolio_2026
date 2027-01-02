@@ -3,14 +3,21 @@ import DeferredVideo from "@/app/deferred-video";
 import ArticleSlideshow from "@/app/slideshow";
 import { withBasePath } from "@/lib/base-path";
 import sizes from "@/content/ping-process.json";
+import larger from "@/content/ping-process-widths.json";
 import "./process.css";
 
 const base = "/assets/ping/native/process/";
 type Name = keyof typeof sizes;
 
+// Each screen picks the size it can show; the plain file stays as the fallback.
+function responsive(name: Name) {
+  const more = (larger as Partial<Record<Name, { widths: number[]; sizes: string }>>)[name];
+  return more && { srcSet: more.widths.map(w => `${withBasePath(`${base}${name}-${w}.webp`)} ${w}w`).join(", "), sizes: more.sizes };
+}
+
 function Picture({ name, alt }: { name: Name; alt: string }) {
   const [width, height] = sizes[name];
-  return <img src={withBasePath(`${base}${name}.webp`)} width={width} height={height} alt={alt} loading="lazy" decoding="async" />;
+  return <img {...responsive(name)} src={withBasePath(`${base}${name}.webp`)} width={width} height={height} alt={alt} loading="lazy" decoding="async" />;
 }
 
 function Film({ name, label }: { name: "attach" | "sos"; label: string }) {
@@ -28,7 +35,7 @@ function Part({ children, ground, className = "" }: {
 function Slides({ label, items }: { label: string; items: [Name, string, string][] }) {
   return <ArticleSlideshow title={label} slides={items.map(([name, alt, caption]) => {
     const [width, height] = sizes[name];
-    return { src: `${base}${name}.webp`, width, height, alt, caption };
+    return { src: `${base}${name}.webp`, width, height, alt, caption, ...responsive(name) };
   })} />;
 }
 

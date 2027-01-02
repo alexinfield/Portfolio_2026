@@ -531,7 +531,7 @@ test("every project page has the site's top bar with the same links, standalone 
     for(const name of ["bar.css","bar.js"]){assert.match(html,new RegExp(`assets/bar/${name.replace(".","\\.")}\\?v=[0-9a-f]{8}`));await access(new URL(`../gh-pages/assets/bar/${name}`,import.meta.url));}
   }
   const pen=await exported("projects/desk-pen/index.html");
-  assert.equal((pen.match(/<video\b/g)||[]).length,5);assert.match(pen,/<figcaption class="small">Sketchbook<\/figcaption>/);assert.match(pen,/<span>End cap<\/span><label class="soft" for="split">Drag to compare</);
+  assert.equal((pen.match(/<video\b/g)||[]).length,6);assert.match(pen,/<div class="block full lathe"><div class="film"><video\b(?![^>]*\s(?:src|poster)=)[^>]*preload="none"[^>]*data-src="lathe-once\.mp4/);assert.match(pen,/<figcaption class="small">Sketchbook<\/figcaption>/);assert.match(pen,/<span>End cap<\/span><label class="soft" for="split">Drag to compare</);
 });
 
 test("every Practice slideshow has the line, count and arrows, and single pictures have none",async()=>{

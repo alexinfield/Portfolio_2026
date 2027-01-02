@@ -64,7 +64,7 @@ export function CasePicture({ picture, className = "", eager = false }: {
     <picture className={`nc-picture nc-place ${className}`} style={frame(box)}>
       <source type="image/avif" sizes={web.sizes} srcSet={set("avif")} />
       <source type="image/webp" sizes={web.sizes} srcSet={set("webp")} />
-      <img src={url(web.widths[web.widths.length - 1], "jpg")} width={web.width} height={web.height}
+      <img src={url(web.width, "jpg")} width={web.width} height={web.height}
         alt={alt ?? ""} loading={eager ? "eager" : "lazy"} decoding="async" />
     </picture>
   );

@@ -29,7 +29,7 @@ test("Ping's headings, lists and lines retain all 15 panels in order", () => {
 test("Ping has five deferred players and every picture, crop and poster ships", async () => {
   const files = [];
   for (const slide of slides) {
-    if (slide.film) files.push(slide.film.web + ".mp4", slide.film.web + ".jpg");
+    if (slide.film) files.push(slide.film.web + ".mp4", slide.film.web + "-2560.mp4", slide.film.web + "-poster.webp");
     for (const { svg, web } of slide.pictures) {
       if (svg) files.push(svg);
       if (!web) continue;
@@ -40,6 +40,7 @@ test("Ping has five deferred players and every picture, crop and poster ships", 
   const pictures = slides.flatMap(s => s.film ? [] : s.pictures).length;
   assert.equal(page.match(/<picture\b/g)?.length, pictures);
   assert.equal(page.match(/<video\b[^>]*data-lazy-video="true"[^>]*preload="none"/g)?.length, 5);
+  assert.equal(page.match(/<source media="\(max-width:767px\)" data-src=/g)?.length, 3);
   assert.equal(page.match(/ data-video-toggle=/g)?.length, 5);
   for (const file of files) {
     assert.ok(page.includes(file), file);
@@ -61,6 +62,12 @@ test("The process section closes the page in place of the two old panels", async
     const file = "/assets/ping/native/process/" + name + ".webp";
     assert.ok(part.includes(file), file);
     if (!name.endsWith("-poster")) assert.ok(part.includes(`width="${width}" height="${height}"`), name);
+    await access(new URL(draft + file, import.meta.url));
+  }
+  const larger = JSON.parse(await read("../content/ping-process-widths.json"));
+  for (const [name, { widths }] of Object.entries(larger)) for (const w of widths) {
+    const file = `/assets/ping/native/process/${name}-${w}.webp`;
+    assert.ok(part.includes(`${file} ${w}w`), file);
     await access(new URL(draft + file, import.meta.url));
   }
   for (const file of ["attach.mp4", "sos.mp4"]) {
