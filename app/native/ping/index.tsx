@@ -110,8 +110,9 @@ function Film({ slide, film }: { slide: Panel; film: NonNullable<Panel["film"]> 
       <figure className="ping-reveal" data-media-reveal>
         <DeferredVideo
           className="ping-film"
-          source={web + ".mp4"}
-          poster={web + ".jpg"}
+          source={web + "-2560.mp4"}
+          phoneSource={web + ".mp4"}
+          poster={web + "-poster.webp"}
           label={slide.alt.split(" Panel text:")[0]}
           width={live.size[0]}
           height={live.size[1]}

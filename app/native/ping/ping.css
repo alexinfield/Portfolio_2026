@@ -23,5 +23,3 @@
   object-fit: cover;
 }
 .ping .ping-film :focus-visible {outline: 2px solid var(--focus); outline-offset: 2px;}
-/* The first film's original dark poster has no lettering until playback. */
-.ping[data-slide="ping-11"]:not(:has(source[src])) .nc-text {opacity: 0;}

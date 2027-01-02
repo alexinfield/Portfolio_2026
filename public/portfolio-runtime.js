@@ -239,7 +239,8 @@
     const sourceFailure = () => {
       // Source errors are captured; the media element may settle NETWORK_NO_SOURCE
       // after the last source's error dispatch, so also check on the next task.
-      if (video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) message(video, "Video unavailable in this browser.");
+      // Before its turn a clip has no source yet; Safari reports that as an error too.
+      if (states.get(video).loaded && video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) message(video, "Video unavailable in this browser.");
     };
     video.addEventListener("error", () => {
       sourceFailure();

@@ -1,0 +1,135 @@
+{
+  "sk-square": {
+    "widths": [
+      640,
+      1100,
+      1800
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "sk-slide": {
+    "widths": [
+      640,
+      1100,
+      1800
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "final-front": {
+    "widths": [
+      640,
+      1100,
+      1800
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "sk-case": {
+    "widths": [
+      640,
+      900,
+      1296
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "sk-note": {
+    "widths": [
+      640,
+      1100,
+      1307
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "side-sketch": {
+    "widths": [
+      640,
+      922
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "v2-lilac": {
+    "widths": [
+      640,
+      1051
+    ],
+    "sizes": "(max-width:600px) 94vw, 46vw"
+  },
+  "clay-square": {
+    "widths": [
+      360,
+      640,
+      1100,
+      1600
+    ],
+    "sizes": "(max-width:600px) 46vw, 41vw"
+  },
+  "clay-round": {
+    "widths": [
+      360,
+      640,
+      1100,
+      1600
+    ],
+    "sizes": "(max-width:600px) 46vw, 41vw"
+  },
+  "board": {
+    "widths": [
+      360,
+      640,
+      960
+    ],
+    "sizes": "(max-width:600px) 46vw, 41vw"
+  },
+  "pcb": {
+    "widths": [
+      360,
+      640,
+      890
+    ],
+    "sizes": "(max-width:600px) 46vw, 41vw"
+  },
+  "sos-white": {
+    "widths": [
+      360,
+      640,
+      900,
+      1660
+    ],
+    "sizes": "(max-width:600px) 46vw, 43vw"
+  },
+  "three-prints": {
+    "widths": [
+      700,
+      1100,
+      1598
+    ],
+    "sizes": "(max-width:600px) 94vw, 85vw"
+  },
+  "shell-hand": {
+    "widths": [
+      640,
+      1100,
+      1540
+    ],
+    "sizes": "(max-width:600px) 94vw, 40vw"
+  },
+  "stickies": {
+    "widths": [
+      800,
+      1200,
+      1800,
+      2880,
+      3456
+    ],
+    "sizes": "100vw"
+  },
+  "shells": {
+    "widths": [
+      800,
+      1200,
+      1800,
+      2880,
+      3456
+    ],
+    "sizes": "100vw"
+  }
+}

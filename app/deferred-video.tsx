@@ -8,6 +8,8 @@ import { Play, RotateCw } from "lucide-react";
 
 type DeferredVideoProps = {
   source: string;
+  /** A smaller file for phones; each screen loads only one of the two. */
+  phoneSource?: string;
   poster?: string;
   label: string;
   className: string;
@@ -33,7 +35,7 @@ type DeferredVideoProps = {
 };
 
 export default function DeferredVideo({
-  source, poster, label, className, width, height,
+  source, phoneSource, poster, label, className, width, height,
   loop = true, autoplay = true, controls = false, nativeFallback = false, active = true, paused = false,
   userStarted = false, showToggle = true, longFilm = false, durationSeconds, mediaStyle, frameBackground, previewTime, edgeFill=false, startMuted=false,
 }: DeferredVideoProps) {
@@ -72,6 +74,7 @@ export default function DeferredVideo({
         width={width}
         height={height}
       >
+        {phoneSource && <source media="(max-width:767px)" data-src={withBasePath(phoneSource)} type="video/mp4" />}
         {sources.map((item) => <source src={longFilm || nativeFallback ? item.src : undefined} data-src={item.src} type={item.type} key={item.src} />)}
         <p>Video unavailable in this browser. <Button asChild variant="link" size="sm"><a href={file}>Open video file</a></Button></p>
       </video>
